@@ -1,9 +1,8 @@
 {
- "dikemaskini": "2026-12-01 07:49 UTC",
+ "dikemaskini": "2026-12-01 10:13 UTC",
  "bar_terakhir": 20261130,
  "laras": {
   "COST": 1.02809,
-  "CWT": 1.014493,
   "DHT": 1.036016,
   "IIIN": 1.040124,
   "SUPN": 0.866171,
@@ -26,19 +25,14 @@
  },
  "kuarantin": {
   "baru": [],
-  "dilepaskan": [
-   [
-    "CWT",
-    "2026-11-16"
-   ]
-  ],
+  "dilepaskan": [],
   "kekal_beku": {
    "INDV": "sejarah segar bertindih 1 bar < 20 sebelum 2026-11-03",
    "BKHA": "sejarah segar bertindih 0 bar < 20 sebelum 2026-11-11",
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 1,
+ "log_laras": 0,
  "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
