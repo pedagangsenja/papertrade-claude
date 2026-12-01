@@ -13262,3 +13262,8 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-11-28,CWT,tukar_nama,Watermark Utilities Common Stock,NYSE,0,1
 2026-11-28,NCA,tukar_nama,Nuveen California Municipal Income Fund Common Stock,NYSE,0,0
 2026-11-28,NNY,tukar_nama,Nuveen New York Municipal Income Fund Common Stock,NYSE,0,0
+2026-12-01,POWB,tambah,PowerBank Corporation - Common Stock,NASDAQ,0,1
+2026-12-01,ATLCL,buang,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,NASDAQ,0,0
+2026-12-01,CDROW,buang,"Codere Online Luxembourg, S.A. - Warrants",NASDAQ,0,0
+2026-12-01,PBK,buang,PowerBank Corporation - Common Stock,NASDAQ,0,1
+2026-12-01,EVRL,tukar_nama,Everli Global Holdings - Class A Common Stock,NASDAQ,0,1

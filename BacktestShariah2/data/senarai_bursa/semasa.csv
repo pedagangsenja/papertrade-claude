@@ -894,7 +894,6 @@ ATHS,Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debentures 
 ATHX,2x Anthropic ETF,Cboe BZX,1,0,2026-11-24
 ATI,ATI Inc. Common Stock,NYSE,0,1,2026-10-27
 ATLC,Atlanticus Holdings Corporation - Common Stock,NASDAQ,0,1,2026-10-27
-ATLCL,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,NASDAQ,0,0,2026-10-27
 ATLCP,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",NASDAQ,0,0,2026-10-27
 ATLCZ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029,NASDAQ,0,0,2026-10-27
 ATLO,Ames National Corporation - Common Stock,NASDAQ,0,1,2026-10-27
@@ -2084,7 +2083,6 @@ CDP,COPT Defense Properties Common Shares of Beneficial Interest,NYSE,0,0,2026-1
 CDPI,Columbia High Dividend Premium Income ETF,NYSE Arca,1,0,2026-10-27
 CDRE,"Cadre Holdings, Inc. Common Stock",NYSE,0,1,2026-10-27
 CDRO,"Codere Online Luxembourg, S.A. - Ordinary Shares",NASDAQ,0,1,2026-10-27
-CDROW,"Codere Online Luxembourg, S.A. - Warrants",NASDAQ,0,0,2026-10-27
 CDT,CDT Equity Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 CDTG,CDT Environmental Technology Investment Holdings Limited - ordinary shares,NASDAQ,0,1,2026-10-27
 CDTTW,CDT Equity Inc. - Warrant,NASDAQ,0,0,2026-10-27
@@ -3820,7 +3818,7 @@ EVOXW,Evolution Global Acquisition Corp - Warrants,NASDAQ,0,0,2026-10-27
 EVPF,Eaton Vance Preferred Securities and Income ETF,NASDAQ,1,0,2026-10-27
 EVR,Evercore Inc. Class A Common Stock,NYSE,0,1,2026-10-27
 EVRG,"Evergy, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-EVRL,Everli Global Holdings - Class A Ordinary Shares,NASDAQ,0,1,2026-11-24
+EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ,0,1,2026-11-24
 EVRLW,Everli Global Holdings - Warrant,NASDAQ,0,0,2026-11-24
 EVSB,Eaton Vance Ultra-Short Income ETF,NYSE Arca,1,0,2026-10-27
 EVSD,Eaton Vance Short Duration Income ETF,NASDAQ,1,0,2026-10-27
@@ -8625,7 +8623,6 @@ PBJ,Invesco Food & Beverage ETF,NYSE Arca,1,0,2026-10-27
 PBJA,PGIM S&P 500 Buffer 20 ETF - January,Cboe BZX,1,0,2026-10-27
 PBJL,PGIM S&P 500 Buffer 20 ETF - July,Cboe BZX,1,0,2026-10-27
 PBJN,PGIM S&P 500 Buffer 20 ETF - June,Cboe BZX,1,0,2026-10-27
-PBK,PowerBank Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 PBL,PGIM Portfolio Ballast ETF,Cboe BZX,1,0,2026-10-27
 PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ,0,1,2026-10-27
@@ -8990,6 +8987,7 @@ PORT.W,"Southport Acquisition Corp. II Redeemable warrants, each whole warrant e
 POST,"Post Holdings, Inc. Common Stock",NYSE,0,1,2026-10-27
 POW,VistaShares Electrification Supercycle ETF,NYSE Arca,1,0,2026-10-27
 POWA,Invesco Bloomberg Pricing Power ETF,NYSE Arca,1,0,2026-10-27
+POWB,PowerBank Corporation - Common Stock,NASDAQ,0,1,2026-12-01
 POWI,"Power Integrations, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 POWL,"Powell Industries, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 POWR,iShares U.S. Power Infrastructure ETF,NYSE Arca,1,0,2026-10-27
