@@ -1,9 +1,8 @@
 {
- "dikemaskini": "2026-12-01 10:13 UTC",
- "bar_terakhir": 20261130,
+ "dikemaskini": "2026-12-01 23:45 UTC",
+ "bar_terakhir": 20261201,
  "laras": {
   "COST": 1.02809,
-  "DHT": 1.036016,
   "IIIN": 1.040124,
   "SUPN": 0.866171,
   "TS": 1.021981
@@ -13,15 +12,15 @@
  ],
  "harga_A.csv": {
   "ticker_dikemaskini": 427,
-  "bar_terakhir": 20261130
+  "bar_terakhir": 20261201
  },
  "harga_B.csv": {
   "ticker_dikemaskini": 497,
-  "bar_terakhir": 20261130
+  "bar_terakhir": 20261201
  },
  "harga_idx.csv": {
   "ticker_dikemaskini": 2,
-  "bar_terakhir": 20261130
+  "bar_terakhir": 20261201
  },
  "kuarantin": {
   "baru": [],

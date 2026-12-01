@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-01 12:25 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-01 23:48 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -31,13 +31,13 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 
 | Sumber | Hari dagangan | Mula | Akhir | Suku (anggaran) | Baris | Cukup? |
 |---|---|---|---|---|---|---|
-| RS pasaran | 30 | 2026-10-19 | 2026-11-30 | 0.5 |  | tidak |
-| Gred kumpulan | 46 | 2026-09-25 | 2026-11-30 | 0.7 |  | tidak |
-| SEC EPS/hasil | 4115 | 2009-04-15 | 2026-11-30 | 65.3 | 272140 | ya |
-| SEC earnings 8-K | 5468 | 2004-08-23 | 2026-11-30 | 86.8 | 180321 | ya |
+| RS pasaran | 30 | 2026-10-20 | 2026-12-01 | 0.5 |  | tidak |
+| Gred kumpulan | 47 | 2026-09-25 | 2026-12-01 | 0.7 |  | tidak |
+| SEC EPS/hasil | 4116 | 2009-04-15 | 2026-12-01 | 65.3 | 272142 | ya |
+| SEC earnings 8-K | 5469 | 2004-08-23 | 2026-12-01 | 86.8 | 180324 | ya |
 
 
-Leg **RS/gred**: terbaik **46 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
+Leg **RS/gred**: terbaik **47 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
 
 
 Leg **SEC** tidak menunggu: nilai pertama difail = titik-masa retrospektif sejak 2009 (`SPEC_FASA2.md` §4.1). Halangannya **liputan ticker**: 2848 daripada 3302 ticker universe ada data EPS/hasil, 0 belum diisi. Universe REVERSE kira-kira 2,300 setahun.
@@ -77,13 +77,13 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Sumber | Terakhir | Umur (hari) | Status |
 |---|---|---|---|
-| Stor harga | 20261130 | 1 | OK |
-| Trend D10H2-r2 | 20261130 | 1 | OK |
+| Stor harga | 20261201 | 0 | OK |
+| Trend D10H2-r2 | 20261201 | 0 | OK |
 | Lejar Penuh | 2026-11-30 | 1 | OK |
 | portfolio_slot | 2026-11-30 | 1 | OK |
 | Papan Penganalisis | 2026-12-01 | 0 | OK |
-| RS pasaran | 2026-11-30 | 1 | OK |
-| Gred kumpulan | 2026-11-30 | 1 | OK |
+| RS pasaran | 2026-12-01 | 0 | OK |
+| Gred kumpulan | 2026-12-01 | 0 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
 | Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 36 | **LEWAT 36 hari** (had 35 hari) |
