@@ -4248,7 +4248,7 @@ FLO,"Flowers Foods, Inc. Common Stock",NYSE,0,1,2026-10-27
 FLOC,Flowco Holdings Inc. Class A Common Stock,NYSE,0,1,2026-10-27
 FLOT,iShares Floating Rate Bond ETF,Cboe BZX,1,0,2026-10-27
 FLOW,Global X U.S. Cash Flow Kings 100 ETF,NYSE Arca,1,0,2026-10-27
-FLQL,Franklin U.S. Large Cap Multifactor Index ETF,Cboe BZX,1,0,2026-10-27
+FLQL,Franklin Core U.S. Enhanced Equity ETF,Cboe BZX,1,0,2026-10-27
 FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,Cboe BZX,1,0,2026-10-27
 FLQS,Franklin U.S. Small Cap Multifactor Index ETF,Cboe BZX,1,0,2026-10-27
 FLR,Fluor Corporation Common Stock,NYSE,0,1,2026-10-27
@@ -5517,7 +5517,6 @@ HYUP,Xtrackers High Beta High Yield Bond ETF,NYSE Arca,1,0,2026-10-27
 HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,NASDAQ,1,0,2026-10-27
 HZN,Bright Horizon Energy Corporation Common Stock,NYSE,0,1,2026-11-17
-HZO,"MarineMax, Inc.  (FL) Common Stock",NYSE,0,1,2026-10-27
 IA,"Innovative Solutions and Support, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 IACL,GraniteShares US 100 Autocallable Income ETF,Cboe BZX,1,0,2026-10-27
 IACO,Idea Acquisition Corp. - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
@@ -11853,8 +11852,6 @@ VAC,Marriott Vacations Worldwide Corporation Common Stock,NYSE,0,1,2026-10-27
 VAI,Valor Energy Incorporated - Common Stock,NASDAQ,0,1,2026-10-27
 VAIC,VegaShares US Equity Autocallable Conservative Income ETF,NYSE Arca,1,0,2026-10-27
 VAIE,VegaShares US Equity Autocallable Income ETF,NYSE Arca,1,0,2026-10-27
-VAL,Valaris Limited Common Shares,NYSE,0,1,2026-10-27
-VAL.W,Valaris Limited Warrants,NYSE,0,0,2026-10-27
 VALE,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE,0,1,2026-10-27
 VALN,Valneva SE - American Depositary Shares,NASDAQ,0,1,2026-10-27
 VALQ,American Century U.S. Quality Value ETF,NYSE Arca,1,0,2026-10-27
