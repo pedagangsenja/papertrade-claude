@@ -26,38 +26,39 @@
   "buka_lewat": []
  },
  "malam": {
-  "sesi": "2026-11-27",
-  "masa": "2026-11-28 14:22 MYT",
+  "sesi": "2026-11-30",
+  "masa": "2026-12-01 14:22 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 349,
+  "masa_kaedah_s": 322,
   "keluar_baru": {
-   "M": {
-    "isyarat": 1
-   },
+   "M": {},
    "C": {
-    "isyarat": 277,
-    "sasaran": 14,
-    "masa": 26,
-    "henti": 28
+    "sasaran": 12,
+    "isyarat": 316,
+    "henti": 52,
+    "masa": 27
    }
   },
   "keluar_baru_jumlah": {
-   "M": 1,
-   "C": 345
+   "M": 0,
+   "C": 407
   },
-  "menunggu": 316,
+  "menunggu": 305,
   "keluar_keluarga": {
-   "M": 130,
-   "N": 215
-  },
-  "menunggu_keluarga": {
-   "M": 38,
+   "M": 129,
    "N": 278
   },
-  "harga_beli_dibetulkan": 228,
-  "harga_beli_beza_besar": 22,
-  "tidak_dibeli": [],
+  "menunggu_keluarga": {
+   "M": 85,
+   "N": 220
+  },
+  "harga_beli_dibetulkan": 268,
+  "harga_beli_beza_besar": 51,
+  "tidak_dibeli": [
+   "EXTR M08",
+   "ROL M139"
+  ],
   "nota": [
    "M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
@@ -71,20 +72,34 @@
    "C SNDK M73: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M99: buka stor 172.69 lawan harga_beli 1381.49 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SUPN M106: buka stor 26.99 lawan harga_beli 42.07 (> 15%; split/data tidak sepadan) — tidak dinilai",
-   "C SNDK N119X13: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N75X14: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N119X15: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N75X13: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N75X15: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N75X17: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N16X13: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N16X15: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK M01: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N19X13: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N73X13: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N28X14: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK N28X17: tiada bar 2026-11-27 (harga terkini 2026-11-19)",
-   "C SNDK M155: tiada bar 2026-11-27 (harga terkini 2026-11-19)"
+   "C CWT M31: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M33: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M105: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M111: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M124: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M134: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C SNDK N119X13: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N75X14: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N119X15: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N75X13: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N75X15: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N75X17: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N16X13: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N16X15: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK M01: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C CWT M145: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C SNDK N19X13: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N73X13: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C CWT M80: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C SNDK N28X14: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C SNDK N28X17: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C CWT N202X36: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C SNDK M155: tiada bar 2026-11-30 (harga terkini 2026-11-19)",
+   "C CWT M47: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M48: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M55: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M149: tiada bar 2026-11-30 (harga terkini 2026-11-27)",
+   "C CWT M160: tiada bar 2026-11-30 (harga terkini 2026-11-27)"
   ],
   "tidak_layak_posisi": {
    "ambil_alih": {
@@ -96,7 +111,7 @@
     "ditutup": 0,
     "saham": [],
     "ditahan_tersenarai": [
-     "SUPN (14 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
+     "SUPN (15 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
     ]
    },
    "tidak_cair": {
@@ -118,26 +133,27 @@
    }
   },
   "dagangan_betul": 0,
-  "senarai_beli": 1209,
-  "saham_unik": 374,
+  "senarai_beli": 1199,
+  "saham_unik": 370,
   "senarai_keluarga": {
-   "M": 566,
-   "N": 643
+   "M": 470,
+   "N": 729
   },
   "kaedah_keluarga": {
-   "N": 81,
-   "M": 89
+   "N": 92,
+   "M": 80
   },
-  "kaedah": 170,
-  "belian_semula": 358,
-  "dari_watchlist": 153,
-  "isyarat": 11850,
+  "kaedah": 172,
+  "belian_semula": 339,
+  "dari_watchlist": 95,
+  "isyarat": 11261,
   "ditolak": {
-   "had": 6316,
-   "dipegang": 3784,
-   "ambil_alih": 314,
-   "tidak_cair": 192,
-   "kelas_berganda": 35
+   "had": 5918,
+   "dipegang": 3553,
+   "ambil_alih": 289,
+   "tidak_cair": 259,
+   "kelas_berganda": 37,
+   "mingguan": 6
   },
   "tidak_layak": {
    "ACLS": "ambil alih",
@@ -174,26 +190,27 @@
    "SLAB": "ambil alih",
    "SLP": "ambil alih",
    "STRR": "tidak cair",
+   "STRS": "tidak cair",
    "TECH": "ambil alih",
    "WLYB": "tidak cair",
    "ZS": "ambil alih"
   },
-  "watchlist": 565,
-  "watchlist_baharu": 244,
-  "watchlist_dibuang": 100,
-  "watchlist_ke_senarai": 153,
-  "minggu_akhir": true,
-  "fail_isyarat": "data/isyarat/2026-11-27_malam.csv.gz"
+  "watchlist": 555,
+  "watchlist_baharu": 284,
+  "watchlist_dibuang": 199,
+  "watchlist_ke_senarai": 95,
+  "minggu_akhir": false,
+  "fail_isyarat": "data/isyarat/2026-11-30_malam.csv.gz"
  },
  "gred": {
-  "tarikh": "2026-11-30",
-  "masa": "2026-11-30 20:21 MYT",
+  "tarikh": "2026-12-01",
+  "masa": "2026-12-01 14:29 MYT",
   "pemangkin": {
-   "D": 1061,
-   "A": 53,
-   "C": 49,
-   "–": 6,
-   "B": 40
+   "D": 1031,
+   "A": 46,
+   "B": 22,
+   "C": 82,
+   "–": 18
   }
  }
 }
