@@ -1,15 +1,15 @@
 {
- "dikemaskini": "2026-12-01 06:22 UTC",
+ "dikemaskini": "2026-12-01 07:49 UTC",
  "bar_terakhir": 20261130,
  "laras": {
   "COST": 1.02809,
-  "DHT": 1.072031,
-  "IIIN": 1.040125,
+  "CWT": 1.014493,
+  "DHT": 1.036016,
+  "IIIN": 1.040124,
   "SUPN": 0.866171,
-  "TS": 1.021982
+  "TS": 1.021981
  },
  "perlu_sejarah": [
-  "CWT",
   "SUPN"
  ],
  "harga_A.csv": {
@@ -25,14 +25,13 @@
   "bar_terakhir": 20261130
  },
  "kuarantin": {
-  "baru": [
+  "baru": [],
+  "dilepaskan": [
    [
     "CWT",
-    "2026-11-16",
-    "direktori Nasdaq tukar_nama 2026-11-28 dalam tetingkap bar baharu 20261116..20261130; bar stor tidak ditimpa"
+    "2026-11-16"
    ]
   ],
-  "dilepaskan": [],
   "kekal_beku": {
    "INDV": "sejarah segar bertindih 1 bar < 20 sebelum 2026-11-03",
    "BKHA": "sejarah segar bertindih 0 bar < 20 sebelum 2026-11-11",
