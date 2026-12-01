@@ -1,10 +1,14 @@
 {
- "hari_terakhir": "2026-11-27",
- "dijana": "2026-12-01 00:22 UTC",
- "hari": [],
+ "hari_terakhir": "2026-11-30",
+ "dijana": "2026-12-01 05:01 UTC",
+ "hari": [
+  "2026-11-30"
+ ],
  "ditambah": [],
- "ditamatkan": [],
- "calon": 0,
+ "ditamatkan": [
+  "DV"
+ ],
+ "calon": 1,
  "gagal": [],
  "ua_rahsia": true
 }
