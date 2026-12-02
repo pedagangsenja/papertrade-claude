@@ -292,9 +292,8 @@ def semak_segar(lewat=SEMAK_HARI):
     tiada, yang sudah ditangani di tempat lain dan akan menghasilkan amaran berganda di sini.
     """
     buruk = [(n, t, u) for n, t, u, _ in kesegaran() if u is not None and u > lewat]
-    t, u = segar_shariah()
-    if u is not None and u > SHARIAH_HARI:
-        buruk.append((NAMA_SHARIAH, t, u))
+    # Senarai Shariah TIDAK lagi digagalkan di sini (keputusan pengguna 2 Dis 2026: abaikan semakan Shariah;
+    # tiada tapisan Shariah pada setup F). Umurnya masih dipapar dalam KOORDINATOR.md sahaja.
     return (1 if buruk else 0), buruk
 
 
@@ -302,7 +301,7 @@ def semak_segar(lewat=SEMAK_HARI):
 # Shariah (0/4,148 saham, 10 Nov 2026) dan pegangan SPUS/SPTE ~327 saham sahaja. Sejak 10 Nov 2026 (keputusan
 # pengguna) skrin itu MANUAL sebulan sekali (jadual/mingguan.md) kerana tugasan berjadual tanpa connector Moomoo
 # gagal senyap. Ambangnya sendiri, bukan SEMAK_HARI: senarai Shariah berubah perlahan, tetapi tanpa tripwire
-# "manual" bermaksud "dilupakan". > 35 hari -> --semak gagal -> amaran_ntfy.
+# "manual" bermaksud "dilupakan". Sejak 2 Dis 2026 (keputusan pengguna): paparan sahaja, --semak tidak gagal.
 SHARIAH_HARI = 35
 NAMA_SHARIAH = 'Senarai Shariah (skrin Moomoo manual)'
 UNIV_STATUS = os.path.join(BS2, 'data', 'harga', 'univ_status.json')
