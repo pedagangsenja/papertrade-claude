@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-11-30. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-01. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 32445; ada dalam lejar: 20507; tiada: 11938 {'isyarat ada, dipegang lejar': 10976, 'tiada isyarat dalam lejar': 114, 'isyarat batal pada buka (peraturan kaedah)': 6, 'isyarat ada, belum diproses': 838, 'saham tidak cair': 4}
-- Posisi lejar: 91495 (C hanya 32445; lejar 2.8×)
-- Harga beli berbeza > 0.5%: 157 daripada 20507
-- Status keluar sama: 20498 daripada 20507; berbeza: 9
+- Posisi C (isyarat >= 2026-10-15): 32441; ada dalam lejar: 21324; tiada: 11117 {'isyarat ada, dipegang lejar': 10974, 'tiada isyarat dalam lejar': 118, 'isyarat batal pada buka (peraturan kaedah)': 7, 'isyarat ada, belum diproses': 14, 'saham tidak cair': 4}
+- Posisi lejar: 93823 (C hanya 32441; lejar 2.9×)
+- Harga beli berbeza > 0.5%: 164 daripada 21324
+- Status keluar sama: 21315 daripada 21324; berbeza: 9
 
 ## Harga beli berbeza > 0.5%
 

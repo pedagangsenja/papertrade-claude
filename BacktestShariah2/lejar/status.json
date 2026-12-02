@@ -1,8 +1,8 @@
 {
  "mula": "2026-10-15",
  "lorong2": "chandelier_tutup_4xATR14",
- "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 209043b0; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor d95dac49",
- "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor d95dac49",
+ "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 209043b0; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 6351f39f",
+ "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 6351f39f",
  "keluar": "laluan penuh + dagangan sendiri v1 (22 Okt 2026)",
  "bina_semula": [
   {
@@ -94,10 +94,16 @@
    "dari": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor ca00a110",
    "ke": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor d95dac49",
    "sesi_terakhir_lama": "2026-11-25"
+  },
+  {
+   "tarikh": "2026-12-02 14:54 MYT",
+   "dari": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor d95dac49",
+   "ke": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 6351f39f",
+   "sesi_terakhir_lama": "2026-11-30"
   }
  ],
- "sesi_terakhir": "2026-11-30",
- "kemaskini": "2026-12-01 15:08 MYT",
+ "sesi_terakhir": "2026-12-01",
+ "kemaskini": "2026-12-02 19:29 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -105,26 +111,26 @@
    "beli": 0,
    "tutup": 0,
    "langkau": 0,
-   "isyarat": 14558,
+   "isyarat": 14559,
    "terbuka": 0,
-   "tunggu": 14176,
+   "tunggu": 14177,
    "kaedah_isyarat": 205,
    "ralat": [],
    "nota": [],
-   "masa_s": 337
+   "masa_s": 402
   },
   {
    "sesi": "2026-10-16",
-   "beli": 14065,
+   "beli": 14066,
    "tutup": 0,
    "langkau": 111,
    "isyarat": 12087,
-   "terbuka": 14065,
+   "terbuka": 14066,
    "tunggu": 3289,
    "kaedah_isyarat": 180,
    "ralat": [],
    "nota": [],
-   "masa_s": 355
+   "masa_s": 430
   },
   {
    "sesi": "2026-10-19",
@@ -132,12 +138,12 @@
    "tutup": 0,
    "langkau": 34,
    "isyarat": 11797,
-   "terbuka": 17320,
+   "terbuka": 17321,
    "tunggu": 2602,
    "kaedah_isyarat": 179,
    "ralat": [],
    "nota": [],
-   "masa_s": 361
+   "masa_s": 439
   },
   {
    "sesi": "2026-10-20",
@@ -145,38 +151,38 @@
    "tutup": 0,
    "langkau": 47,
    "isyarat": 13987,
-   "terbuka": 19875,
+   "terbuka": 19876,
    "tunggu": 4547,
    "kaedah_isyarat": 204,
    "ralat": [],
    "nota": [],
-   "masa_s": 363
+   "masa_s": 450
   },
   {
    "sesi": "2026-10-21",
    "beli": 4440,
    "tutup": 0,
    "langkau": 107,
-   "isyarat": 13725,
-   "terbuka": 24315,
-   "tunggu": 3477,
+   "isyarat": 13724,
+   "terbuka": 24316,
+   "tunggu": 3475,
    "kaedah_isyarat": 198,
    "ralat": [],
    "nota": [],
-   "masa_s": 378
+   "masa_s": 457
   },
   {
    "sesi": "2026-10-22",
-   "beli": 3320,
+   "beli": 3319,
    "tutup": 0,
-   "langkau": 157,
+   "langkau": 156,
    "isyarat": 16852,
    "terbuka": 27635,
    "tunggu": 4873,
    "kaedah_isyarat": 202,
    "ralat": [],
    "nota": [],
-   "masa_s": 375
+   "masa_s": 465
   },
   {
    "sesi": "2026-10-23",
@@ -189,33 +195,33 @@
    "kaedah_isyarat": 203,
    "ralat": [],
    "nota": [],
-   "masa_s": 388
+   "masa_s": 472
   },
   {
    "sesi": "2026-10-26",
    "beli": 3280,
    "tutup": 72,
    "langkau": 61,
-   "isyarat": 14810,
+   "isyarat": 14811,
    "terbuka": 35578,
-   "tunggu": 2603,
+   "tunggu": 2604,
    "kaedah_isyarat": 201,
    "ralat": [],
    "nota": [],
-   "masa_s": 387
+   "masa_s": 475
   },
   {
    "sesi": "2026-10-27",
    "beli": 2552,
    "tutup": 186,
-   "langkau": 48,
+   "langkau": 49,
    "isyarat": 15190,
    "terbuka": 37944,
    "tunggu": 3385,
    "kaedah_isyarat": 202,
    "ralat": [],
    "nota": [],
-   "masa_s": 398
+   "masa_s": 481
   },
   {
    "sesi": "2026-10-28",
@@ -228,7 +234,7 @@
    "kaedah_isyarat": 200,
    "ralat": [],
    "nota": [],
-   "masa_s": 408
+   "masa_s": 489
   },
   {
    "sesi": "2026-10-29",
@@ -241,7 +247,7 @@
    "kaedah_isyarat": 208,
    "ralat": [],
    "nota": [],
-   "masa_s": 404
+   "masa_s": 493
   },
   {
    "sesi": "2026-10-30",
@@ -254,7 +260,7 @@
    "kaedah_isyarat": 208,
    "ralat": [],
    "nota": [],
-   "masa_s": 398
+   "masa_s": 500
   },
   {
    "sesi": "2026-11-02",
@@ -267,7 +273,7 @@
    "kaedah_isyarat": 198,
    "ralat": [],
    "nota": [],
-   "masa_s": 417
+   "masa_s": 502
   },
   {
    "sesi": "2026-11-03",
@@ -280,98 +286,98 @@
    "kaedah_isyarat": 194,
    "ralat": [],
    "nota": [],
-   "masa_s": 407
+   "masa_s": 507
   },
   {
    "sesi": "2026-11-04",
    "beli": 2157,
    "tutup": 556,
    "langkau": 45,
-   "isyarat": 19410,
+   "isyarat": 19409,
    "terbuka": 53814,
-   "tunggu": 5576,
+   "tunggu": 5575,
    "kaedah_isyarat": 212,
    "ralat": [],
    "nota": [],
-   "masa_s": 419
+   "masa_s": 513
   },
   {
    "sesi": "2026-11-05",
-   "beli": 5360,
+   "beli": 5359,
    "tutup": 2529,
    "langkau": 214,
-   "isyarat": 14122,
-   "terbuka": 56645,
-   "tunggu": 2082,
+   "isyarat": 14121,
+   "terbuka": 56644,
+   "tunggu": 2081,
    "kaedah_isyarat": 189,
    "ralat": [],
    "nota": [],
-   "masa_s": 417
+   "masa_s": 518
   },
   {
    "sesi": "2026-11-06",
-   "beli": 2024,
-   "tutup": 5000,
+   "beli": 2023,
+   "tutup": 5001,
    "langkau": 58,
    "isyarat": 13836,
-   "terbuka": 53669,
+   "terbuka": 53666,
    "tunggu": 2277,
    "kaedah_isyarat": 187,
    "ralat": [],
    "nota": [],
-   "masa_s": 422
+   "masa_s": 517
   },
   {
    "sesi": "2026-11-09",
    "beli": 2255,
    "tutup": 2086,
    "langkau": 22,
-   "isyarat": 16326,
-   "terbuka": 53838,
-   "tunggu": 4177,
+   "isyarat": 16325,
+   "terbuka": 53835,
+   "tunggu": 4175,
    "kaedah_isyarat": 198,
    "ralat": [],
    "nota": [],
-   "masa_s": 419
+   "masa_s": 512
   },
   {
    "sesi": "2026-11-10",
-   "beli": 4061,
+   "beli": 4059,
    "tutup": 539,
    "langkau": 116,
-   "isyarat": 13305,
-   "terbuka": 57360,
+   "isyarat": 13306,
+   "terbuka": 57355,
    "tunggu": 1790,
    "kaedah_isyarat": 191,
    "ralat": [],
    "nota": [],
-   "masa_s": 422
+   "masa_s": 516
   },
   {
    "sesi": "2026-11-11",
    "beli": 1757,
    "tutup": 549,
    "langkau": 33,
-   "isyarat": 14827,
-   "terbuka": 58568,
-   "tunggu": 2653,
+   "isyarat": 14825,
+   "terbuka": 58563,
+   "tunggu": 2652,
    "kaedah_isyarat": 203,
    "ralat": [],
    "nota": [],
-   "masa_s": 436
+   "masa_s": 518
   },
   {
    "sesi": "2026-11-12",
-   "beli": 2590,
+   "beli": 2589,
    "tutup": 268,
    "langkau": 63,
-   "isyarat": 12680,
-   "terbuka": 60890,
+   "isyarat": 12679,
+   "terbuka": 60884,
    "tunggu": 1437,
    "kaedah_isyarat": 174,
    "ralat": [],
    "nota": [],
-   "masa_s": 418
+   "masa_s": 519
   },
   {
    "sesi": "2026-11-13",
@@ -379,25 +385,25 @@
    "tutup": 525,
    "langkau": 20,
    "isyarat": 13193,
-   "terbuka": 61782,
-   "tunggu": 1351,
+   "terbuka": 61776,
+   "tunggu": 1352,
    "kaedah_isyarat": 185,
    "ralat": [],
    "nota": [],
-   "masa_s": 424
+   "masa_s": 524
   },
   {
    "sesi": "2026-11-16",
-   "beli": 1326,
+   "beli": 1327,
    "tutup": 275,
    "langkau": 24,
    "isyarat": 12444,
-   "terbuka": 62833,
+   "terbuka": 62828,
    "tunggu": 934,
    "kaedah_isyarat": 173,
    "ralat": [],
    "nota": [],
-   "masa_s": 433
+   "masa_s": 524
   },
   {
    "sesi": "2026-11-17",
@@ -405,12 +411,12 @@
    "tutup": 804,
    "langkau": 41,
    "isyarat": 11500,
-   "terbuka": 62922,
+   "terbuka": 62917,
    "tunggu": 961,
    "kaedah_isyarat": 164,
    "ralat": [],
    "nota": [],
-   "masa_s": 438
+   "masa_s": 526
   },
   {
    "sesi": "2026-11-18",
@@ -418,12 +424,12 @@
    "tutup": 1175,
    "langkau": 32,
    "isyarat": 12516,
-   "terbuka": 62676,
+   "terbuka": 62671,
    "tunggu": 1779,
    "kaedah_isyarat": 185,
    "ralat": [],
    "nota": [],
-   "masa_s": 446
+   "masa_s": 528
   },
   {
    "sesi": "2026-11-19",
@@ -431,90 +437,103 @@
    "tutup": 1582,
    "langkau": 27,
    "isyarat": 10128,
-   "terbuka": 62846,
+   "terbuka": 62841,
    "tunggu": 844,
    "kaedah_isyarat": 160,
    "ralat": [],
    "nota": [],
-   "masa_s": 446
+   "masa_s": 531
   },
   {
    "sesi": "2026-11-20",
-   "beli": 786,
-   "tutup": 2887,
+   "beli": 788,
+   "tutup": 2871,
    "langkau": 56,
-   "isyarat": 10258,
-   "terbuka": 60745,
-   "tunggu": 793,
+   "isyarat": 10271,
+   "terbuka": 60758,
+   "tunggu": 792,
    "kaedah_isyarat": 148,
    "ralat": [],
    "nota": [],
-   "masa_s": 442
+   "masa_s": 528
   },
   {
    "sesi": "2026-11-23",
-   "beli": 771,
-   "tutup": 4633,
+   "beli": 772,
+   "tutup": 4634,
    "langkau": 20,
-   "isyarat": 10195,
-   "terbuka": 56883,
-   "tunggu": 1916,
+   "isyarat": 10203,
+   "terbuka": 56896,
+   "tunggu": 1914,
    "kaedah_isyarat": 172,
    "ralat": [],
    "nota": [],
-   "masa_s": 428
+   "masa_s": 526
   },
   {
    "sesi": "2026-11-24",
-   "beli": 1818,
+   "beli": 1817,
    "tutup": 455,
-   "langkau": 96,
-   "isyarat": 10595,
-   "terbuka": 58246,
+   "langkau": 97,
+   "isyarat": 10603,
+   "terbuka": 58258,
    "tunggu": 2043,
    "kaedah_isyarat": 193,
    "ralat": [],
    "nota": [],
-   "masa_s": 413
+   "masa_s": 520
   },
   {
    "sesi": "2026-11-25",
-   "beli": 1940,
+   "beli": 1941,
    "tutup": 263,
-   "langkau": 101,
-   "isyarat": 11195,
-   "terbuka": 59923,
-   "tunggu": 2181,
+   "langkau": 102,
+   "isyarat": 11203,
+   "terbuka": 59936,
+   "tunggu": 2177,
    "kaedah_isyarat": 190,
    "ralat": [],
    "nota": [],
-   "masa_s": 418
+   "masa_s": 524
   },
   {
    "sesi": "2026-11-27",
-   "beli": 2156,
+   "beli": 2154,
    "tutup": 452,
-   "langkau": 25,
-   "isyarat": 11850,
-   "terbuka": 61627,
-   "tunggu": 2676,
-   "kaedah_isyarat": 182,
-   "ralat": [],
-   "nota": [],
-   "masa_s": 420
-  },
-  {
-   "sesi": "2026-11-30",
-   "beli": 2644,
-   "tutup": 172,
-   "langkau": 32,
-   "isyarat": 11261,
-   "terbuka": 64099,
-   "tunggu": 2371,
+   "langkau": 23,
+   "isyarat": 11870,
+   "terbuka": 61638,
+   "tunggu": 2679,
    "kaedah_isyarat": 183,
    "ralat": [],
    "nota": [],
-   "masa_s": 267
+   "masa_s": 525
+  },
+  {
+   "sesi": "2026-11-30",
+   "beli": 2646,
+   "tutup": 172,
+   "langkau": 33,
+   "isyarat": 11316,
+   "terbuka": 64112,
+   "tunggu": 2378,
+   "kaedah_isyarat": 183,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 530
+  },
+  {
+   "sesi": "2026-12-01",
+   "beli": 2329,
+   "tutup": 343,
+   "langkau": 49,
+   "isyarat": 12536,
+   "terbuka": 66098,
+   "tunggu": 2704,
+   "kaedah_isyarat": 191,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 516
   }
  ]
 }
