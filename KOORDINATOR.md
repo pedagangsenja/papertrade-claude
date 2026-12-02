@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-02 09:43 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-02 12:03 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -53,10 +53,10 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 | Lorong | Ekuiti | Dipegang | Keluar | Sesi terakhir |
 |---|---|---|---|---|
 | RS_10 | 0.992297 | 10 | 7 | 2026-12-01 |
-| RAWAK_10 | 0.969294 | 10 | 9 | 2026-12-01 |
-| GABUNGAN_10 | 1.007579 | 9 | 35 | 2026-12-01 |
+| RAWAK_10 | 0.930906 | 10 | 10 | 2026-12-01 |
+| GABUNGAN_10 | 1.006673 | 10 | 35 | 2026-12-01 |
 | TOP1_10 | 1.020663 | 10 | 56 | 2026-12-01 |
-| RAWAK_KAEDAH_10 | 0.930257 | 10 | 10 | 2026-12-01 |
+| RAWAK_KAEDAH_10 | 0.932076 | 10 | 10 | 2026-12-01 |
 | RISIKO_10 | 1.023236 | 10 | 7 | 2026-12-01 |
 
 
@@ -79,7 +79,7 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 |---|---|---|---|
 | Stor harga | 20261201 | 1 | OK |
 | Trend D10H2-r2 | 20261201 | 1 | OK |
-| Lejar Penuh | 2026-11-30 | 2 | OK |
+| Lejar Penuh | 2026-12-01 | 1 | OK |
 | portfolio_slot | 2026-12-01 | 1 | OK |
 | Papan Penganalisis | 2026-12-02 | 0 | OK |
 | RS pasaran | 2026-12-01 | 1 | OK |
