@@ -306,6 +306,7 @@ AGGS,Harbor Disciplined Bond ETF,NYSE Arca,1,0,2026-10-27
 AGGY,WisdomTree Yield Enhanced U.S. Aggregate Bond Fund,NYSE Arca,1,0,2026-10-27
 AGI,Alamos Gold Inc. Class A Common Shares,NYSE,0,1,2026-10-27
 AGIG,Abundia Global Impact Group Inc. Common stock,NYSE American,0,1,2026-10-27
+AGII,REX AI Growth & Income ETF,NASDAQ,1,0,2026-12-02
 AGIO,"Agios Pharmaceuticals, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AGIQ,SoFi Agentic AI ETF,NYSE Arca,1,0,2026-10-27
 AGIX,KraneShares Public-Private AI & Technology ETF,NASDAQ,1,0,2026-10-27
@@ -335,6 +336,7 @@ AGRO,Adecoagro S.A. Common Shares,NYSE,0,1,2026-10-27
 AGRW,Allspring LT Large Growth ETF,NYSE Arca,1,0,2026-10-27
 AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 AGX,"Argan, Inc. Common Stock",NYSE,0,1,2026-10-27
+AGXI,"Ace Green Holdings, Inc. - Common stock",NASDAQ,0,1,2026-12-02
 AGYS,"Agilysys, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AGZ,iShares  Agency Bond ETF,NYSE Arca,1,0,2026-10-27
 AGZD,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,NASDAQ,1,0,2026-10-27
@@ -2163,6 +2165,7 @@ CGHY,Capital Group High Yield Bond ETF,NYSE Arca,1,0,2026-10-27
 CGIB,Capital Group International Bond ETF (USD-Hedged),NYSE Arca,1,0,2026-10-27
 CGIC,Capital Group International Core Equity ETF,NYSE Arca,1,0,2026-10-27
 CGIE,Capital Group International Equity ETF,NYSE Arca,1,0,2026-10-27
+CGII,REX Crypto Growth & Income ETF,NASDAQ,1,0,2026-12-02
 CGMI,Capital Group Multi-Asset Income ETF,NYSE Arca,1,0,2026-11-19
 CGMM,Capital Group U.S. Small and Mid Cap ETF,NYSE Arca,1,0,2026-10-27
 CGMS,Capital Group U.S. Multi-Sector Income ETF,NYSE Arca,1,0,2026-10-27
@@ -2611,7 +2614,6 @@ CRMG,Leverage Shares 2X Long CRM Daily ETF,NASDAQ,1,0,2026-10-27
 CRML,Critical Metals Corp. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 CRMLW,Critical Metals Corp. - Warrants,NASDAQ,0,0,2026-10-27
 CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-11-12
-CRMT,"America's Car-Mart, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 CRMX,Tradr 2X Long CRML Daily ETF,Cboe BZX,1,0,2026-10-27
 CRNC,Cerence Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 CRNT,Ceragon Networks Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
@@ -3227,7 +3229,6 @@ DSC,DSC Holdings Ltd. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 DSCO,DoubleLine Securitized Credit ETF,NYSE Arca,1,0,2026-10-27
 DSEP,FT Vest U.S. Equity Deep Buffer ETF - September,Cboe BZX,1,0,2026-10-27
 DSGN,"Design Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-DSGR,"Distribution Solutions Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 DSGX,The Descartes Systems Group Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 DSI,iShares ESG MSCI KLD 400 ETF,NYSE Arca,1,0,2026-10-27
 DSL,DoubleLine Income Solutions Fund Common Shares of Beneficial Interests,NYSE,0,0,2026-10-27
@@ -4157,6 +4158,7 @@ FIGS,"FIGS, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 FIGX,FIGX Capital Acquisition Corp. - Class A ordinary share,NASDAQ,0,0,2026-10-27
 FIGXU,FIGX Capital Acquisition Corp. - Units,NASDAQ,0,0,2026-10-27
 FIGXW,FIGX Capital Acquisition Corp. - one-half of one redeemable warrant.,NASDAQ,0,0,2026-10-27
+FII,REX FANG & Innovation Growth & Income ETF,NASDAQ,1,0,2026-12-02
 FIIG,First Trust Intermediate Duration Investment Grade Corporate ETF,NYSE Arca,1,0,2026-10-27
 FIMU,Fidelity Intermediate Municipal Income ETF,NASDAQ,1,0,2026-10-27
 FINA,Fidelity MSCI North American Subset Index ETF,NYSE Arca,1,0,2026-10-27
@@ -4969,7 +4971,6 @@ GQI,Natixis Gateway Quality Income ETF,NYSE Arca,1,0,2026-10-27
 GQQQ,Astoria US Quality Growth Kings ETF,NASDAQ,1,0,2026-10-27
 GQRE,Northern Trust Global Quality Real Estate ETF,NYSE Arca,1,0,2026-10-27
 GRAB,Grab Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
-GRABW,Grab Holdings Limited - Warrant,NASDAQ,0,0,2026-10-27
 GRAG,Leverage Shares 2X Long GRAB Daily ETF,NASDAQ,1,0,2026-10-27
 GRAL,"GRAIL, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 GRAN,Grande Group Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
@@ -7795,6 +7796,7 @@ NDAA,Ned Davis Research 360 Dynamic Allocation ETF,NASDAQ,1,0,2026-10-27
 NDAQ,"Nasdaq, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NDEC,Innovator Growth-100 Power Buffer ETF - December,Cboe BZX,1,0,2026-10-27
 NDIA,Global X India Active ETF,NYSE Arca,1,0,2026-10-27
+NDII,REX Nasdaq-100 Growth & Income ETF,NASDAQ,1,0,2026-12-02
 NDIV,Amplify Energy & Natural Resources Covered Call ETF,NYSE Arca,1,0,2026-10-27
 NDLS,Noodles & Company - Class A Common Stock,NASDAQ,0,1,2026-10-27
 NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
@@ -7920,6 +7922,7 @@ NL,"NLI Holdings, Inc. Common Stock",NYSE,0,1,2026-10-27
 NLOP,Net Lease Office Properties Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 NLR,VanEck Uranium and Nuclear ETF,NYSE Arca,1,0,2026-10-27
 NLSI,NEOS Long/Short Equity Income ETF,Cboe BZX,1,0,2026-10-27
+NLST,"Netlist, Inc. - Common Stock",NASDAQ,0,1,2026-12-02
 NLY,Annaly Capital Management Inc. Common Stock,NYSE,0,1,2026-10-27
 NMAD,"Nomad Power Solutions, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NMAI,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
@@ -9125,7 +9128,6 @@ PSMO,Pacer Swan SOS Moderate (October) ETF,Cboe BZX,1,0,2026-10-27
 PSMR,Pacer Swan SOS Moderate (April) ETF,Cboe BZX,1,0,2026-10-27
 PSMT,"PriceSmart, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 PSN,Parsons Corporation Common Stock,NYSE,0,1,2026-10-27
-PSNL,"Personalis, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 PSNY,Polestar Automotive Holding UK Limited - Class A ADS,NASDAQ,0,1,2026-10-27
 PSNYW,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),NASDAQ,0,1,2026-10-27
 PSO,"Pearson, Plc Common Stock",NYSE,0,1,2026-10-27
@@ -9448,6 +9450,7 @@ RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ,0,1,2026
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 RACE,Ferrari N.V. Common Shares,NYSE,0,1,2026-10-27
 RACK,VanEck Data Center Supply Chain ETF,Cboe BZX,1,0,2026-10-27
+RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ,0,1,2026-12-02
 RADD,AB US Research Advanced ETF,NASDAQ,1,0,2026-10-27
 RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
 RAFE,PIMCO RAFI ESG U.S. ETF,NYSE Arca,1,0,2026-10-27
