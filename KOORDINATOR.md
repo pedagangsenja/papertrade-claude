@@ -1,12 +1,12 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-01 23:48 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-02 04:44 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
 | Cawangan | HEAD | Commit di belakang origin/main | origin/main (fetch terakhir) |
 |---|---|---|---|
-| main | 2026-12-01 | 0 | 2026-12-01 |
+| main | 2026-12-02 | 0 | 2026-12-02 |
 
 
 Selari dengan `origin/main` pada fetch terakhir — angka kesegaran di bawah boleh dipercayai.
@@ -33,8 +33,8 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 |---|---|---|---|---|---|---|
 | RS pasaran | 30 | 2026-10-20 | 2026-12-01 | 0.5 |  | tidak |
 | Gred kumpulan | 47 | 2026-09-25 | 2026-12-01 | 0.7 |  | tidak |
-| SEC EPS/hasil | 4116 | 2009-04-15 | 2026-12-01 | 65.3 | 272142 | ya |
-| SEC earnings 8-K | 5469 | 2004-08-23 | 2026-12-01 | 86.8 | 180324 | ya |
+| SEC EPS/hasil | 4116 | 2009-04-15 | 2026-12-01 | 65.3 | 272158 | ya |
+| SEC earnings 8-K | 5469 | 2004-08-23 | 2026-12-01 | 86.8 | 180338 | ya |
 
 
 Leg **RS/gred**: terbaik **47 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
@@ -52,12 +52,12 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Lorong | Ekuiti | Dipegang | Keluar | Sesi terakhir |
 |---|---|---|---|---|
-| RS_10 | 0.988215 | 10 | 7 | 2026-11-30 |
-| RAWAK_10 | 0.971476 | 10 | 9 | 2026-11-30 |
-| GABUNGAN_10 | 0.998687 | 9 | 35 | 2026-11-30 |
-| TOP1_10 | 1.009385 | 10 | 56 | 2026-11-30 |
-| RAWAK_KAEDAH_10 | 0.937496 | 10 | 10 | 2026-11-30 |
-| RISIKO_10 | 1.022384 | 10 | 7 | 2026-11-30 |
+| RS_10 | 0.992297 | 10 | 7 | 2026-12-01 |
+| RAWAK_10 | 0.969294 | 10 | 9 | 2026-12-01 |
+| GABUNGAN_10 | 1.007579 | 9 | 35 | 2026-12-01 |
+| TOP1_10 | 1.020663 | 10 | 56 | 2026-12-01 |
+| RAWAK_KAEDAH_10 | 0.930257 | 10 | 10 | 2026-12-01 |
+| RISIKO_10 | 1.023236 | 10 | 7 | 2026-12-01 |
 
 
 `RISIKO_10` (sejak 28 Okt 2026) dipasangkan dengan `RS_10`: susunan calon sama, hanya saiz berbeza. **MDD-nya mesti dibaca bersama lajur `tunai`** — pendedahannya lebih rendah, jadi sebahagian kelebihan MDD datang daripada pendedahan, bukan saiz. Ia menguji saiz atas **isyarat Mxx** dan bukan ujian ke hadapan dapatan REVERSE fasa 1b (`REVERSE/SPEC_FASA2.md` §9.2).
@@ -67,8 +67,8 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Status pantau | Bilangan |
 |---|---|
-| AMARAN | 4 |
-| BELUM CUKUP | 91 |
+| AMARAN | 5 |
+| BELUM CUKUP | 90 |
 | BERSARA | 9 |
 | OK | 128 |
 
@@ -77,16 +77,16 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Sumber | Terakhir | Umur (hari) | Status |
 |---|---|---|---|
-| Stor harga | 20261201 | 0 | OK |
-| Trend D10H2-r2 | 20261201 | 0 | OK |
-| Lejar Penuh | 2026-11-30 | 1 | OK |
-| portfolio_slot | 2026-11-30 | 1 | OK |
-| Papan Penganalisis | 2026-12-01 | 0 | OK |
-| RS pasaran | 2026-12-01 | 0 | OK |
-| Gred kumpulan | 2026-12-01 | 0 | OK |
+| Stor harga | 20261201 | 1 | OK |
+| Trend D10H2-r2 | 20261201 | 1 | OK |
+| Lejar Penuh | 2026-11-30 | 2 | OK |
+| portfolio_slot | 2026-12-01 | 1 | OK |
+| Papan Penganalisis | 2026-12-02 | 0 | OK |
+| RS pasaran | 2026-12-01 | 1 | OK |
+| Gred kumpulan | 2026-12-01 | 1 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
-| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 36 | **LEWAT 36 hari** (had 35 hari) |
+| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 37 | **LEWAT 37 hari** (had 35 hari) |
 
 
 Ambang LEWAT: > 3 hari. Dua sebab biasa **bukan** kerosakan: hujung minggu atau cuti pasaran, dan salinan kerja yang lama (lihat §0). Periksa kedua-duanya, kemudian `penjaga_jadual` dan log workflow, sebelum menganggap saluran rosak.
