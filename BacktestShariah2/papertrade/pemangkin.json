@@ -238,14 +238,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-sees-modest-001554726.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is Apple the Safe Haven in This AI Sell-Off?",
-    "tarikh": "2026-12-01",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://www.fool.com/investing/2026/12/01/is-apple-the-safe-haven-in-this-ai-sell-off/?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -1429,7 +1421,16 @@
  "AMN": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "AMN Healthcare Services (AMN) Stock Could Be 49% Overvalued Despite Its AI Translation News",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amn-healthcare-services-amn-stock-071318854.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -2333,6 +2334,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is A10 Networks (ATEN) Fairly Valued As Earnings Estimates Move Higher?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/a10-networks-aten-fairly-valued-052419367.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Is A10 Networks (ATEN) Outperforming Other Computer and Technology Stocks This Year?",
     "tarikh": "2026-11-30",
     "selepas_tutup": false,
@@ -2952,6 +2961,14 @@
     "selepas_tutup": true,
     "hari_lalu": 8,
     "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-azo-gains-market-dips-215002412.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "AutoZone (AZO) Is Back In The Spotlight, What Is Driving Attention Now?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-azo-back-spotlight-driving-061244216.html?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -4958,7 +4975,16 @@
  "CTS": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "CTS (CTS) Stock Could Be 17% Overvalued Despite Fresh Wireless Network News",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-cts-stock-could-17-051813155.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -5104,16 +5130,7 @@
  "CVX": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues",
-    "tarikh": "2026-11-30",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-stock-trades-discount-160807022.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -5234,22 +5251,6 @@
     "hari_lalu": 6,
     "url": "https://finance.yahoo.com/markets/stocks/articles/unlocking-q1-potential-donaldson-dci-131502140.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Donaldson Company (DCI) Declares Dividend As Undervalued Narrative Stays In Focus",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/donaldson-company-dci-declares-dividend-091201116.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Donaldson (DCI) Stock Looks Like A Bargain On Cash Flow",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-stock-looks-bargain-081439446.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -5298,6 +5299,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Michael Dell’s $6.25B Trump Accounts Giveaway Has a Problem: 90% of Accounts Remain Unclaimed — DELL CEO Urges Parents to Claim Funds",
+    "tarikh": "2026-12-01",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://finance.yahoo.com/small-business/articles/michael-dell-6-25b-trump-043004113.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Dell Technologies (DELL) Supports Texas Weather Forecasting Infrastructure",
     "tarikh": "2026-12-01",
@@ -5782,6 +5791,38 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "DexCom (DXCM) Stock Still Looks Undervalued On Its 39% Five Year Decline",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dexcom-dxcm-stock-still-looks-071425616.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "DexCom (DXCM) Shares Moved, So What Is Driving Attention Now?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dexcom-dxcm-shares-moved-driving-061051036.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Does New Ireland Factory Change The Bull Case For DexCom (DXCM)?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/does-ireland-factory-change-bull-052101352.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Why Is DexCom (DXCM) Opening Its Ireland Plant Such A Big Deal?",
+    "tarikh": "2026-12-01",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://finance.yahoo.com/healthcare/articles/why-dexcom-dxcm-opening-ireland-043040151.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook",
     "tarikh": "2026-12-01",
@@ -7170,6 +7211,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "GE HealthCare (GEHC) Stock Fair Value Edges Higher After Analyst Target Increases",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-gehc-stock-fair-051519670.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "What Do GE HealthCare Technologies (GEHC) New AI Imaging Tools Mean For Investors?",
     "tarikh": "2026-12-01",
     "selepas_tutup": true,
@@ -7207,14 +7256,6 @@
     "selepas_tutup": false,
     "hari_lalu": 8,
     "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-technologies-gehc-signaling-201248121.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "GE HealthCare Technologies (GEHC) Crossed Above the 20-Day Moving Average: What That Means for Investors",
-    "tarikh": "2026-11-24",
-    "selepas_tutup": false,
-    "hari_lalu": 8,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ge-healthcare-technologies-gehc-crossed-133502695.html?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -7967,22 +8008,6 @@
     "hari_lalu": 4,
     "url": "https://finance.yahoo.com/markets/stocks/articles/fourth-quarter-losses-helmerich-payne-080936579.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Helmerich & Payne (HP) Will Drill Initial Wells At A Major Australia Gas Project",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/energy/articles/helmerich-payne-hp-drill-initial-071037766.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Helmerich & Payne (HP) Posted Mixed Fourth Quarter Numbers, Is The 29% Undervaluation Still Real?",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/helmerich-payne-hp-posted-mixed-060927346.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -7998,14 +8023,6 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
-   {
-    "tajuk": "Hewlett Packard Enterprise (HPE) Plans Lunar Computer Mission For 2027",
-    "tarikh": "2026-11-29",
-    "selepas_tutup": false,
-    "hari_lalu": 3,
-    "url": "https://finance.yahoo.com/technology/articles/hewlett-packard-enterprise-hpe-plans-120958965.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
    {
     "tajuk": "Hewlett Packard Enterprise (HPE) Upgraded to Strong Buy: Here's What You Should Know",
     "tarikh": "2026-11-30",
@@ -8642,6 +8659,14 @@
     "sumber": "yahoo"
    },
    {
+    "tajuk": "IREN Rallied on “Contracts Already Signed.” Falling Nvidia Chip Rents Threaten the Ones It Hasn’t",
+    "tarikh": "2026-12-01",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://www.tikr.com/blog/iren-rallied-on-contracts-already-signed-falling-nvidia-chip-rents-threaten-the-ones-it-hasnt?ref=yahoofinance&tlnk=yf-261202-xc4387qx&.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
     "tarikh": "2026-12-01",
     "selepas_tutup": true,
@@ -8820,6 +8845,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Did New COO Appointment Just Shift Jacobs Solutions (J) Investment Narrative?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/did-coo-appointment-just-shift-081036433.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "ETFs Are Net Sellers of Jacobs Solutions (J) on Nov. 25",
     "tarikh": "2026-11-27",
@@ -9346,7 +9379,16 @@
  "KNX": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Is Knight-Swift Transportation Holdings (KNX) Trading At A Discount To Cash Flow?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/knight-swift-transportation-holdings-knx-081138356.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -9713,6 +9755,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Landstar System (LSTR) Stock Could Be Undervalued On Future Cash Flow",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/landstar-system-lstr-stock-could-071252257.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Landstar (LSTR) Up 9.8% Since Last Earnings Report: Can It Continue?",
     "tarikh": "2026-11-26",
@@ -11609,6 +11659,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
+    "tarikh": "2026-12-01",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Why Did ON Semiconductor (ON) Shares Climb Today?",
     "tarikh": "2026-12-01",
     "selepas_tutup": true,
@@ -11832,6 +11890,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting-better-entry-insiders-share-sales/cN5T7SnR9Yp?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook",
     "tarikh": "2026-12-01",
@@ -12492,7 +12558,16 @@
  "PSN": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Parsons (PSN) Stock Trades Below Fair Value on Cash Flow",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/parsons-psn-stock-trades-below-071345716.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -14037,6 +14112,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Does AWS Award Wins Change The Bull Case For TD SYNNEX Stock (SNX)?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/does-aws-award-wins-change-081017267.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "TD Synnex (SNX) Stock Is Down 7.1% Today Without Company News",
     "tarikh": "2026-11-24",
     "selepas_tutup": false,
@@ -15506,6 +15589,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Twilio (TWLO) Stock May Be Near Fair Value As Fan Data Wins Grow",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/twilio-twlo-stock-may-near-051851567.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "How AI Voice Upgrades Will Impact Twilio (TWLO) Stock",
     "tarikh": "2026-11-21",
     "selepas_tutup": false,
@@ -15553,6 +15644,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "How Investors May Respond To Tyler Technologies (TYL) State App And AI Rollout",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/investors-may-respond-tyler-technologies-090729225.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Why Is Tyler Technologies (TYL) Up 12.4% Since Last Earnings Report?",
     "tarikh": "2026-11-27",
@@ -16150,6 +16249,22 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Vertex Pharmaceuticals (VRTX) Stock May Be A Bargain After FDA Review Delay",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/vertex-pharmaceuticals-vrtx-stock-may-071417086.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Vertex Pharmaceuticals (VRTX) Fell On An FDA Delay, Is It Still 12% Below Fair Value?",
+    "tarikh": "2026-12-01",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://finance.yahoo.com/healthcare/articles/vertex-pharmaceuticals-vrtx-fell-fda-043331459.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
     "tarikh": "2026-11-30",
@@ -16816,6 +16931,22 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Is Wolverine World Wide (WWW) Cheap Following Its 2026 Outlook Upgrade?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wolverine-world-wide-cheap-following-080935592.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Brand Sales Growth Might Change The Case For Investing In Wolverine World Wide (WWW)",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brand-sales-growth-might-change-071354322.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Bull of the Day: Wolverine World Wide (WWW)",
     "tarikh": "2026-11-23",
