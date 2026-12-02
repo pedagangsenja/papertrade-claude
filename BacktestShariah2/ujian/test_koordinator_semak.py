@@ -91,7 +91,7 @@ if __name__ == '__main__':
 
 
 class TestSemakShariah(unittest.TestCase):
-    """Senarai Shariah = skrin Moomoo MANUAL bulanan (10 Nov 2026). Tanpa tripwire, "manual" = dilupakan."""
+    """Senarai Shariah: paparan sahaja dalam KOORDINATOR.md; tidak menggagalkan --semak (2 Dis 2026)."""
 
     def setUp(self):
         self._asal = ko.kesegaran
@@ -102,11 +102,10 @@ class TestSemakShariah(unittest.TestCase):
         ko.kesegaran = self._asal
         ko.segar_shariah = self._asal_s
 
-    def test_senarai_lapuk_dikesan(self):
+    def test_senarai_lapuk_tidak_menggagalkan(self):
+        """Keputusan pengguna 2 Dis 2026: semakan Shariah diabaikan; --semak tidak gagal."""
         ko.segar_shariah = lambda: ('2026-09-01', ko.SHARIAH_HARI + 1)
-        kod, buruk = ko.semak_segar()
-        self.assertEqual(kod, 1)
-        self.assertEqual(buruk[0][0], ko.NAMA_SHARIAH)
+        self.assertEqual(ko.semak_segar(), (0, []))
 
     def test_senarai_sebulan_tidak_berbunyi(self):
         """Manual sebulan sekali: 30 hari ialah keadaan biasa, bukan rosak."""
