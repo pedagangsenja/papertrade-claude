@@ -224,11 +224,19 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
-    "tajuk": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
-    "tarikh": "2026-12-01",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
+    "tajuk": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes — and opens shorts on Apple and 'safe' stocks",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -365,14 +373,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "ETFs Are Net Sellers of Accenture (ACN) on Wednesday",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 5,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-accenture-acn-110302708.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "Accenture (ACN) Stock Declines While Market Improves: Some Information for Investors",
     "tarikh": "2026-11-30",
     "selepas_tutup": true,
@@ -502,22 +502,6 @@
     "selepas_tutup": false,
     "hari_lalu": 5,
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-adp-adp-10-7-153011864.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Here's How Much a $1000 Investment in Automatic Data Processing Made 10 Years Ago Would Be Worth Today",
-    "tarikh": "2026-11-26",
-    "selepas_tutup": false,
-    "hari_lalu": 6,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-automatic-123001059.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "ETFs Bought $25.5 Million of Automatic Data Processing (ADP) on Nov. 24",
-    "tarikh": "2026-11-26",
-    "selepas_tutup": false,
-    "hari_lalu": 6,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-bought-25-5-million-110139568.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -963,14 +947,6 @@
     "hari_lalu": 6,
     "url": "https://finance.yahoo.com/technology/ai/articles/astera-labs-alab-expands-orion-080758285.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "KLA Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & TER?",
-    "tarikh": "2026-11-25",
-    "selepas_tutup": false,
-    "hari_lalu": 7,
-    "url": "https://finance.yahoo.com/technology/ai/articles/kla-rides-strong-ai-infrastructure-153400655.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -1104,19 +1080,19 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is Allegion (ALLE) Fully Priced After Its Smart Lock Growth Story?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/allegion-alle-fully-priced-smart-101058038.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Is Allegion (ALLE) Stock Outpacing Its Industrial Products Peers This Year?",
     "tarikh": "2026-11-30",
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/allegion-alle-stock-outpacing-industrial-134004439.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Allegion (ALLE) Stock Could Trade At A Premium As Cash Flow Lags",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/allegion-alle-stock-could-trade-121147183.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -2506,7 +2482,16 @@
  "AVNW": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Vistance Networks (VISN) vs. UI and AVNW: Can Cash Returns and Aurora Growth Drive a Re-Rating?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/vistance-networks-visn-vs-ui-093546337.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -2687,6 +2672,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Axogen (AXGN) vs. IART and SYK: Can Nerve Repair Become the Next Major Surgical Growth Market?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/axogen-axgn-vs-iart-syk-094116028.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Axogen (AXGN) Stock May Trade Above Fair Value As Cash Flow Grows",
     "tarikh": "2026-11-30",
@@ -4304,7 +4297,10 @@
   "sumber_pemangkin": "yahoo",
   "berita": [],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-11-30"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-10-14",
   "earnings_lalu_hari": 35,
@@ -5245,6 +5241,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Donaldson (DCI) Q1 Earnings and Revenues Top Estimates",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-q1-earnings-revenues-111001107.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Unlocking Q1 Potential of Donaldson (DCI): Exploring Wall Street Estimates for Key Metrics",
     "tarikh": "2026-11-26",
     "selepas_tutup": false,
@@ -6041,14 +6045,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/energy/articles/does-production-guidance-cut-change-211657200.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Equinor (OB:EQNR) Is Transferring An 8% Goliat Stake",
-    "tarikh": "2026-11-28",
-    "selepas_tutup": false,
-    "hari_lalu": 4,
-    "url": "https://finance.yahoo.com/energy/articles/equinor-ob-eqnr-transferring-8-141050348.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -6247,7 +6243,10 @@
    }
   ],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-11-27"
+  },
   "institusi": null
  },
  "ETD": {
@@ -8846,6 +8845,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Why Is Jacobs Solutions (J) Winning More Water Infrastructure Work?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-jacobs-solutions-j-winning-091231012.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Did New COO Appointment Just Shift Jacobs Solutions (J) Investment Narrative?",
     "tarikh": "2026-12-02",
     "selepas_tutup": false,
@@ -9888,14 +9895,6 @@
     "selepas_tutup": true,
     "hari_lalu": 6,
     "url": "https://finance.yahoo.com/markets/stocks/articles/macys-m-marks-100th-thanksgiving-211326026.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Stay Ahead of the Game With Macy's (M) Q3 Earnings: Wall Street's Insights on Key Metrics",
-    "tarikh": "2026-11-26",
-    "selepas_tutup": false,
-    "hari_lalu": 6,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stay-ahead-game-macys-m-131503886.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -11996,14 +11995,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Is PBF Energy (PBF) A Bargain As Cost Savings Meet A Sharp Pullback?",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/pbf-energy-pbf-bargain-cost-110911689.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "PBF Energy (PBF) Loses 25.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
     "tarikh": "2026-11-27",
     "selepas_tutup": false,
@@ -12149,6 +12140,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Pfizer (PFE) Holds Its Infant Pneumonia Vaccine Edge After Rival Setback",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/pfizer-pfe-holds-infant-pneumonia-101022247.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Pfizer Inc. (PFE) Is a Trending Stock: Facts to Know Before Betting on It",
     "tarikh": "2026-12-01",
@@ -12330,14 +12329,6 @@
     "hari_lalu": 7,
     "url": "https://finance.yahoo.com/markets/stocks/articles/cfo-appointment-require-action-insulet-043659857.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Why Is Insulet (PODD) Bringing Michael R. Minogue Back To Its Board?",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/healthcare/articles/why-insulet-podd-bringing-michael-121456302.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -12353,6 +12344,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Power Integrations (POWI) Stock Looks Overvalued After Its Rebound",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/power-integrations-powi-stock-looks-100921395.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Power Integrations (POWI) Faces Pressure as AI Optimism Fades and Consumer Sales Weaken",
     "tarikh": "2026-11-30",
@@ -13706,7 +13705,24 @@
  "SHEL": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "What Is Shell (LSE:SHEL) Signaling With Vito And Baytown Expansion?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/energy/articles/shell-lse-shel-signaling-vito-111043219.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Shell (LSE:SHEL) Stock May Be Undervalued After Bay Du Nord Approval",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/energy/articles/shell-lse-shel-stock-may-100948193.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -14111,6 +14127,22 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Is TD SYNNEX (SNX) Still A Bargain On Earnings?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/td-synnex-snx-still-bargain-101358113.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Is TD SYNNEX (SNX) Undervalued After Its Microsoft AI Push?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/td-synnex-snx-undervalued-microsoft-090803853.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Does AWS Award Wins Change The Bull Case For TD SYNNEX Stock (SNX)?",
     "tarikh": "2026-12-02",
@@ -14543,6 +14575,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Stanley Black & Decker (SWK) Following Cost Led Margin Gains Is The Stock Already Fully Valued",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-black-decker-swk-following-100854245.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Stanley Black & Decker (SWK) Just Flashed Golden Cross Signal: Do You Buy?",
     "tarikh": "2026-11-24",
     "selepas_tutup": false,
@@ -14801,7 +14841,7 @@
   "analisis": [],
   "orang_dalam": {
    "bilangan": 1,
-   "tarikh": "2026-11-25"
+   "tarikh": "2026-11-30"
   },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-05",
@@ -15595,14 +15635,6 @@
     "hari_lalu": 0,
     "url": "https://finance.yahoo.com/markets/stocks/articles/twilio-twlo-stock-may-near-051851567.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "How AI Voice Upgrades Will Impact Twilio (TWLO) Stock",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ai-voice-upgrades-impact-twilio-120911361.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -15644,6 +15676,14 @@
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Tyler Technologies (TYL) Stock May Trade At A Discount On Its 22% Five Year Fall",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tyler-technologies-tyl-stock-may-100955972.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "How Investors May Respond To Tyler Technologies (TYL) State App And AI Rollout",
     "tarikh": "2026-12-02",
@@ -16065,16 +16105,7 @@
  "VECO": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Veeco Instruments (VECO) Stock Trades At A Discount To Fair Value",
-    "tarikh": "2026-11-21",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/veeco-instruments-veco-stock-trades-121503981.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -16213,7 +16244,16 @@
  "VNOM": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Viper Energy (VNOM) Stock Looks Expensive With Earnings Under Pressure",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/viper-energy-vnom-stock-looks-111158305.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -16389,7 +16429,16 @@
  "WAT": {
   "dikumpul": "2026-12-02",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Is Waters (WAT) Priced For Too Much Future Cash Flow?",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/waters-wat-priced-too-much-101056759.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -16932,6 +16981,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Wolverine World Wide (WWW) Stock Still Looks Undervalued Following Its 214% Run",
+    "tarikh": "2026-12-02",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wolverine-world-wide-stock-still-101132427.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Is Wolverine World Wide (WWW) Cheap Following Its 2026 Outlook Upgrade?",
     "tarikh": "2026-12-02",
     "selepas_tutup": false,
@@ -17205,8 +17262,8 @@
   ],
   "analisis": [],
   "orang_dalam": {
-   "bilangan": 1,
-   "tarikh": "2026-11-24"
+   "bilangan": 2,
+   "tarikh": "2026-11-30"
   },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-10-28",
@@ -17333,14 +17390,6 @@
     "selepas_tutup": false,
     "hari_lalu": 8,
     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/zoom-zm-q3-2027-earnings-call-transcript/?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "What Zoom Communications (ZM) Said on Its Q3 Earnings Call",
-    "tarikh": "2026-11-23",
-    "selepas_tutup": true,
-    "hari_lalu": 9,
-    "url": "https://www.marketbeat.com/instant-alerts/transcript-what-zoom-communications-zm-said-on-its-q3-earnings-call-2026-11-23/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
