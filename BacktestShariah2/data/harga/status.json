@@ -1,6 +1,6 @@
 {
  "terkini": {
-  "dijana": "2026-12-02 08:55 UTC",
+  "dijana": "2026-12-02 09:40 UTC",
   "sesi": 20261201,
   "bil_ticker": 926,
   "bil_universe": 932,
@@ -14,13 +14,14 @@
   ],
   "tiada_bar_sesi": [
    "DV",
-   "INDV"
+   "INDV",
+   "SNDK"
   ],
-  "bil_tiada_bar_sesi": 2,
+  "bil_tiada_bar_sesi": 3,
   "dividen_baharu": 0
  },
  "sejarah": {
-  "dijana": "2026-12-02 08:55 UTC",
+  "dijana": "2026-12-02 09:40 UTC",
   "bil_ticker": 1,
   "diminta": [
    "SUPN"
