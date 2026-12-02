@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-01 11:17 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-11-30. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-02 02:40 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-11-30. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-11-30):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 218 · GAGAL 9 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,16 +11,16 @@ Dijana 2026-12-01 11:17 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 12 |
 | C2 | 9 |
 | C3 | 0 |
-| C4 | 9 |
+| C4 | 8 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
 |---|---|---|---|---|
 | `M03` BB Break + Divergence RSI | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
+| `M08` SMA20 + SMA200 | GAGAL | C2 | pantau BERSARA | 1 |
 | `M102` Stockbee SLTB | BELUM CUKUP | C1 | henti hari-0 28% daripada 483 posisi | 1 |
 | `M123` CCI Correction (Lambert, Chart | BELUM CUKUP | C1 | henti hari-0 31% daripada 255 posisi | 1 |
 | `M127` Slingshot Bullish | BELUM CUKUP | C1 | henti hari-0 23% daripada 115 posisi | 1 |
-| `M13` Garis Trend Action/Safety Line | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M14` Walking with the Whales | BELUM CUKUP | C1 | henti hari-0 22% daripada 1191 posisi | 1 |
 | `M159` Heikin-Ashi Trend | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M18` EMA9/21 Pullback | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 550 posisi; pantau BERSARA; GAGAL 2 larian berturut | 1 |
