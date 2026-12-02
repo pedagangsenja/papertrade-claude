@@ -1,6 +1,6 @@
 {
  "terkini": {
-  "dijana": "2026-12-01 23:45 UTC",
+  "dijana": "2026-12-02 02:41 UTC",
   "sesi": 20261201,
   "bil_ticker": 926,
   "bil_universe": 932,
@@ -13,55 +13,16 @@
    "RAMP"
   ],
   "tiada_bar_sesi": [
-   "AERO",
-   "AKA",
-   "ALV",
-   "APG",
-   "ATR",
-   "BG",
-   "BIO.B",
-   "BKHA",
-   "CBT",
-   "CVE",
    "DV",
-   "EBF",
-   "EDN",
-   "FEDU",
-   "HMY",
    "INDV",
-   "IRS",
-   "J",
-   "KNF",
-   "LSPD",
-   "MAYS",
-   "MD",
-   "NEU",
-   "PBH",
-   "PHOE",
-   "PR",
-   "PRLB",
-   "PSN",
-   "PSO",
-   "RBA",
-   "REX",
-   "SITE",
-   "SM",
-   "SNN",
-   "TECK",
-   "TFPM",
-   "TTC",
-   "TXO",
-   "VAL",
-   "VHI",
-   "WLYB",
-   "WTTR",
-   "YETI"
+   "SNDK",
+   "VAL"
   ],
-  "bil_tiada_bar_sesi": 43,
-  "dividen_baharu": 0
+  "bil_tiada_bar_sesi": 4,
+  "dividen_baharu": 28
  },
  "sejarah": {
-  "dijana": "2026-12-01 16:19 UTC",
+  "dijana": "2026-12-02 02:41 UTC",
   "bil_ticker": 1,
   "diminta": [
    "SUPN"
