@@ -13273,3 +13273,17 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-01,FLQL,tukar_nama,Franklin Core U.S. Enhanced Equity ETF,Cboe BZX,1,0
 2026-12-01,HFSP,buang,TradersAI Large Cap Equity & Cash ETF,NASDAQ,1,0
 2026-12-01,OPHI,tukar_nama,OptiPhi Computing Ltd. - Ordinary Shares,NASDAQ,0,1
+2026-12-02,CPQL,tambah,Counterpoint Quantitative Large Equity ETF,NYSE Arca,1,0
+2026-12-02,DINK,tambah,Roundhill S&P 500 Defensive Income ETF,Cboe BZX,1,0
+2026-12-02,DRFT,tambah,The Sector Rotation Long/Short ETF,NYSE Arca,1,0
+2026-12-02,GSEF,tambah,GuideStone Funds Equity Index ETF,NYSE Arca,1,0
+2026-12-02,GSGF,tambah,GuideStone Funds Growth Equity Index ETF,NYSE Arca,1,0
+2026-12-02,GSVF,tambah,GuideStone Funds Value Equity Index ETF,NYSE Arca,1,0
+2026-12-02,GSXF,tambah,GuideStone Funds International Equity Index ETF,NYSE Arca,1,0
+2026-12-02,AES,buang,The AES Corporation Common Stock,NYSE,0,1
+2026-12-02,IBMO,buang,iShares iBonds Dec 2026 Term Muni Bond ETF,Cboe BZX,1,0
+2026-12-02,NG,buang,Novagold Resources Inc.,NYSE American,0,1
+2026-12-02,NMZ.R,buang,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",NYSE,0,0
+2026-12-02,PBT,buang,Permian Basin Royalty Trust Common Stock,NYSE,0,1
+2026-12-02,SST,buang,"System1, Inc. Class A Common Stock",NYSE,0,1
+2026-12-02,JPMB,tukar_nama,JPMorgan Active USD Emerging Markets Bond ETF,NYSE Arca,1,0

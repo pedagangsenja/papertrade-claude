@@ -250,7 +250,6 @@ AER,AerCap Holdings N.V. Ordinary Shares,NYSE,0,1,2026-10-27
 AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",NYSE,0,1,2026-10-27
 AERT,"Aeries Technology, Inc. - Class A Ordinary Share",NASDAQ,0,1,2026-10-27
 AERTW,"Aeries Technology, Inc. - Warrant",NASDAQ,0,0,2026-10-27
-AES,The AES Corporation Common Stock,NYSE,0,1,2026-10-27
 AESB,Harbor AlphaEdge Small Cap Core ETF,NYSE Arca,1,0,2026-10-27
 AESG,Harbor AlphaEdge Small Cap Growth ETF,NYSE Arca,1,0,2026-10-27
 AESI,Atlas Energy Solutions Inc. Common Stock,NYSE,0,1,2026-10-27
@@ -2526,6 +2525,7 @@ CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,NYSE Arca,1,0,2026
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,NYSE Arca,1,0,2026-10-27
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,NYSE Arca,1,0,2026-10-27
 CPOP,"Pop Culture Group Co., Ltd - Class A Ordinary Shares",NASDAQ,0,1,2026-10-27
+CPQL,Counterpoint Quantitative Large Equity ETF,NYSE Arca,1,0,2026-12-02
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,NYSE Arca,1,0,2026-10-27
 CPRI,Capri Holdings Limited Ordinary Shares,NYSE,0,1,2026-10-27
 CPRJ,Calamos Russell 2000 Structured Alt Protection ETF  July,NYSE Arca,1,0,2026-10-27
@@ -3061,6 +3061,7 @@ DIG,ProShares Ultra Energy,NYSE Arca,1,0,2026-10-27
 DIHP,Dimensional International High Profitability ETF,Cboe BZX,1,0,2026-10-27
 DIM,WisdomTree International MidCap Dividend Fund,NYSE Arca,1,0,2026-10-27
 DIN,"Dine Brands Global, Inc. Common Stock",NYSE,0,1,2026-10-27
+DINK,Roundhill S&P 500 Defensive Income ETF,Cboe BZX,1,0,2026-12-02
 DINO,HF Sinclair Corporation Common Stock,NYSE,0,1,2026-10-27
 DINT,Davis Select International ETF,Cboe BZX,1,0,2026-10-27
 DIOD,Diodes Incorporated - Common Stock,NASDAQ,0,1,2026-10-27
@@ -3195,6 +3196,7 @@ DRDB,Roman DBDR Acquisition Corp. II - Ordinary shares,NASDAQ,0,0,2026-10-27
 DRDBU,Roman DBDR Acquisition Corp. II - Unit,NASDAQ,0,0,2026-10-27
 DRDBW,Roman DBDR Acquisition Corp. II - Warrants,NASDAQ,0,0,2026-10-27
 DRES,GMO Domestic Resilience ETF,NYSE Arca,1,0,2026-10-27
+DRFT,The Sector Rotation Long/Short ETF,NYSE Arca,1,0,2026-12-02
 DRGN,Themes China Generative Artificial Intelligence ETF,Cboe BZX,1,0,2026-10-27
 DRH,Diamondrock Hospitality Company - Common Stock,NASDAQ,0,1,2026-10-27
 DRI,"Darden Restaurants, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -5016,10 +5018,12 @@ GSBD,"Goldman Sachs BDC, Inc. Common Stock",NYSE,0,1,2026-10-27
 GSC,Goldman Sachs Small Cap Equity ETF,NYSE Arca,1,0,2026-10-27
 GSCZ,Goldman Sachs Securitized Income ETF,NYSE Arca,1,0,2026-11-19
 GSEE,Goldman Sachs MarketBeta Emerging Markets Equity ETF,Cboe BZX,1,0,2026-10-27
+GSEF,GuideStone Funds Equity Index ETF,NYSE Arca,1,0,2026-12-02
 GSEP,FT Vest U.S. Equity Moderate Buffer ETF - September,Cboe BZX,1,0,2026-10-27
 GSEU,Goldman Sachs ActiveBeta Europe Equity ETF,NYSE Arca,1,0,2026-10-27
 GSEW,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,Cboe BZX,1,0,2026-10-27
 GSG,iShares GSCI Commodity-Indexed Trust Fund,NYSE Arca,1,0,2026-10-27
+GSGF,GuideStone Funds Growth Equity Index ETF,NYSE Arca,1,0,2026-12-02
 GSGO,Goldman Sachs Growth Opportunities ETF,NASDAQ,1,0,2026-10-27
 GSHD,"Goosehead Insurance, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
 GSHR,Gesher Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
@@ -5049,7 +5053,9 @@ GSST,Goldman Sachs Ultra Short Bond ETF,Cboe BZX,1,0,2026-10-27
 GSUI,Grayscale Sui Staking ETF,NYSE Arca,1,0,2026-10-27
 GSUN,Golden Sun Technology Group Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,Cboe BZX,1,0,2026-10-27
+GSVF,GuideStone Funds Value Equity Index ETF,NYSE Arca,1,0,2026-12-02
 GSWO,Goldman Sachs ActiveBeta World Equity ETF,Cboe BZX,1,0,2026-10-27
+GSXF,GuideStone Funds International Equity Index ETF,NYSE Arca,1,0,2026-12-02
 GSY,Invesco Ultra Short Duration ETF,NYSE Arca,1,0,2026-10-27
 GT,The Goodyear Tire & Rubber Company - Common Stock,NASDAQ,0,1,2026-10-27
 GTBP,"GT Biopharma, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -5591,7 +5597,6 @@ IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10
 IBLC,iShares Blockchain and Tech ETF,NYSE Arca,1,0,2026-10-27
 IBLY,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF,Cboe BZX,1,0,2026-11-11
 IBM,International Business Machines Corporation Common Stock,NYSE,0,1,2026-10-27
-IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,Cboe BZX,1,0,2026-10-27
 IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,Cboe BZX,1,0,2026-10-27
 IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,Cboe BZX,1,0,2026-10-27
 IBMR,iShares iBonds Dec 2029 Term Muni Bond ETF,Cboe BZX,1,0,2026-10-27
@@ -6311,7 +6316,7 @@ JPIE,JPMorgan Income ETF,NYSE Arca,1,0,2026-10-27
 JPIN,JPMorgan Diversified Return International Equity ETF,NYSE Arca,1,0,2026-10-27
 JPLD,JPMorgan Limited Duration Bond ETF,NYSE Arca,1,0,2026-10-27
 JPM,JP Morgan Chase & Co. Common Stock,NYSE,0,1,2026-10-27
-JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,NYSE Arca,1,0,2026-10-27
+JPMB,JPMorgan Active USD Emerging Markets Bond ETF,NYSE Arca,1,0,2026-10-27
 JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,NYSE Arca,1,0,2026-10-27
 JPND,MicroSectors -3x Short Japan ETNs,Cboe BZX,1,0,2026-10-27
 JPNU,MicroSectors 3x Long Japan ETNs,Cboe BZX,1,0,2026-10-27
@@ -7857,7 +7862,6 @@ NFTY,First Trust India Nifty 50 Equal Weight ETF,NASDAQ,1,0,2026-10-27
 NFX,Corgi NFLX 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 NFXL,Direxion Daily NFLX Bull 2X ETF,NASDAQ,1,0,2026-10-27
 NFXS,Direxion Daily NFLX Bear 1X ETF,NASDAQ,1,0,2026-10-27
-NG,Novagold Resources Inc.,NYSE American,0,1,2026-10-27
 NGEN,NervGen Pharma Corp. - Common stock,NASDAQ,0,1,2026-10-27
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",NYSE,0,1,2026-10-27
 NGHT,Nicholas Bitcoin and Treasuries AfterDark ETF,NASDAQ,1,0,2026-10-27
@@ -7942,7 +7946,6 @@ NMS,Nuveen Minnesota Quality Municipal Income Fund ,NYSE,0,0,2026-10-27
 NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,NYSE,0,0,2026-10-27
 NMTC,NeuroOne Medical Technologies Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",NYSE,0,0,2026-10-27
-NMZ.R,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",NYSE,0,0,2026-11-04
 NN,NextNav Inc. - Common stock,NASDAQ,0,1,2026-10-27
 NNBR,"NN, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NNDM,Nano Dimension Ltd. - American Depositary Shares,NASDAQ,0,1,2026-10-27
@@ -8638,7 +8641,6 @@ PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,0,1,2026-10-27
 PBR.A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,NYSE,0,0,2026-10-27
 PBSC,Pacer Barings Secured Credit Flex ETF,NASDAQ,1,0,2026-10-27
 PBSE,PGIM S&P 500 Buffer 20 ETF - September,Cboe BZX,1,0,2026-10-27
-PBT,Permian Basin Royalty Trust Common Stock,NYSE,0,1,2026-10-27
 PBTP,Invesco 0-5 Yr US TIPS ETF,Cboe BZX,1,0,2026-10-27
 PBUB,Portfolio Building Block US Banks ETF,NASDAQ,1,0,2026-10-27
 PBUS,Invesco MSCI USA ETF,Cboe BZX,1,0,2026-10-27
@@ -10744,7 +10746,6 @@ SSPC,Leverage Shares 2X Short SPCX Daily ETF,Cboe BZX,1,0,2026-10-27
 SSPY,Stratified LargeCap Index ETF,NYSE Arca,1,0,2026-10-27
 SSRM,SSR Mining Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 SSS,CYBER HORNET S&P 500 and Solana 75/25 Strategy ETF,NASDAQ,1,0,2026-10-27
-SST,"System1, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 SSTK,"Shutterstock, Inc. Common Stock",NYSE,0,1,2026-10-27
 SSUS,Day Hagan Smart Sector ETF,NYSE Arca,1,0,2026-10-27
 SSXU,Day Hagan Smart Sector International ETF,NYSE Arca,1,0,2026-10-27
