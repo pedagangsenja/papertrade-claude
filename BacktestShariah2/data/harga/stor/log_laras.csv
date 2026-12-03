@@ -44,3 +44,4 @@ masa,ticker,nisbah,bar,serak,keputusan,sumber
 2026-12-01 07:49 UTC,CWT,1.0,40,0.0,lepas,"kuarantin 2026-11-16: sejarah segar konsisten dengan bar stor dipercayai (< 2026-11-16): nisbah 1, serak 0.0000, 40 bar; bar >= 2026-11-16 diganti"
 2026-12-02 04:18 UTC,SBLK,0.964029,519,0.0,faktor,dividen_khas 2026-12-01 (yfinance dividen)
 2026-12-02 04:18 UTC,VAL,1.0,0,0.0,kuarantin,mula 2026-11-30: direktori Nasdaq buang 2026-12-01 dalam tetingkap bar baharu 20261130..20261201; bar stor tidak ditimpa
+2026-12-03 05:41 UTC,FTW,0.963343,519,0.0,faktor,dividen_khas 2026-12-02 (yfinance dividen)
