@@ -1,9 +1,15 @@
 {
- "hari_terakhir": "2026-12-01",
- "dijana": "2026-12-03 02:39 UTC",
- "hari": [],
- "ditambah": [],
- "ditamatkan": [],
+ "hari_terakhir": "2026-12-02",
+ "dijana": "2026-12-03 03:13 UTC",
+ "hari": [
+  "2026-12-02"
+ ],
+ "ditambah": [
+  "AA"
+ ],
+ "ditamatkan": [
+  "TECH"
+ ],
  "calon": 0,
  "gagal": [],
  "ua_rahsia": true
