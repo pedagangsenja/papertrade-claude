@@ -67,7 +67,7 @@ AORT,tiada_maklumat,,0,0,1,0
 AOS,disahkan_etf,SPUS,1,1,1,1
 AOSL,tiada_maklumat,,0,0,1,1
 APA,sp500_tiada_spus,,0,1,1,1
-APC,tiada_maklumat,,0,0,1,0
+APC,tiada_maklumat,,0,0,1,1
 APD,disahkan_etf,SPUS,1,1,1,1
 APG,tiada_maklumat,,0,0,1,1
 APOG,tiada_maklumat,,0,0,1,1
@@ -83,7 +83,7 @@ ARLP,tiada_maklumat,,0,0,1,1
 ARM,tiada_maklumat,,0,0,1,1
 ARQT,tiada_maklumat,,0,0,1,1
 ARTNA,tiada_maklumat,,0,0,1,1
-ARW,tiada_maklumat,,0,0,1,0
+ARW,tiada_maklumat,,0,0,1,1
 AS,tiada_maklumat,,0,0,1,1
 ASAN,tiada_maklumat,,0,0,1,1
 ASC,tiada_maklumat,,0,0,1,1
@@ -252,7 +252,7 @@ DOCU,tiada_maklumat,,0,0,1,1
 DORM,tiada_maklumat,,0,0,1,1
 DOV,disahkan_etf,SPUS,1,1,1,1
 DOX,tiada_maklumat,,0,0,1,1
-DQ,tiada_maklumat,,0,0,1,0
+DQ,tiada_maklumat,,0,0,1,1
 DRD,tiada_maklumat,,0,0,1,0
 DSGX,tiada_maklumat,,0,0,1,1
 DT,tiada_maklumat,,0,0,1,1
@@ -305,7 +305,7 @@ FC,tiada_maklumat,,0,0,1,1
 FCEL,tiada_maklumat,,0,0,1,1
 FCX,disahkan_etf,SPUS,1,1,1,1
 FEDU,tiada_maklumat,,0,0,1,0
-FEIM,tiada_maklumat,,0,0,1,0
+FEIM,tiada_maklumat,,0,0,1,1
 FELE,tiada_maklumat,,0,0,1,1
 FERG,disahkan_etf,SPUS,1,1,1,1
 FET,tiada_maklumat,,0,0,1,1
@@ -323,7 +323,7 @@ FORM,tiada_maklumat,,0,0,1,1
 FORR,tiada_maklumat,,0,0,1,0
 FOX,sp500_tiada_spus,,0,1,1,1
 FOXA,sp500_tiada_spus,,0,1,1,1
-FPS,tiada_maklumat,,0,0,1,0
+FPS,tiada_maklumat,,0,0,1,1
 FRD,tiada_maklumat,,0,0,1,0
 FRPT,tiada_maklumat,,0,0,1,1
 FSLR,disahkan_etf,SPTE+SPUS,1,1,1,1
@@ -391,7 +391,7 @@ HTLD,tiada_maklumat,,0,0,1,0
 HUBB,disahkan_etf,SPUS,1,1,1,1
 HUBG,tiada_maklumat,,0,0,1,1
 HURC,tiada_maklumat,,0,0,1,1
-HVT,tiada_maklumat,,0,0,1,1
+HVT,tiada_maklumat,,0,0,1,0
 HWKN,tiada_maklumat,,0,0,1,1
 HXL,tiada_maklumat,,0,0,1,0
 HY,tiada_maklumat,,0,0,1,1
@@ -508,7 +508,7 @@ MGNI,tiada_maklumat,,0,0,1,1
 MGRT,tiada_maklumat,,0,0,1,1
 MGY,tiada_maklumat,,0,0,1,1
 MHK,tiada_maklumat,,0,0,1,1
-MHO,tiada_maklumat,,0,0,1,1
+MHO,tiada_maklumat,,0,0,1,0
 MKC,disahkan_etf,SPUS,1,1,1,1
 MKTW,tiada_maklumat,,0,0,1,1
 MLM,sp500_tiada_spus,,0,1,1,1
@@ -531,7 +531,7 @@ MSM,tiada_maklumat,,0,0,1,1
 MSTR,tiada_maklumat,,0,0,1,1
 MT,tiada_maklumat,,0,0,1,1
 MTDR,tiada_maklumat,,0,0,1,1
-MTH,tiada_maklumat,,0,0,1,1
+MTH,tiada_maklumat,,0,0,1,0
 MTRN,tiada_maklumat,,0,0,1,0
 MTUS,tiada_maklumat,,0,0,1,0
 MTW,tiada_maklumat,,0,0,1,1
@@ -568,12 +568,12 @@ NPO,tiada_maklumat,,0,0,1,1
 NRDS,tiada_maklumat,,0,0,1,0
 NRP,tiada_maklumat,,0,0,1,1
 NSIT,tiada_maklumat,,0,0,1,1
-NSYS,tiada_maklumat,,0,0,1,0
+NSYS,tiada_maklumat,,0,0,1,1
 NTCT,tiada_maklumat,,0,0,1,1
 NTR,tiada_maklumat,,0,0,1,1
 NUE,disahkan_etf,SPUS,1,1,1,1
 NVDA,disahkan_etf,SPTE+SPUS,1,1,1,1
-NVEC,tiada_maklumat,,0,0,1,0
+NVEC,tiada_maklumat,,0,0,1,1
 NVO,tiada_maklumat,,0,0,1,1
 NVRI,tiada_maklumat,,0,0,1,1
 NVS,tiada_maklumat,,0,0,1,1
@@ -700,7 +700,7 @@ RYAAY,tiada_maklumat,,0,0,1,1
 RYZ,tiada_maklumat,,0,0,1,1
 S,tiada_maklumat,,0,0,1,1
 SA,tiada_maklumat,,0,0,1,1
-SAIA,tiada_maklumat,,0,0,1,0
+SAIA,tiada_maklumat,,0,0,1,1
 SAIH,tiada_maklumat,,0,0,1,1
 SAIL,tiada_maklumat,,0,0,1,1
 SANM,tiada_maklumat,,0,0,1,1
@@ -735,7 +735,7 @@ SLVM,tiada_maklumat,,0,0,1,1
 SM,tiada_maklumat,,0,0,1,1
 SMCI,sp500_tiada_spus,,0,1,1,1
 SMID,tiada_maklumat,,0,0,1,1
-SN,disahkan_etf,SPUS,1,0,1,1
+SN,disahkan_etf,SPUS,1,1,1,1
 SNA,sp500_tiada_spus,,0,1,1,1
 SNDK,disahkan_etf,SPTE+SPUS,1,1,1,1
 SNDR,tiada_maklumat,,0,0,1,1
@@ -783,7 +783,7 @@ TDC,tiada_maklumat,,0,0,1,1
 TDS,tiada_maklumat,,0,0,1,1
 TDW,tiada_maklumat,,0,0,1,1
 TEAM,tiada_maklumat,,0,0,1,1
-TECH,disahkan_etf,SPUS,1,1,1,0
+TECH,tiada_maklumat,,0,0,1,0
 TECK,tiada_maklumat,,0,0,1,1
 TEL,disahkan_etf,SPTE+SPUS,1,1,1,1
 TENB,tiada_maklumat,,0,0,1,1
@@ -794,7 +794,7 @@ TGLS,tiada_maklumat,,0,0,1,1
 TGTX,tiada_maklumat,,0,0,1,1
 THO,tiada_maklumat,,0,0,1,1
 THRM,tiada_maklumat,,0,0,1,1
-TILE,tiada_maklumat,,0,0,1,0
+TILE,tiada_maklumat,,0,0,1,1
 TIMB,tiada_maklumat,,0,0,1,1
 TKR,tiada_maklumat,,0,0,1,0
 TLK,tiada_maklumat,,0,0,1,1
@@ -867,7 +867,7 @@ WDC,sp500_tiada_spus,,0,1,1,1
 WDFC,tiada_maklumat,,0,0,1,1
 WDS,tiada_maklumat,,0,0,1,1
 WEC,sp500_tiada_spus,,0,1,1,1
-WERN,tiada_maklumat,,0,0,1,1
+WERN,tiada_maklumat,,0,0,1,0
 WFG,tiada_maklumat,,0,0,1,1
 WFRD,tiada_maklumat,,0,0,1,1
 WGO,tiada_maklumat,,0,0,1,1
@@ -887,7 +887,7 @@ WPP,tiada_maklumat,,0,0,1,1
 WRBY,tiada_maklumat,,0,0,1,1
 WS,tiada_maklumat,,0,0,1,1
 WSM,disahkan_etf,SPUS,1,1,1,1
-WSO,tiada_maklumat,,0,0,1,0
+WSO,tiada_maklumat,,0,0,1,1
 WST,disahkan_etf,SPUS,1,1,1,1
 WTS,tiada_maklumat,,0,0,1,1
 WTTR,tiada_maklumat,,0,0,1,1
