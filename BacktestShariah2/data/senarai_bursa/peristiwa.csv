@@ -13298,3 +13298,35 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-02,DSGR,buang,"Distribution Solutions Group, Inc. - Common Stock",NASDAQ,0,1
 2026-12-02,GRABW,buang,Grab Holdings Limited - Warrant,NASDAQ,0,0
 2026-12-02,PSNL,buang,"Personalis, Inc. - Common Stock",NASDAQ,0,1
+2026-12-03,AECO,tambah,Wedbush Analog Economy ETF,F,1,0
+2026-12-03,CPQI,tambah,Counterpoint Quantitative International Equity ETF,NYSE Arca,1,0
+2026-12-03,DDRX,tambah,Themes Memory ETF,Cboe BZX,1,0
+2026-12-03,ELRY,tambah,"Elroy Air, Inc. - Common Stock",NASDAQ,0,1
+2026-12-03,ELRYW,tambah,"Elroy Air, Inc. - Warrant",NASDAQ,0,0
+2026-12-03,FCEX,tambah,Tradr 2X Long FCEL Daily ETF,Cboe BZX,1,0
+2026-12-03,JIDG,tambah,John Hancock International Dynamic Growth Select ETF,NYSE Arca,1,0
+2026-12-03,MEMT,tambah,Tradr Triple Threat 2X Long Memory Daily ETF,Cboe BZX,1,0
+2026-12-03,MLRX,tambah,iShares MSCI USA Select Screened ETF,NYSE Arca,1,0
+2026-12-03,MRVQ,tambah,Tradr 2X Short MRVL Daily ETF,Cboe BZX,1,0
+2026-12-03,NG,tambah,NovaGold Corp Voting Common Stock,NYSE,0,1
+2026-12-03,OAKB,tambah,Oakmark Bond Fund: ETF Class Shares,NYSE Arca,1,0
+2026-12-03,OPTC,tambah,Themes Optical ETF,Cboe BZX,1,0
+2026-12-03,PBT,tambah,"PBT Land and Minerals, Inc. Class A Common Stock",NYSE,0,1
+2026-12-03,PFDM,tambah,Pathfinder Disciplined Midcap Equity ETF,NASDAQ,1,0
+2026-12-03,QUAT,tambah,Tradr Triple Threat 2X Long Quantum Daily ETF,Cboe BZX,1,0
+2026-12-03,SPAT,tambah,Tradr Triple Threat 2X Long Space Daily ETF,Cboe BZX,1,0
+2026-12-03,SUPA,tambah,"Superplanet, Inc. - Common Stock",NASDAQ,0,1
+2026-12-03,VLOX,tambah,Tradr 2X Long VLO Daily ETF,Cboe BZX,1,0
+2026-12-03,XPU,tambah,KICK CPU Index ETF,NASDAQ,1,0
+2026-12-03,XVAI,tambah,FT Vest ANT & Target Income ETF,Cboe BZX,1,0
+2026-12-03,BNT,buang,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,NYSE,0,1
+2026-12-03,BZFDW,buang,"BuzzFeed, Inc. - Warrant",NASDAQ,0,0
+2026-12-03,CINGW,buang,Cingulate Inc. - Warrants,NASDAQ,0,0
+2026-12-03,IPXG,buang,Inection Point Acquisition Corp. VII  - Class A Ordinary Shares,NASDAQ,0,0
+2026-12-03,IPXGU,buang,Inection Point Acquisition Corp. VII  - Unit,NASDAQ,0,0
+2026-12-03,IPXGW,buang,Inection Point Acquisition Corp. VII  - Warrant,NASDAQ,0,0
+2026-12-03,PIIIW,buang,P3 Health Partners Inc. - Warrant,NASDAQ,0,0
+2026-12-03,SLE,buang,"Super League Enterprise, Inc. - Common Stock",NASDAQ,0,1
+2026-12-03,TECH,buang,Bio-Techne Corp - Common Stock,NASDAQ,0,1
+2026-12-03,BN,tukar_nama,Brookfield Corporation Ltd. Class A Limited Voting Shares,NYSE,0,1
+2026-12-03,NVGS,tukar_nama,Navigator Gas plc Ordinary Shares,NYSE,0,1
