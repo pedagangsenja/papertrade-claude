@@ -1,37 +1,37 @@
 {
  "RS_10": {
-  "sesi_terakhir": "2026-12-01",
-  "ekuiti": 0.992297,
+  "sesi_terakhir": "2026-12-02",
+  "ekuiti": 0.988185,
   "dipegang": 10,
   "keluar": 7
  },
  "RAWAK_10": {
-  "sesi_terakhir": "2026-12-01",
-  "ekuiti": 0.930906,
+  "sesi_terakhir": "2026-12-02",
+  "ekuiti": 0.978671,
   "dipegang": 10,
-  "keluar": 10
+  "keluar": 9
  },
  "GABUNGAN_10": {
-  "sesi_terakhir": "2026-12-01",
-  "ekuiti": 1.006673,
+  "sesi_terakhir": "2026-12-02",
+  "ekuiti": 0.984681,
   "dipegang": 10,
-  "keluar": 35
+  "keluar": 34
  },
  "TOP1_10": {
-  "sesi_terakhir": "2026-12-01",
-  "ekuiti": 1.020663,
-  "dipegang": 10,
-  "keluar": 56
+  "sesi_terakhir": "2026-12-02",
+  "ekuiti": 1.027489,
+  "dipegang": 9,
+  "keluar": 57
  },
  "RAWAK_KAEDAH_10": {
-  "sesi_terakhir": "2026-12-01",
-  "ekuiti": 0.932076,
+  "sesi_terakhir": "2026-12-02",
+  "ekuiti": 0.942347,
   "dipegang": 10,
   "keluar": 10
  },
  "RISIKO_10": {
-  "sesi_terakhir": "2026-12-01",
-  "ekuiti": 1.023236,
+  "sesi_terakhir": "2026-12-02",
+  "ekuiti": 1.02218,
   "dipegang": 10,
   "keluar": 7
  }

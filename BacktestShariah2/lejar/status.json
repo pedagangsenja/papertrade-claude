@@ -108,8 +108,8 @@
    "sesi_terakhir_lama": "2026-12-01"
   }
  ],
- "sesi_terakhir": "2026-11-27",
- "kemaskini": "2026-12-03 20:21 MYT",
+ "sesi_terakhir": "2026-12-02",
+ "kemaskini": "2026-12-04 01:45 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -514,6 +514,45 @@
    "ralat": [],
    "nota": [],
    "masa_s": 599
+  },
+  {
+   "sesi": "2026-11-30",
+   "beli": 2644,
+   "tutup": 172,
+   "langkau": 34,
+   "isyarat": 11283,
+   "terbuka": 64018,
+   "tunggu": 2375,
+   "kaedah_isyarat": 183,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 264
+  },
+  {
+   "sesi": "2026-12-01",
+   "beli": 2326,
+   "tutup": 343,
+   "langkau": 49,
+   "isyarat": 12520,
+   "terbuka": 66001,
+   "tunggu": 2706,
+   "kaedah_isyarat": 191,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 273
+  },
+  {
+   "sesi": "2026-12-02",
+   "beli": 2634,
+   "tutup": 575,
+   "langkau": 72,
+   "isyarat": 12104,
+   "terbuka": 68060,
+   "tunggu": 2410,
+   "kaedah_isyarat": 195,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 278
   }
  ]
 }
