@@ -13330,3 +13330,22 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-03,TECH,buang,Bio-Techne Corp - Common Stock,NASDAQ,0,1
 2026-12-03,BN,tukar_nama,Brookfield Corporation Ltd. Class A Limited Voting Shares,NYSE,0,1
 2026-12-03,NVGS,tukar_nama,Navigator Gas plc Ordinary Shares,NYSE,0,1
+2026-12-04,CPMN,tambah,WisdomTree Efficient Copper Plus Copper Miners Fund,Cboe BZX,1,0
+2026-12-04,FDVS,tambah,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ,0,1
+2026-12-04,HYUG,tambah,Leverage Shares Hyundai Group ETF,Cboe BZX,1,0
+2026-12-04,NTH,tambah,"Nth Cycle Holdings, Inc. Common Stock",NYSE,0,1
+2026-12-04,NTH.W,tambah,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,0,0
+2026-12-04,SAMU,tambah,Leverage Shares Samsung Group ETF,Cboe BZX,1,0
+2026-12-04,SKHH,tambah,Leverage Shares SK Group ETF,Cboe BZX,1,0
+2026-12-04,BBAI.W,buang,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",NYSE,0,0
+2026-12-04,CCHH,buang,CCH Holdings Ltd - Class A Ordinary Shares,NASDAQ,0,1
+2026-12-04,CPHY,buang,F/m Compoundr High Yield Bond ETF,NASDAQ,1,0
+2026-12-04,GPMT,buang,Granite Point Mortgage Trust Inc. Common Stock,NYSE,0,1
+2026-12-04,KCA.U,buang,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",NYSE,0,0
+2026-12-04,KCAC.U,buang,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",NYSE,0,0
+2026-12-04,KCAC.W,buang,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,0,0
+2026-12-04,OXLCZ,buang,Oxford Lane Capital Corp. - 5.00% Notes due 2027,NASDAQ,0,0
+2026-12-04,SITC,buang,SITE Centers Corp. Common Stock,NYSE,0,1
+2026-12-04,THNR,buang,Amplify Weight Loss Drug & Treatment ETF,NYSE Arca,1,0
+2026-12-04,UDI,buang,USCF Dividend Income Fund,NYSE Arca,1,0
+2026-12-04,EHGO,tukar_nama,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ,0,1

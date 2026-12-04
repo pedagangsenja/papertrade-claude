@@ -1126,7 +1126,6 @@ BAY,Corgi Bay Area Based ETF,Cboe BZX,1,0,2026-10-27
 BB,BlackBerry Limited Common Stock,NYSE,0,1,2026-10-27
 BBAG,JPMorgan BetaBuilders U.S. Aggregate Bond ETF,Cboe BZX,1,0,2026-10-27
 BBAI,"BigBear.ai, Inc. Common Stock",NYSE,0,1,2026-10-27
-BBAI.W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",NYSE,0,0,2026-10-27
 BBAR,Banco BBVA Argentina S.A. ADS,NYSE,0,1,2026-10-27
 BBAX,JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF,Cboe BZX,1,0,2026-10-27
 BBB,CYBER HORNET S&P 500 and Bitcoin 75/25 Strategy ETF,NASDAQ,1,0,2026-10-27
@@ -2036,7 +2035,6 @@ CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,NASDAQ,0,1,2026-10-27
 CCFE,Concourse Capital Focused Equity ETF,NASDAQ,1,0,2026-10-27
 CCG,Cheche Group Inc. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 CCGWW,Cheche Group Inc. - Warrant,NASDAQ,0,0,2026-10-27
-CCHH,CCH Holdings Ltd - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 CCHP,Global X China Semiconductor ETF,NASDAQ,1,0,2026-11-19
 CCI,Crown Castle Inc. Common Stock,NYSE,0,1,2026-10-27
 CCID,Carlyle Credit Income Fund 7.375% Series D Term Preferred Shares due 2028,NYSE,0,0,2026-10-27
@@ -2514,12 +2512,12 @@ CPER,United States Copper Index Fund ETV,NYSE Arca,1,0,2026-10-27
 CPF,Central Pacific Financial Corp New,NYSE,0,1,2026-10-27
 CPHC,Canterbury Park Holding Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 CPHI,"China Pharma Holdings, Inc. Common Stock",NYSE American,0,1,2026-10-27
-CPHY,F/m Compoundr High Yield Bond ETF,NASDAQ,1,0,2026-11-25
 CPII,American Beacon Ionic Inflation Protection ETF,NYSE Arca,1,0,2026-10-27
 CPIX,Cumberland Pharmaceuticals Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 CPK,Chesapeake Utilities Corporation Common Stock,NYSE,0,1,2026-10-27
 CPLB,NYLIM MacKay Core Plus Bond ETF,NYSE Arca,1,0,2026-10-27
 CPLS,AB Core Plus Bond ETF,NASDAQ,1,0,2026-10-27
+CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,Cboe BZX,1,0,2026-12-04
 CPNG,"Coupang, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,NYSE Arca,1,0,2026-10-27
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,NYSE Arca,1,0,2026-10-27
@@ -3480,7 +3478,7 @@ EGY,"VAALCO Energy, Inc.  Common Stock",NYSE,0,1,2026-10-27
 EH,EHang Holdings Limited - ADS,NASDAQ,0,1,2026-10-27
 EHC,Encompass Health Corporation Common Stock,NYSE,0,1,2026-10-27
 EHCC,Global X Ethereum Covered Call ETF,Cboe BZX,1,0,2026-10-27
-EHGO,Eshallgo Inc. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
+EHGO,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 EHI,Western Asset Global High Income Fund Inc Common Stock,NYSE,0,0,2026-10-27
 EHLD,Euroholdings Ltd. - Common Stock,NASDAQ,0,1,2026-10-27
 EHLS,Even Herd Long Short ETF,NASDAQ,1,0,2026-10-27
@@ -4037,6 +4035,7 @@ FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,NASDAQ,1,0,2026
 FDTX,Fidelity Disruptive Technology ETF,NASDAQ,1,0,2026-10-27
 FDUS,Fidus Investment Corporation - Closed End Fund,NASDAQ,0,0,2026-10-27
 FDV,Federated Hermes U.S. Strategic Dividend ETF,NYSE Arca,1,0,2026-10-27
+FDVS,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-12-04
 FDVV,Fidelity High Dividend ETF,NYSE Arca,1,0,2026-10-27
 FDX,FedEx Corporation Common Stock,NYSE,0,1,2026-10-27
 FDXF,"FedEx Freight Holding Company, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -4957,7 +4956,6 @@ GPIQ,Goldman Sachs Nasdaq-100 Premium Income ETF,NASDAQ,1,0,2026-10-27
 GPIX,Goldman Sachs S&P 500 Premium Income ETF,NASDAQ,1,0,2026-10-27
 GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",NYSE,0,0,2026-10-27
 GPK,Graphic Packaging Holding Company,NYSE,0,1,2026-10-27
-GPMT,Granite Point Mortgage Trust Inc. Common Stock,NYSE,0,1,2026-10-27
 GPN,Global Payments Inc. Common Stock,NYSE,0,1,2026-10-27
 GPOR,Gulfport Energy Corporation Common Shares,NYSE,0,1,2026-10-27
 GPRE,"Green Plains, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -5522,6 +5520,7 @@ HYSD,Columbia Short Duration High Yield ETF,NYSE Arca,1,0,2026-10-27
 HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock",NYSE,0,0,2026-10-27
 HYTI,FT Vest High Yield & Target Income ETF,NYSE Arca,1,0,2026-10-27
 HYTR,Counterpoint High Yield Trend ETF,NYSE,1,0,2026-10-27
+HYUG,Leverage Shares Hyundai Group ETF,Cboe BZX,1,0,2026-12-04
 HYUP,Xtrackers High Beta High Yield Bond ETF,NYSE Arca,1,0,2026-10-27
 HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,NASDAQ,1,0,2026-10-27
@@ -6415,9 +6414,6 @@ KBWD,Invesco KBW High Dividend Yield Financial ETF,NASDAQ,1,0,2026-10-27
 KBWP,Invesco KBW Property & Casualty Insurance ETF,NASDAQ,1,0,2026-10-27
 KBWY,Invesco KBW Premium Yield Equity REIT ETF,NASDAQ,1,0,2026-10-27
 KC,Kingsoft Cloud Holdings Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
-KCA.U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",NYSE,0,0,2026-10-27
-KCAC.U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",NYSE,0,0,2026-10-27
-KCAC.W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,0,0,2026-10-27
 KCCA,KraneShares California Carbon Allowance Strategy ETF,NYSE Arca,1,0,2026-10-27
 KCE,State Street SPDR S&P Capital Markets ETF,NYSE Arca,1,0,2026-10-27
 KCHP,KICK Korea Semiconductor Index ETF,NYSE Arca,1,0,2026-10-27
@@ -8061,6 +8057,8 @@ NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ,1,0,2026-11-17
 NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,0,1,2026-10-27
 NTGR,"NETGEAR, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
+NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,0,1,2026-12-04
+NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,0,0,2026-12-04
 NTHI,"NeOnc Technologies Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NTIC,Northern Technologies International Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 NTIP,"Network-1 Technologies, Inc. Common Stock",NYSE American,0,1,2026-10-27
@@ -8526,7 +8524,6 @@ OXLCL,Oxford Lane Capital Corp. - 6.75% Notes due 2031,NASDAQ,0,0,2026-10-27
 OXLCM,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031",NASDAQ,0,0,2026-10-27
 OXLCN,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,NASDAQ,0,0,2026-10-27
 OXLCO,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",NASDAQ,0,0,2026-10-27
-OXLCZ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,NASDAQ,0,0,2026-10-27
 OXM,"Oxford Industries, Inc. Common Stock",NYSE,0,1,2026-10-27
 OXSQ,Oxford Square Capital Corp. - Closed End Fund,NASDAQ,0,0,2026-10-27
 OXSQG,Oxford Square Capital Corp. - 5.50% Notes due 2028,NASDAQ,0,0,2026-10-27
@@ -9962,6 +9959,7 @@ SAMO,Samos Energy Acquisition Corporation Class A Ordinary Shares,NYSE,0,0,2026-
 SAMO.U,"Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant",NYSE,0,0,2026-10-27
 SAMO.W,"Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",NYSE,0,0,2026-10-27
 SAMT,Strategas Macro Thematic Opportunities ETF,NYSE Arca,1,0,2026-10-27
+SAMU,Leverage Shares Samsung Group ETF,Cboe BZX,1,0,2026-12-04
 SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",NYSE,0,1,2026-10-27
 SANA,"Sana Biotechnology, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SANG,Sangoma Technologies Corporation - Common Shares,NASDAQ,0,1,2026-10-27
@@ -10301,7 +10299,6 @@ SIO,Touchstone Strategic Income ETF,NYSE Arca,1,0,2026-10-27
 SION,"Sionna Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SIOO,VistaShares Target 15 S&P 100 Distribution ETF,NYSE Arca,1,0,2026-10-27
 SIRI,SiriusXM Holdings Inc. - Common Stock,NASDAQ,0,1,2026-10-27
-SITC,SITE Centers Corp. Common Stock,NYSE,0,1,2026-10-27
 SITE,"SiteOne Landscape Supply, Inc. Common Stock",NYSE,0,1,2026-10-27
 SITM,SiTime Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 SITX,Tradr 2X Long SITM Daily ETF,Cboe BZX,1,0,2026-10-27
@@ -10329,6 +10326,7 @@ SK,Corgi SK hynix 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 SKDD,GraniteShares 2x Short SK Hynix Daily ETF,NASDAQ,1,0,2026-10-27
 SKE,Skeena Resources Limited Common Shares,NYSE,0,1,2026-10-27
 SKF,ProShares UltraShort Financials,NYSE Arca,1,0,2026-10-27
+SKHH,Leverage Shares SK Group ETF,Cboe BZX,1,0,2026-12-04
 SKHL,Direxion Daily SK Hynix Bull 2X ETF,NYSE Arca,1,0,2026-10-27
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,Cboe BZX,1,0,2026-10-27
 SKHU,ProShares Ultra SK hynix,NYSE Arca,1,0,2026-10-27
@@ -11154,7 +11152,6 @@ THM,"International Tower Hill Mines, Ltd. Ordinary Shares (Canada)",NYSE America
 THMR,THOR AdaptiveRisk Dynamic ETF,NYSE,1,0,2026-10-27
 THMZ,Lazard Equity Megatrends ETF,NASDAQ,1,0,2026-10-27
 THNQ,ROBO Global Artificial Intelligence ETF,NYSE Arca,1,0,2026-10-27
-THNR,Amplify Weight Loss Drug & Treatment ETF,NYSE Arca,1,0,2026-10-27
 THO,"Thor Industries, Inc. Common Stock",NYSE,0,1,2026-10-27
 THOR,Thornburg Premium Income Builder ETF,NYSE Arca,1,0,2026-10-27
 THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,NYSE,0,0,2026-10-27
@@ -11634,7 +11631,6 @@ UCRD,VictoryShares Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 UCTT,"Ultra Clean Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 UCTX,Corgi UCTT 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 UDEC,Innovator U.S. Equity Ultra Buffer ETF - December,Cboe BZX,1,0,2026-10-27
-UDI,USCF Dividend Income Fund,NYSE Arca,1,0,2026-10-27
 UDIV,Franklin U.S. Core Dividend Tilt Index ETF,NYSE Arca,1,0,2026-10-27
 UDN,Invesco DB USD Index Bearish ETF,NYSE Arca,1,0,2026-10-27
 UDOW,ProShares UltraPro Dow30,NYSE Arca,1,0,2026-10-27
