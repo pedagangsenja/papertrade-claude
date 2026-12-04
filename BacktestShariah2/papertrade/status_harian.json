@@ -72,36 +72,41 @@
   ]
  },
  "malam": {
-  "sesi": "2026-12-02",
-  "masa": "2026-12-03 12:54 MYT",
+  "sesi": "2026-12-03",
+  "masa": "2026-12-04 13:54 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 549,
+  "masa_kaedah_s": 521,
   "keluar_baru": {
    "M": {},
    "C": {
-    "isyarat": 524,
-    "sasaran": 29,
-    "henti": 124,
-    "masa": 40
+    "isyarat": 483,
+    "henti": 162,
+    "sasaran": 34,
+    "masa": 34
    }
   },
   "keluar_baru_jumlah": {
    "M": 0,
-   "C": 717
+   "C": 713
   },
-  "menunggu": 484,
+  "menunggu": 500,
   "keluar_keluarga": {
-   "M": 334,
-   "N": 383
+   "M": 315,
+   "N": 398
   },
   "menunggu_keluarga": {
-   "M": 84,
-   "N": 400
+   "M": 135,
+   "N": 365
   },
-  "harga_beli_dibetulkan": 253,
-  "harga_beli_beza_besar": 100,
-  "tidak_dibeli": [],
+  "harga_beli_dibetulkan": 224,
+  "harga_beli_beza_besar": 70,
+  "tidak_dibeli": [
+   "PAYX M20",
+   "PAYX M55",
+   "TREX M70",
+   "PAYX M147"
+  ],
   "nota": [
    "M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
@@ -110,53 +115,51 @@
    "C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
+   "C AYI M93: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
    "C SNDK M13: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M19: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
+   "C TEAM M73: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
    "C SNDK M73: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M99: buka stor 172.69 lawan harga_beli 1381.49 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SUPN M106: buka stor 26.99 lawan harga_beli 42.07 (> 15%; split/data tidak sepadan) — tidak dinilai",
-   "C SNDK N119X13: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N75X14: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N119X15: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C VAL N22X14: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C SNDK N75X13: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N75X15: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N75X17: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N16X13: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N16X15: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C VAL N28X14: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N28X17: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N55X13: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C SNDK M01: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N19X13: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N73X13: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C VAL N75X13: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N75X14: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N75X15: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N75X17: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C SNDK N28X14: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C SNDK N28X17: tiada bar 2026-12-02 (harga terkini 2026-12-01)",
-   "C VAL N119X13: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N119X15: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N16X13: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N16X15: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N42X14: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N42X15: tiada bar 2026-12-02 (harga terkini 2026-11-30)",
-   "C VAL N42X17: tiada bar 2026-12-02 (harga terkini 2026-11-30)"
+   "C SNDK N119X13: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N75X14: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N119X15: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C VAL N22X14: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C TEAM N55X13: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
+   "C SNDK N75X13: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N75X15: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N75X17: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N16X13: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N16X15: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C VAL N28X14: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C VAL N28X17: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C VAL N55X13: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C SNDK M01: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N19X13: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C SNDK N73X13: tiada bar 2026-12-03 (harga terkini 2026-12-01)",
+   "C TEAM N19X13: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
+   "C TEAM N16X13: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
+   "C TEAM N16X15: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
+   "C TEAM N73X13: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
+   "C VAL N75X13: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C VAL N75X14: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C VAL N75X15: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C VAL N75X17: tiada bar 2026-12-03 (harga terkini 2026-11-30)",
+   "C TEAM M01: tiada bar 2026-12-03 (harga terkini 2026-12-02)",
+   "C SNDK N28X14: tiada bar 2026-12-03 (harga terkini 2026-12-01)"
   ],
   "tidak_layak_posisi": {
    "ambil_alih": {
-    "ditutup": 3,
+    "ditutup": 0,
     "menunggu": 0,
-    "saham": [
-     "AA"
-    ]
+    "saham": []
    },
    "delist": {
     "ditutup": 0,
     "saham": [],
     "ditahan_tersenarai": [
-     "SUPN (17 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
+     "SUPN (18 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
     ]
    },
    "tidak_cair": {
@@ -168,7 +171,7 @@
     "saham": []
    },
    "faktor": {
-    "dilaras": 21,
+    "dilaras": 0,
     "semak": [],
     "dibuka_semula": []
    },
@@ -178,27 +181,27 @@
    }
   },
   "dagangan_betul": 0,
-  "senarai_beli": 1244,
-  "saham_unik": 378,
+  "senarai_beli": 1428,
+  "saham_unik": 397,
   "senarai_keluarga": {
-   "M": 502,
-   "N": 742
+   "M": 610,
+   "N": 818
   },
   "kaedah_keluarga": {
-   "M": 91,
-   "N": 95
+   "N": 97,
+   "M": 100
   },
-  "kaedah": 186,
-  "belian_semula": 348,
-  "dari_watchlist": 108,
-  "isyarat": 12081,
+  "kaedah": 197,
+  "belian_semula": 417,
+  "dari_watchlist": 101,
+  "isyarat": 12696,
   "ditolak": {
-   "had": 6267,
-   "dipegang": 3983,
-   "kelas_berganda": 33,
-   "ambil_alih": 264,
-   "tidak_cair": 219,
-   "mingguan": 71
+   "tidak_cair": 216,
+   "had": 6673,
+   "dipegang": 4007,
+   "ambil_alih": 286,
+   "kelas_berganda": 46,
+   "mingguan": 40
   },
   "tidak_layak": {
    "AA": "ambil alih",
@@ -240,22 +243,22 @@
    "WLYB": "tidak cair",
    "ZS": "ambil alih"
   },
-  "watchlist": 588,
-  "watchlist_baharu": 264,
-  "watchlist_dibuang": 151,
-  "watchlist_ke_senarai": 108,
+  "watchlist": 595,
+  "watchlist_baharu": 291,
+  "watchlist_dibuang": 183,
+  "watchlist_ke_senarai": 101,
   "minggu_akhir": false,
-  "fail_isyarat": "data/isyarat/2026-12-02_malam.csv.gz"
+  "fail_isyarat": "data/isyarat/2026-12-03_malam.csv.gz"
  },
  "gred": {
-  "tarikh": "2026-12-03",
-  "masa": "2026-12-03 21:51 MYT",
+  "tarikh": "2026-12-04",
+  "masa": "2026-12-04 14:04 MYT",
   "pemangkin": {
-   "D": 1177,
-   "B": 16,
-   "C": 21,
-   "–": 16,
-   "A": 14
+   "D": 1324,
+   "B": 32,
+   "C": 50,
+   "–": 9,
+   "A": 13
   }
  }
 }

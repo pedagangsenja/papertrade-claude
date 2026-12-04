@@ -1,6 +1,6 @@
 {
- "dikemaskini": "2026-12-03 13:19 UTC",
- "bar_terakhir": 20261202,
+ "dikemaskini": "2026-12-04 05:53 UTC",
+ "bar_terakhir": 20261203,
  "laras": {
   "FTW": 1.038052,
   "IIIN": 1.040123,
@@ -11,22 +11,21 @@
   "SUPN"
  ],
  "harga_A.csv": {
-  "ticker_dikemaskini": 427,
-  "bar_terakhir": 20261202
+  "ticker_dikemaskini": 426,
+  "bar_terakhir": 20261203
  },
  "harga_B.csv": {
   "ticker_dikemaskini": 496,
-  "bar_terakhir": 20261202
+  "bar_terakhir": 20261203
  },
  "harga_idx.csv": {
   "ticker_dikemaskini": 2,
-  "bar_terakhir": 20261202
+  "bar_terakhir": 20261203
  },
  "kuarantin": {
   "baru": [],
   "dilepaskan": [],
   "kekal_beku": {
-   "INDV": "sejarah segar bertindih 1 bar < 20 sebelum 2026-11-03",
    "VAL": "sejarah segar bertindih 0 bar < 20 sebelum 2026-11-30",
    "BKHA": "sejarah segar bertindih 0 bar < 20 sebelum 2026-11-11",
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
@@ -36,7 +35,7 @@
  "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 13,
+  "ditampal": 9,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
