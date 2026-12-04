@@ -240,11 +240,67 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
-    "tajuk": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
+    "tajuk": "Democrats Take the Gavel in January With Apple and Meta in Sight—The Hidden Trap Retail Bulls Are Ignoring",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://247wallst.com/investing/2026/12/04/democrats-take-the-gavel-in-january-with-apple-and-meta-in-sight-the-hidden-trap-retail-bulls-are-ignoring/?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-fall-1-43-121320272.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Grab These 4 ETFs to Own Apple Like Warren Buffett",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/grab-4-etfs-own-apple-110800606.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Can Apple Turn $10,000 Into $11 Million Again?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "1 Stat That Makes Apple Hard to Ignore This December",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22&.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "SpaceX’s 2027 EPS Estimate Rose From 15 Cents to $4.45. At 35x, It Trades Cheaper Than Apple",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.tikr.com/blog/spacexs-2027-eps-estimate-rose-from-15-cents-to-4-45-at-35x-it-trades-cheaper-than-apple?ref=yahoofinance&tlnk=yf-261204-2f5v3gw5&.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -625,6 +681,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Has American Eagle Outfitters (AEO) Fallen Far Enough To Trade At A Discount?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/american-eagle-outfitters-aeo-fallen-111643998.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "What American Eagle Outfitters (AEO) Said on Its Q3 Earnings Call",
     "tarikh": "2026-12-02",
     "selepas_tutup": true,
@@ -851,6 +915,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "agilon health (AGL) Stock Looks About Right Given Its Sales Base",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/agilon-health-agl-stock-looks-071626680.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Agilon (AGL) Upgraded to Strong Buy: What Does It Mean for the Stock?",
     "tarikh": "2026-11-26",
     "selepas_tutup": false,
@@ -901,7 +973,16 @@
  "AKAM": {
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Akamai (AKAM) Stock May Be 14% Undervalued On New AI Security Launch",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/akamai-akam-stock-may-14-111650501.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -1346,14 +1427,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -1551,6 +1624,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Is Abercrombie & Fitch (ANF) Undervalued After Strong Q3 Results And Higher Guidance?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-anf-undervalued-strong-061119618.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
     "tarikh": "2026-12-02",
@@ -1967,6 +2048,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "ArcBest (ARCB) Stock Looks Above Fair Value After A 105% Run",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/arcbest-arcb-stock-looks-above-061426872.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Does ArcBest (ARCB) Have the Potential to Rally 29.21% as Wall Street Analysts Expect?",
     "tarikh": "2026-11-26",
@@ -2619,6 +2708,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
@@ -3054,16 +3151,7 @@
  "AZN": {
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "AstraZeneca (LSE:AZN) Could Be 15% Undervalued After Fresh Drug Approval Wins",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 7,
-    "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-lse-azn-could-15-190931041.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -4803,6 +4891,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Can Cummins (CMI) Still Trade At A Discount After Its New Engine Launch?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cummins-cmi-still-trade-discount-071713690.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Should Data Center Power Demand Require Action From Cummins (CMI) Investors?",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
@@ -5315,6 +5411,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Cintas Fell 2% on the FTC’s Suit. UniFirst Has a $310-a-Share Deal at Stake",
+    "tarikh": "2026-12-03",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://www.tikr.com/blog/cintas-fell-2-on-the-ftcs-suit-unifirst-has-a-310-a-share-deal-at-stake?ref=yahoofinance&tlnk=yf-261204-xh5prcfq&.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Cintas Adds Matthew Flannery as Independent Director to Board",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
@@ -5384,14 +5488,6 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/ftc-prepares-lawsuit-block-cintas-194325982.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is Wall Street Bullish or Bearish on Cintas Corporation Stock?",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 7,
-    "url": "https://www.barchart.com/story/news/9030050/is-wall-street-bullish-or-bearish-on-cintas-corporation-stock?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -5685,14 +5781,6 @@
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/worker-settlement-altering-investment-case-111028277.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "DoorDash (DASH) Expands $3.5 Billion Credit Line To Fund Pending Acquisition",
-    "tarikh": "2026-12-01",
-    "selepas_tutup": true,
-    "hari_lalu": 3,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-expands-3-5-211551342.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -5889,14 +5977,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "31 ETFs Add to D.R. Horton (DHI) on Thursday",
-    "tarikh": "2026-11-23",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/31-etfs-add-d-r-110105222.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "D.R. Horton (DHI) Stock Slides as Market Rises: Facts to Know Before You Trade",
     "tarikh": "2026-11-30",
     "selepas_tutup": true,
@@ -5978,6 +6058,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "HF Sinclair (DINO), Why Is The Stock Back In Focus?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-dino-why-stock-111425229.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "HF Sinclair (DINO) Down 23.4% Since Last Earnings Report: Can It Rebound?",
     "tarikh": "2026-11-27",
@@ -6077,6 +6165,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "DOCU Stock Rises Overnight: CEO Touts DocuSign As The Agreement Infrastructure For ‘Enterprise AI Agents’",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/docu-stock-rises-overnight-ceo-touts-docu-sign-as-the-agreement-infrastructure-for-enterprise-ai-agents/cN54VYRR9rh?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Docusign Inc (DOCU) (Q3 2027) Earnings Call Highlights: Record Margins, IAM Momentum and ...",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
@@ -6090,14 +6186,6 @@
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-docu-beats-q3-earnings-212002506.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Here is What to Know Beyond Why Docusign Inc. (DOCU) is a Trending Stock",
-    "tarikh": "2026-11-26",
-    "selepas_tutup": false,
-    "hari_lalu": 8,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-docusign-inc-130005497.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -7538,6 +7626,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-soars-18-1-094400211.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "F5 (FFIV) Down 13.3% Since Last Earnings Report: Can It Rebound?",
     "tarikh": "2026-11-26",
     "selepas_tutup": false,
@@ -7914,7 +8010,16 @@
  "FSLY": {
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Fastly (FSLY) Stock Could Be 39% Overvalued On Cash Flow Outlook",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-stock-could-39-081133830.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -8532,7 +8637,7 @@
   ],
   "analisis": [],
   "orang_dalam": {
-   "bilangan": 1,
+   "bilangan": 6,
    "tarikh": "2026-12-02"
   },
   "institusi": null,
@@ -8712,14 +8817,6 @@
     "hari_lalu": 9,
     "url": "https://finance.yahoo.com/healthcare/articles/trial-match-require-action-gsk-131216370.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "GSK (LSE:GSK) Faces A New Risk As Its AI Supplier Turns Drug Rival",
-    "tarikh": "2026-11-25",
-    "selepas_tutup": false,
-    "hari_lalu": 9,
-    "url": "https://finance.yahoo.com/healthcare/articles/gsk-lse-gsk-faces-risk-121053588.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -8734,7 +8831,16 @@
  "GWW": {
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "W.W. Grainger (GWW) Expands Its AI Push, Is The Stock Fully Priced?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/w-w-grainger-gww-expands-081205014.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -8857,19 +8963,19 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Can Helios Technologies (HLIO) Stay Undervalued After Its Buyback Expansion?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/helios-technologies-hlio-stay-undervalued-081455927.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Helios Technologies (HLIO): Solid Quarterly Results Muted by Ongoing Industrial Recovery Concerns",
     "tarikh": "2026-11-27",
     "selepas_tutup": false,
     "hari_lalu": 7,
     "url": "https://finance.yahoo.com/markets/stocks/articles/helios-technologies-hlio-solid-quarterly-143932872.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Helios Technologies (HLIO) Stock Sees Fair Value Cut After Split Analyst Revisions",
-    "tarikh": "2026-11-23",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/helios-technologies-hlio-stock-sees-100753666.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -9351,6 +9457,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is Biotech Survey Findings Altering The Investment Case For ICON (ICLR)?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/biotech-survey-findings-altering-investment-111615804.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Icon PLC (ICLR) Down 7.2% Since Last Earnings Report: Can It Rebound?",
     "tarikh": "2026-11-26",
     "selepas_tutup": false,
@@ -9372,6 +9486,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "IDEXX Laboratories (IDXX) Authorizes 5 Million More Shares For Repurchase",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/idexx-laboratories-idxx-authorizes-5-101655488.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Why Is Idexx (IDXX) Up 5.6% Since Last Earnings Report?",
     "tarikh": "2026-12-02",
@@ -10748,6 +10870,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "LifeStance Health Group (LFST) Stock Could Be Modestly Undervalued On Cash Flow",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lifestance-health-group-lfst-stock-111544594.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "LifeStance Health Group (LFST) Reassured On Cyber Incident, Is The Stock Fully Priced?",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
@@ -10993,14 +11123,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "LSCC Rides on Balanced Organic & Inorganic Growth: Should You Buy?",
-    "tarikh": "2026-11-23",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/lscc-rides-balanced-organic-inorganic-121500392.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
     "tarikh": "2026-12-01",
     "selepas_tutup": false,
@@ -11243,6 +11365,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "McKesson (MCK) Stock Still Looks Undervalued As Its 369% Five Year Run Continues",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mckesson-mck-stock-still-looks-101454284.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Should Value Investors Buy McKesson (MCK) Stock?",
     "tarikh": "2026-12-02",
@@ -11805,24 +11935,7 @@
  "MSFT": {
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-sinks-market-214503735.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -12622,6 +12735,22 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "What Nucor (NUE)'s Earnings Preview Means For Shareholders",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-earnings-preview-means-091239819.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Nucor (NUE) Stock May Be 29% Undervalued As Cash Flow Builds",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-stock-may-29-071516648.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Nucor (NUE) Earnings Are Back In Focus, Is The Stock Still 14% Undervalued?",
     "tarikh": "2026-12-03",
@@ -13430,6 +13559,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Paychex (PAYX) Stock May Be 40% Undervalued On Cash Flow",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-payx-stock-may-40-081456183.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Paychex (PAYX) Is Getting Attention Again, So What Is Behind It?",
     "tarikh": "2026-12-04",
     "selepas_tutup": false,
@@ -13796,6 +13933,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Pentair (PNR) Stock May Be Undervalued On Future Cash Flow",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pentair-pnr-stock-may-undervalued-081252405.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Pentair (PNR) Up 13.2% Since Last Earnings Report: Can It Continue?",
     "tarikh": "2026-11-26",
@@ -15215,6 +15360,14 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-q3-earnings-revenues-surpass-212002130.html?.tsrc=rss",
     "sumber": "yahoo"
+   },
+   {
+    "tajuk": "SentinelOne (S) Backed Updated Encryption After NSA AI Warning",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-backed-updated-encryption-nsa-071553938.html?.tsrc=rss",
+    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -15251,6 +15404,22 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "SailPoint (SAIL) Deepens AI Agent Identity Security With A Cloud Partnership",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/sailpoint-sail-deepens-ai-agent-111934299.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "SailPoint, Inc.  (SAIL) Soars 17.7%: Is Further Upside Left in the Stock?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-inc-sail-soars-17-075500766.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Unveiling SailPoint, Inc.  (SAIL) Q3 Outlook: Wall Street Estimates for Key Metrics",
     "tarikh": "2026-12-03",
@@ -16269,6 +16438,22 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is Data Center Construction Altering The Investment Case For Steel Dynamics (STLD)?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/data-center-construction-altering-investment-121246854.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Is Steel Dynamics (STLD) Still Cheap After A 297% Five Year Run?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/steel-dynamics-stld-still-cheap-061428715.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Steel Dynamics (STLD) Falls More Steeply Than Broader Market: What Investors Need to Know",
     "tarikh": "2026-12-02",
     "selepas_tutup": true,
@@ -16626,6 +16811,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Why Is Trip.com Group (TCOM) Being Sued Over Anticompetitive Practices?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-trip-com-group-tcom-101734650.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Trip.com Group Ltd (TCOM) (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and ...",
     "tarikh": "2026-12-01",
@@ -17350,11 +17543,27 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is Trane Technologies (TT) Undervalued On Its Cancoil Acquisition?",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trane-technologies-tt-undervalued-cancoil-071718729.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Can Trane Technologies (TT) Keep Trading At A Discount After Cancoil?",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/trane-technologies-tt-keep-trading-031235416.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Trane Technologies (TT) Stock Gets Fair Value Trim As Analysts Weigh Margin Pressure",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trane-technologies-tt-stock-gets-061133499.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -17867,7 +18076,16 @@
  "ULS": {
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "UL Solutions (ULS) Stock May Be 20% Undervalued After 2026 Outlook",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ul-solutions-uls-stock-may-101515447.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -18605,6 +18823,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Waystar (WAY) Stock May Trade Above Fair Value Despite a 24% Slide",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/waystar-way-stock-may-trade-071630681.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Waystar Holding Corp. (WAY) Gains Ground Amid Broader Application Software Rebound",
     "tarikh": "2026-11-24",
     "selepas_tutup": false,
@@ -19169,6 +19395,14 @@
   "dikumpul": "2026-12-04",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Woodward (WWD) Stock Looks Fully Priced On Future Cash Flow",
+    "tarikh": "2026-12-04",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/woodward-wwd-stock-looks-fully-101504313.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Are You Looking for a Top Momentum Pick? Why Woodward (WWD) is a Great Choice",
     "tarikh": "2026-12-03",
