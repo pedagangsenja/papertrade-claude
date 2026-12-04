@@ -3361,5 +3361,104 @@ class TestCS24(unittest.TestCase):
         self.assertFalse((reg.pusingan == 'CS24').any())
 
 
+
+class TestPapertradeTop100(unittest.TestCase):
+    """Pindaan 4 Dis 2026 (al): papertrade Top 100 "Setiap minggu" (`cs_hadapan25.py` -> jejak_f3/)."""
+
+    def test_kohort_dikunci(self):
+        import cs_hadapan25 as h25
+        d = os.path.join(SINI, '..', 'jejak_f3')
+        K = json.load(open(os.path.join(d, 'kohort.json'), encoding='utf-8'))
+        reg = pd.read_csv(os.path.join(SINI, '..', 'data', 'registry_F.csv'), dtype=str).fillna('').set_index('id')
+        T = h25.senarai_top()
+        self.assertEqual([a['id'] for a in K['ahli']], T.id.tolist())
+        self.assertEqual([a['kedudukan'] for a in K['ahli']], list(range(1, 101)))
+        self.assertIn('(al)', K['spec'])
+        for a in K['ahli']:
+            self.assertEqual(a['takrif'], reg.loc[a['id'], 'takrif'])
+            b = a['takrif'].split('|')
+            self.assertEqual(a['pencetus'], b[0])
+            self.assertIn(b[2], ('G6', 'H4'))
+            self.assertFalse(set(a['pasaran'] + a['syarikat']) & set(h25.LARANG), a['id'])
+        self.assertEqual(sum(1 for a in K['ahli'] if a['jenis'] == 'benih'), 8)
+        if os.path.exists(os.path.join(d, 'isyarat.csv')):                      # log hanya bertambah: tersusun ikut hari
+            S = pd.read_csv(os.path.join(d, 'isyarat.csv'))
+            self.assertTrue(S.tarikh_isyarat.is_monotonic_increasing)
+            self.assertTrue(set(S.id) <= set(T.id))
+
+    def test_workflow_dan_jeda(self):
+        import io
+        import shutil
+        import tempfile
+        from contextlib import redirect_stdout
+        import cs_hadapan25 as h25
+        wf = open(os.path.join(SINI, '..', '..', '.github', 'workflows', 'jejak_f.yml'), encoding='utf-8').read()
+        for x in ("if: ${{ hashFiles('BacktestShariah2/jejak_f3/JEDA') == '' }}", 'cs_hadapan25.py jejak --stor "$H"',
+                  'BacktestShariah2/jejak_f2 BacktestShariah2/jejak_f3', "steps.top100.outcome == 'failure'"):
+            self.assertIn(x, wf)
+        asal, d = h25.KELUAR, tempfile.mkdtemp()
+        try:
+            h25.KELUAR = d
+            open(os.path.join(d, 'JEDA'), 'w').write('ujian')
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                h25.main(['jejak', '--stor', '/tiada'])
+                h25.main(['harga', '--ke', '/tiada'])
+            self.assertEqual(buf.getvalue().count('DIJEDA'), 2)
+        finally:
+            h25.KELUAR = asal
+            shutil.rmtree(d, ignore_errors=True)
+
+    def test_jejak_hujung_ke_hujung(self):
+        """Alam semua saham: isyarat hanya hari terakhir, tambah-sahaja (larian kedua tidak menggandakan), hari terlepas = lewat,
+        lejar tanpa lajur laporan, prasyarat syarikat tanpa data = tiada isyarat."""
+        import shutil
+        import tempfile
+        import cs_hadapan25 as h25
+        tick = ['AAA', 'BBB', 'CCC', 'DDD']
+        fr = {t: _saham(420, 30 + k) for k, t in enumerate(tick)}
+        idx = {'QQQ': _saham(420, 91), 'SPY': _saham(420, 92)}
+        L = ['ticker', 'date', 'open', 'high', 'low', 'close', 'volume']
+        pj = lambda dd, n: pd.concat([g.iloc[:n].assign(ticker=t, date=g.index[:n].strftime('%Y%m%d').astype(int))
+                                      for t, g in dd.items()])[L]
+        asal, d = h25.KELUAR, tempfile.mkdtemp()
+        try:
+            alam = os.path.join(d, 'alam.txt')
+            open(alam, 'w').write('\n'.join(tick) + '\n')
+            kel, st = os.path.join(d, 'jejak'), os.path.join(d, 'stor')
+            os.makedirs(kel)
+
+            def stor(n):
+                os.makedirs(st, exist_ok=True)
+                pj(fr, n).to_csv(os.path.join(st, 'harga_A.csv'), index=False)
+                pj(fr, 0).to_csv(os.path.join(st, 'harga_B.csv'), index=False)
+                pj(idx, n).to_csv(os.path.join(st, 'harga_idx.csv'), index=False)
+            ahli = [dict(id='X1', kedudukan=1, pencetus='K01.003', jenis='K', fs=[], pasaran=[], syarikat=[]),
+                    dict(id='X2', kedudukan=2, pencetus='K01.003', jenis='K', fs=[], pasaran=[], syarikat=['QF06'])]
+            json.dump({'spec': 'ujian', 'ahli': ahli}, open(os.path.join(kel, 'kohort.json'), 'w'))
+            stor(400)
+            h25.jejak(stor=st, keluar=kel, direkod='ujian', semua=True, alam=alam)
+            H = pd.read_csv(os.path.join(kel, 'hari.csv'))
+            D1 = int(fr['AAA'].index[399].strftime('%Y%m%d'))
+            self.assertEqual((H.tarikh.tolist(), H.lewat.tolist()), ([D1], [0]))
+            stor(400)
+            h25.jejak(stor=st, keluar=kel, direkod='ujian', semua=True, alam=alam)
+            self.assertEqual(len(pd.read_csv(os.path.join(kel, 'hari.csv'))), 1)        # hari sama tidak ditulis semula
+            stor(403)
+            h25.jejak(stor=st, keluar=kel, direkod='ujian', semua=True, alam=alam)
+            H = pd.read_csv(os.path.join(kel, 'hari.csv'))
+            self.assertEqual(H.lewat.tolist(), [0, 1, 1, 0])
+            self.assertTrue(H.tarikh.is_monotonic_increasing)
+            if os.path.exists(os.path.join(kel, 'isyarat.csv')):
+                I = pd.read_csv(os.path.join(kel, 'isyarat.csv'))
+                self.assertEqual(set(I.id), {'X1'} if len(I) else set())          # QF06 tiada data saham ujian
+                self.assertTrue(set(I.tarikh_isyarat) <= set(H.tarikh))
+            Lj = pd.read_csv(os.path.join(kel, 'lejar.csv'))
+            self.assertNotIn('tarikh_laporan', Lj.columns)
+            self.assertIn('Papertrade Top 100', open(os.path.join(kel, 'RINGKASAN.md'), encoding='utf-8').read())
+        finally:
+            h25.KELUAR = asal
+            shutil.rmtree(d, ignore_errors=True)
+
 if __name__ == '__main__':
     unittest.main()
