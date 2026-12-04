@@ -108,8 +108,8 @@
    "sesi_terakhir_lama": "2026-12-01"
   }
  ],
- "sesi_terakhir": "2026-12-02",
- "kemaskini": "2026-12-04 01:45 MYT",
+ "sesi_terakhir": "2026-12-03",
+ "kemaskini": "2026-12-04 18:28 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -553,6 +553,19 @@
    "ralat": [],
    "nota": [],
    "masa_s": 278
+  },
+  {
+   "sesi": "2026-12-03",
+   "beli": 2314,
+   "tutup": 749,
+   "langkau": 89,
+   "isyarat": 12696,
+   "terbuka": 69625,
+   "tunggu": 2706,
+   "kaedah_isyarat": 201,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 394
   }
  ]
 }

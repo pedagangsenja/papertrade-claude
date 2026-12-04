@@ -120,3 +120,92 @@ N08X36,AA,2026-12-01,2026-12-02,saham ambil alih,,
 N74X16,AA,2026-12-01,2026-12-02,saham ambil alih,,
 N113X16,AA,2026-12-01,2026-12-02,saham ambil alih,,
 N113X36,AA,2026-12-01,2026-12-02,saham ambil alih,,
+M06,ARGX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),1172.1,915.8985
+M08,BIIB,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),274.9,252.6381
+M09,CHT,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),48.58,48.6494
+M13,AUPH,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),15.0,16.4847
+M13,DSGX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),87.98,91.4869
+M13,NEOG,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),10.79,12.042
+M13,PAYC,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),241.69,247.7361
+M13,TTEK,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),37.56,37.7442
+M20,BIIB,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),274.9,252.9945
+M25,INFY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),12.48,12.5631
+M35,QTWO,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),67.55,68.22
+M49,DSGX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),87.98,92.23
+M49,PAYX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),113.16,114.7
+M50,ABM,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),53.64,54.0
+M50,ABT,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),102.52,104.62
+M50,AMRZ,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),42.23,42.375
+M50,INFY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),12.48,12.69
+M50,PAYX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),113.16,113.69
+M57,IDXX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),700.91,702.86
+M70,APP,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),415.095,417.45
+M70,AR,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),38.0,38.58
+M70,AWI,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),179.29,181.02
+M70,CNX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),36.43,36.9
+M70,EW,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),104.24,104.43
+M70,FSS,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),116.29,116.5
+M70,IIIV,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),19.5,19.63
+M70,LPX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),78.31,78.42
+M70,LYFT,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),17.09,17.145
+M70,PDS,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),96.7,97.02
+M70,PESI,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),13.62,13.63
+M70,RCKY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),51.76,51.76
+M70,SNN,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),30.73,30.82
+M70,WHD,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),62.11,62.38
+M76,WDAY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),169.74,169.85
+M102,STE,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),255.16,256.56
+M117,RBA,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),95.16,89.1321
+M123,DSGX,2026-12-02,2026-12-03,buka <= henti,87.98,92.86
+M123,E,2026-12-02,2026-12-03,buka <= henti,54.23,54.72
+M123,EQNR,2026-12-02,2026-12-03,buka <= henti,39.62,40.59
+M123,SPT,2026-12-02,2026-12-03,buka <= henti,10.76,10.94
+M123,SU,2026-12-02,2026-12-03,buka <= henti,66.78,67.44
+M123,TTE,2026-12-02,2026-12-03,buka <= henti,87.94,89.0
+M136,WDAY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),169.74,158.535
+M139,BTU,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),17.38,15.2235
+M139,COP,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),137.51,119.578
+M139,EOG,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),151.33,130.407
+M139,MGY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),22.92,19.89
+M139,OVV,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),62.76,54.315
+M139,SPT,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),10.76,9.418
+M139,TALO,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),15.12,13.124
+M139,VET,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),10.86,9.435
+M147,PAYX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),113.16,98.617
+M153,ALB,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),84.29,73.6648
+M153,ALNY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),162.45,144.9008
+M153,ANGO,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),11.22,10.0408
+M153,ASH,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),71.91,63.4128
+M153,ATO,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),171.86,151.4568
+M153,BKNG,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),147.75,133.232
+M153,CARG,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),32.0,28.7408
+M153,CAT,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),590.82,515.8208
+M153,CRAI,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),233.39,205.7
+M153,CRC,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),45.61,40.832
+M153,DCI,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),90.85,79.9656
+M153,DOCU,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),79.23,71.368
+M153,DVN,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),43.93,39.3888
+M153,ERO,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),22.08,19.1752
+M153,EXLS,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),44.46,39.3448
+M153,EXPE,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),249.17,223.8984
+M153,GIB,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),81.97,73.348
+M153,GKOS,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),263.88,233.5608
+M153,GMED,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),72.4,64.6624
+M153,HQY,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),97.81,87.3928
+M153,ICLR,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),209.68,186.12
+M153,INTU,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),268.8,243.3464
+M153,IT,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),178.57,161.392
+M153,JJSF,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),91.0,80.8896
+M153,MKTW,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),20.01,17.5736
+M153,OOMA,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),18.46,16.368
+M153,PAYC,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),241.69,217.4304
+M153,PDEX,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),67.42,59.9456
+M153,ROL,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),37.57,33.3608
+M153,SPSC,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),79.47,71.3152
+M153,SRE,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),80.2,70.8928
+M153,SSL,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),12.04,10.6832
+M153,TRI,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),107.21,96.7472
+M153,TTD,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),14.44,12.8304
+M153,WK,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),68.12,61.204
+M153,WPP,2026-12-02,2026-12-03,isyarat batal pada buka (peraturan kaedah),26.09,23.3992
+M159,BLBD,2026-12-02,2026-12-03,buka <= henti,44.67,49.1045
