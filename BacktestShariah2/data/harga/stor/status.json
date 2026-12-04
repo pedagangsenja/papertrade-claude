@@ -1,9 +1,9 @@
 {
- "dikemaskini": "2026-12-04 05:53 UTC",
+ "dikemaskini": "2026-12-04 10:23 UTC",
  "bar_terakhir": 20261203,
  "laras": {
   "FTW": 1.038052,
-  "IIIN": 1.040123,
+  "IIIN": 1.020061,
   "SBLK": 1.037313,
   "SUPN": 0.866171
  },
@@ -15,7 +15,7 @@
   "bar_terakhir": 20261203
  },
  "harga_B.csv": {
-  "ticker_dikemaskini": 496,
+  "ticker_dikemaskini": 497,
   "bar_terakhir": 20261203
  },
  "harga_idx.csv": {
