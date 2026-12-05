@@ -66,7 +66,10 @@ def versi_peraturan():
     import hashlib
     h = hashlib.sha1(open(KELAS, 'rb').read()).hexdigest()[:8] if os.path.exists(KELAS) else '-'
     import peristiwa
-    return f'{VERSI}; {AA.versi_peraturan()}; kelas {h}; {peristiwa.versi()}'
+    # Cincangan faktor.csv DIBUANG daripada kunci (5 Dis 2026): harian.yml menambah baris dividen hampir setiap hari,
+    # jadi setiap sesi mencetus bina semula penuh lejar (~38 sesi x 9 min > had 300 min): lejar tamat masa 5 kali
+    # 2-5 Dis. Sama sebab dengan ambil_alih (3 Nov 2026). `peristiwa.versi()` penuh kekal untuk status/diagnosis.
+    return f'{VERSI}; {AA.versi_peraturan()}; kelas {h}; {peristiwa.VERSI}'
 
 
 def kumpulan_kelas(path=KELAS):

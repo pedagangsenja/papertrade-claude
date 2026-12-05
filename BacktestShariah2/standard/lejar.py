@@ -35,7 +35,7 @@ Peraturan setiap sesi S (data dipotong <= S; modul kaedah = kod/kaedah/Mxx.py, l
 Harga: stor repo `data/harga/stor/` (format kod/stor.py; yfinance, semakan silang Moomoo oleh rutin 6:02).
 Jika harga lama dilaras (split), posisi terbuka dilaras dengan nisbah sama (lajur `laras`).
 """
-import os, sys, json, glob, argparse, importlib, time
+import os, sys, json, glob, argparse, importlib, time, re
 from multiprocessing import get_context
 import numpy as np, pandas as pd
 
@@ -516,6 +516,12 @@ def kerja(arg):
 
 
 # ---------------------------------------------------------------- larian
+def _tanpa_faktor(v):
+    """Status lama menyimpan kunci peraturan dengan '; faktor <cincang>' (dibuang 5 Dis 2026); buang supaya
+    peralihan itu sendiri tidak mencetus bina semula."""
+    return v if v is None else re.sub(r'; faktor [0-9a-f-]+', '', v)
+
+
 def keadaan():
     st = json.load(open(os.path.join(LEJAR, 'status.json'))) if os.path.exists(os.path.join(LEJAR, 'status.json')) else {}
     T = baca(os.path.join(LEJAR, 'terbuka.csv'), L_POS).to_dict('records')
@@ -544,7 +550,7 @@ def bina_semula(st):
         os.remove(f)
     if st.get('lorong2') != keluar_lorong.VERSI:
         dari, ke = st.get('lorong2') or '2 tutup turun berturut atau henti', keluar_lorong.VERSI
-    elif st.get('tidak_layak_peraturan') != tidak_layak.versi_peraturan():
+    elif _tanpa_faktor(st.get('tidak_layak_peraturan')) != tidak_layak.versi_peraturan():
         dari, ke = st.get('tidak_layak_peraturan') or 'tiada penapis tidak layak', tidak_layak.versi_peraturan()
     else:
         dari, ke = st.get('keluar') or 'tokokan dari dinilai_hingga', VERSI_KELUAR
@@ -588,7 +594,7 @@ def _jalan(a):
     pr = tidak_layak.versi_peraturan()
     if DUA_LORONG and st.get('sesi_terakhir') and (st.get('lorong2') != keluar_lorong.VERSI
                                                    or (st.get('tidak_layak_peraturan') is not None
-                                                       and st.get('tidak_layak_peraturan') != pr)
+                                                       and _tanpa_faktor(st.get('tidak_layak_peraturan')) != pr)
                                                    or st.get('keluar') != VERSI_KELUAR):
         st = bina_semula(st); T, W, bil = [], [], {}
     st['lorong2'] = keluar_lorong.VERSI; st['tidak_layak'] = tidak_layak.versi()

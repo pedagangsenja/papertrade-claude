@@ -394,7 +394,7 @@ class TestPencetusBinaSemula(unittest.TestCase):
         import lejar as L
         return bool(st.get('sesi_terakhir')) and (
             st.get('lorong2') != keluar_lorong.VERSI
-            or (st.get('tidak_layak_peraturan') is not None and st.get('tidak_layak_peraturan') != pr)
+            or (st.get('tidak_layak_peraturan') is not None and L._tanpa_faktor(st.get('tidak_layak_peraturan')) != pr)
             or st.get('keluar') != L.VERSI_KELUAR)
 
     def asas(self):
@@ -413,6 +413,16 @@ class TestPencetusBinaSemula(unittest.TestCase):
         self.assertNotIn('senarai ', ambil_alih.versi_peraturan())
         self.assertIn('senarai ', ambil_alih.versi(), 'versi() penuh masih untuk status/diagnosis')
         st, pr = self.asas()
+        self.assertFalse(self._bina(st, pr))
+
+    def test_faktor_tidak_mencetus(self):
+        """harian.yml menambah baris dividen ke faktor.csv hampir setiap hari; ia tidak boleh membina semula lejar
+        (5 Dis 2026: ~38 sesi x 9 min > had 300 min, tamat masa 5 kali). Status lama dengan '; faktor <cincang>' juga tidak."""
+        import tidak_layak
+        pr = tidak_layak.versi_peraturan()
+        self.assertNotIn('faktor', pr)
+        st, pr = self.asas()
+        st['tidak_layak_peraturan'] = pr + '; faktor 17e2fe4e'
         self.assertFalse(self._bina(st, pr))
 
     def test_migrasi_status_lama_tidak_mencetus(self):
