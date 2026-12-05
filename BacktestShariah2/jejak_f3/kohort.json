@@ -1,0 +1,2318 @@
+{
+ "spec": "kajian/SPEC_CARIAN_SETUP.md pindaan 4 Dis 2026 (al)",
+ "sumber": "hasil/CS23/TOP100.md §5 (Top 100 \"Setiap minggu\")",
+ "alam": "semua saham alam backtest (3,260 saham; 2,000 paling cair setiap bulan), BUKAN senarai Shariah sahaja",
+ "stop": "4xATR14",
+ "cara_pegang": "B (rasmi CS23) dan 50 (sebelah-menyebelah)",
+ "ahli": [
+  {
+   "id": "F2212",
+   "kedudukan": 1,
+   "markah": 78.5,
+   "takrif": "K01.010|F23|G6|PB|QE01",
+   "pencetus": "K01.010",
+   "fs": [
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE01"
+   ],
+   "teks_prasyarat": "industri 20% teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K01.010 RSI(2) < 15 + atas MA200",
+   "teks_penapis": "ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 15,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2087",
+   "kedudukan": 2,
+   "markah": 77.5,
+   "takrif": "K18.016|F13+F16|G6|PB|",
+   "pencetus": "K18.016",
+   "fs": [
+    12,
+    15
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.016 jatuh >= 8% dalam 5 hari",
+   "teks_penapis": "ADX > 25 + RS >= 70",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 5,
+    "y": 0.08
+   }
+  },
+  {
+   "id": "F2125",
+   "kedudukan": 3,
+   "markah": 76.7,
+   "takrif": "K18.016|F17+F23|G6|PB|",
+   "pencetus": "K18.016",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.016 jatuh >= 8% dalam 5 hari",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 5,
+    "y": 0.08
+   }
+  },
+  {
+   "id": "F2135",
+   "kedudukan": 4,
+   "markah": 73.3,
+   "takrif": "K01.043|F16+F23|G6|PB|",
+   "pencetus": "K01.043",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.043 RSI(4) < 20",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2290",
+   "kedudukan": 5,
+   "markah": 72.0,
+   "takrif": "K01.006|F02+F17|G6|PB|",
+   "pencetus": "K01.006",
+   "fs": [
+    1,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.006 RSI(2) < 8 + atas MA200",
+   "teks_penapis": "tutup > MA50 + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 8,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2141",
+   "kedudukan": 6,
+   "markah": 71.9,
+   "takrif": "K01.062|F12+F23|G6|PB|",
+   "pencetus": "K01.062",
+   "fs": [
+    11,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.062 RSI(5) < 25 + atas MA200",
+   "teks_penapis": "MACD > 0 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 5,
+    "x": 25,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2059",
+   "kedudukan": 7,
+   "markah": 71.5,
+   "takrif": "K18.016|F16+F23|G6|PB|",
+   "pencetus": "K18.016",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.016 jatuh >= 8% dalam 5 hari",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 5,
+    "y": 0.08
+   }
+  },
+  {
+   "id": "F2526",
+   "kedudukan": 8,
+   "markah": 71.4,
+   "takrif": "K03.018|F13+F23|G6|PB|",
+   "pencetus": "K03.018",
+   "fs": [
+    12,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.018 tutup < jalur bawah BB(15, 2.0) + RSI14 < 40",
+   "teks_penapis": "ADX > 25 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 15,
+    "k": 2.0,
+    "r": 40
+   }
+  },
+  {
+   "id": "F2576",
+   "kedudukan": 9,
+   "markah": 71.0,
+   "takrif": "K01.060|F23|G6|PB|",
+   "pencetus": "K01.060",
+   "fs": [
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.060 RSI(5) < 20 + atas MA200",
+   "teks_penapis": "ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 5,
+    "x": 20,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2092",
+   "kedudukan": 10,
+   "markah": 70.9,
+   "takrif": "K01.024|F05+F23|G6|PB|",
+   "pencetus": "K01.024",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.024 RSI(3) < 10 + atas MA200",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 10,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2653",
+   "kedudukan": 11,
+   "markah": 70.9,
+   "takrif": "K01.067|F21+F23|G6|PB|",
+   "pencetus": "K01.067",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.067 RSI(7) < 20",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 7,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2080",
+   "kedudukan": 12,
+   "markah": 70.9,
+   "takrif": "K01.027|F07+F17|G6|PB|",
+   "pencetus": "K01.027",
+   "fs": [
+    6,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.027 RSI(3) < 20",
+   "teks_penapis": "templat trend Minervini + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2077",
+   "kedudukan": 13,
+   "markah": 70.3,
+   "takrif": "K01.031|F05+F23|G6|PB|QE01",
+   "pencetus": "K01.031",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE01"
+   ],
+   "teks_prasyarat": "industri 20% teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K01.031 RSI(3) < 30",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2597",
+   "kedudukan": 14,
+   "markah": 70.1,
+   "takrif": "K01.001|F20+F21|G6|PB|",
+   "pencetus": "K01.001",
+   "fs": [
+    19,
+    20
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.001 RSI(2) < 3",
+   "teks_penapis": ">= 30% di bawah puncak 52 minggu + volum hari isyarat >= 1.5x purata 50",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 3,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2102",
+   "kedudukan": 15,
+   "markah": 69.8,
+   "takrif": "K01.030|F23|G6|PB|QD01",
+   "pencetus": "K01.030",
+   "fs": [
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD01"
+   ],
+   "teks_prasyarat": "sektor 3 teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K01.030 RSI(3) < 25 + atas MA200",
+   "teks_penapis": "ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 25,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2098",
+   "kedudukan": 16,
+   "markah": 69.7,
+   "takrif": "K01.072|F16+F23|G6|PB|",
+   "pencetus": "K01.072",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.072 RSI(7) < 30 + atas MA200",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 7,
+    "x": 30,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2658",
+   "kedudukan": 17,
+   "markah": 69.6,
+   "takrif": "K03.037|F16+F23|G6|PB|",
+   "pencetus": "K03.037",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.037 tutup < jalur bawah BB(30, 1.5)",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 30,
+    "k": 1.5,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2164",
+   "kedudukan": 18,
+   "markah": 69.6,
+   "takrif": "K01.011|F06+F17|G6|PB|QD03",
+   "pencetus": "K01.011",
+   "fs": [
+    5,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD03"
+   ],
+   "teks_prasyarat": ">= 60% saham sektor di atas MA50",
+   "teks_isyarat": "K01.011 RSI(2) < 20",
+   "teks_penapis": "MA50 naik (lawan 20 bar lalu) + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2067",
+   "kedudukan": 19,
+   "markah": 69.4,
+   "takrif": "K01.031|F17|G6|PB|QD03",
+   "pencetus": "K01.031",
+   "fs": [
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD03"
+   ],
+   "teks_prasyarat": ">= 60% saham sektor di atas MA50",
+   "teks_isyarat": "K01.031 RSI(3) < 30",
+   "teks_penapis": "RS >= 90",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2185",
+   "kedudukan": 20,
+   "markah": 69.4,
+   "takrif": "K01.026|F06+F23|G6|PB|",
+   "pencetus": "K01.026",
+   "fs": [
+    5,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.026 RSI(3) < 15 + atas MA200",
+   "teks_penapis": "MA50 naik (lawan 20 bar lalu) + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 15,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2119",
+   "kedudukan": 21,
+   "markah": 69.3,
+   "takrif": "K01.046|F10+F23|G6|PB|",
+   "pencetus": "K01.046",
+   "fs": [
+    9,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.046 RSI(4) < 25 + atas MA200",
+   "teks_penapis": "RSI14 < 40 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 25,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2145",
+   "kedudukan": 22,
+   "markah": 69.3,
+   "takrif": "K18.015|F17+F18|G6|PB|",
+   "pencetus": "K18.015",
+   "fs": [
+    16,
+    17
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.015 jatuh >= 5% dalam 5 hari",
+   "teks_penapis": "RS >= 90 + dalam 15% dari puncak 52 minggu",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 5,
+    "y": 0.05
+   }
+  },
+  {
+   "id": "F27",
+   "kedudukan": 23,
+   "markah": 68.6,
+   "takrif": "N73|F16+F23|H4|X07 DAN X21",
+   "pencetus": "N73",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "N73 Tutup bawah jalur bawah BB(20,2) (benih N)",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "benih",
+   "modul": "kaedah.N73X13",
+   "param": null
+  },
+  {
+   "id": "F2107",
+   "kedudukan": 24,
+   "markah": 68.6,
+   "takrif": "K01.025|F21+F23|G6|PB|",
+   "pencetus": "K01.025",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.025 RSI(3) < 15",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 15,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2056",
+   "kedudukan": 25,
+   "markah": 68.6,
+   "takrif": "K01.003|F21+F23|G6|PB|",
+   "pencetus": "K01.003",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.003 RSI(2) < 5",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 5,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2614",
+   "kedudukan": 26,
+   "markah": 68.4,
+   "takrif": "K03.050|F13+F23|G6|PB|",
+   "pencetus": "K03.050",
+   "fs": [
+    12,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.050 tutup < jalur bawah BB(50, 1.5) + RSI14 < 30",
+   "teks_penapis": "ADX > 25 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 50,
+    "k": 1.5,
+    "r": 30
+   }
+  },
+  {
+   "id": "F2413",
+   "kedudukan": 27,
+   "markah": 68.1,
+   "takrif": "K01.004|F06+F23|G6|PB|",
+   "pencetus": "K01.004",
+   "fs": [
+    5,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.004 RSI(2) < 5 + atas MA200",
+   "teks_penapis": "MA50 naik (lawan 20 bar lalu) + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 5,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2100",
+   "kedudukan": 28,
+   "markah": 68.0,
+   "takrif": "K01.029|F05+F23|G6|PB|QE01",
+   "pencetus": "K01.029",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE01"
+   ],
+   "teks_prasyarat": "industri 20% teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K01.029 RSI(3) < 25",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 25,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2258",
+   "kedudukan": 29,
+   "markah": 67.9,
+   "takrif": "K03.004|F16+F23|G6|PB|",
+   "pencetus": "K03.004",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.004 tutup < jalur bawah BB(10, 2.0)",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 10,
+    "k": 2.0,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2729",
+   "kedudukan": 30,
+   "markah": 67.8,
+   "takrif": "K03.041|F20+F23|G6|PB|",
+   "pencetus": "K03.041",
+   "fs": [
+    19,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.041 tutup < jalur bawah BB(30, 2.0) + RSI14 < 30",
+   "teks_penapis": ">= 30% di bawah puncak 52 minggu + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 30,
+    "k": 2.0,
+    "r": 30
+   }
+  },
+  {
+   "id": "F2792",
+   "kedudukan": 31,
+   "markah": 67.5,
+   "takrif": "K06.007|F05+F23|G6|PB|",
+   "pencetus": "K06.007",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K06.007 5 tutup menurun berturut",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 5,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2340",
+   "kedudukan": 32,
+   "markah": 67.4,
+   "takrif": "K01.007|F16+F23|G6|PB|",
+   "pencetus": "K01.007",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.007 RSI(2) < 10",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 10,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2062",
+   "kedudukan": 33,
+   "markah": 66.9,
+   "takrif": "K18.017|F16+F23|G6|PB|",
+   "pencetus": "K18.017",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.017 jatuh >= 10% dalam 5 hari",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 5,
+    "y": 0.1
+   }
+  },
+  {
+   "id": "F2670",
+   "kedudukan": 34,
+   "markah": 66.9,
+   "takrif": "K01.083|F16+F23|G6|PB|",
+   "pencetus": "K01.083",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.083 RSI(10) < 35",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 10,
+    "x": 35,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2561",
+   "kedudukan": 35,
+   "markah": 66.3,
+   "takrif": "K01.002|F05+F23|G6|PB|",
+   "pencetus": "K01.002",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.002 RSI(2) < 3 + atas MA200",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 3,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2089",
+   "kedudukan": 36,
+   "markah": 66.3,
+   "takrif": "K03.001|F07+F17|G6|PB|",
+   "pencetus": "K03.001",
+   "fs": [
+    6,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.001 tutup < jalur bawah BB(10, 1.5)",
+   "teks_penapis": "templat trend Minervini + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 10,
+    "k": 1.5,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2763",
+   "kedudukan": 37,
+   "markah": 66.2,
+   "takrif": "K01.079|F13+F23|G6|PB|",
+   "pencetus": "K01.079",
+   "fs": [
+    12,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.079 RSI(10) < 25",
+   "teks_penapis": "ADX > 25 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 10,
+    "x": 25,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2058",
+   "kedudukan": 38,
+   "markah": 66.1,
+   "takrif": "K18.015|F08+F17|G6|PB|",
+   "pencetus": "K18.015",
+   "fs": [
+    7,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.015 jatuh >= 5% dalam 5 hari",
+   "teks_penapis": "RSI14 > 50 + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 5,
+    "y": 0.05
+   }
+  },
+  {
+   "id": "F2147",
+   "kedudukan": 39,
+   "markah": 66.0,
+   "takrif": "K06.004|F12+F23|G6|PB|QE01",
+   "pencetus": "K06.004",
+   "fs": [
+    11,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE01"
+   ],
+   "teks_prasyarat": "industri 20% teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K06.004 3 tutup menurun berturut + atas MA200",
+   "teks_penapis": "MACD > 0 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 3,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2193",
+   "kedudukan": 40,
+   "markah": 65.8,
+   "takrif": "K03.001|F17+F23|G6|PB|",
+   "pencetus": "K03.001",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.001 tutup < jalur bawah BB(10, 1.5)",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 10,
+    "k": 1.5,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2485",
+   "kedudukan": 41,
+   "markah": 65.6,
+   "takrif": "K03.003|F03+F23|G6|PB|",
+   "pencetus": "K03.003",
+   "fs": [
+    2,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.003 tutup < jalur bawah BB(10, 1.5) + RSI14 < 40",
+   "teks_penapis": "tutup > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 10,
+    "k": 1.5,
+    "r": 40
+   }
+  },
+  {
+   "id": "F2154",
+   "kedudukan": 42,
+   "markah": 65.4,
+   "takrif": "K17.024|F04+F23|G6|PB|QE01",
+   "pencetus": "K17.024",
+   "fs": [
+    3,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE01"
+   ],
+   "teks_prasyarat": "industri 20% teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K17.024 undur ke ema20 yang naik (tol 2.0%) + atas MA200",
+   "teks_penapis": "MA20 > MA50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K17",
+   "param": {
+    "n": 20,
+    "tol": 0.02,
+    "j": "ema",
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2690",
+   "kedudukan": 43,
+   "markah": 65.0,
+   "takrif": "M50.0|F03+F14|G6|PB|QF06",
+   "pencetus": "M50.0",
+   "fs": [
+    2,
+    13
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "M50 Elder Triple Screen (benih M, parameter asal)",
+   "teks_penapis": "tutup > MA200 + ADX < 20",
+   "jenis": "benih",
+   "modul": "M50",
+   "param": null
+  },
+  {
+   "id": "F2227",
+   "kedudukan": 44,
+   "markah": 65.0,
+   "takrif": "K01.005|F10+F23|G6|PB|",
+   "pencetus": "K01.005",
+   "fs": [
+    9,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.005 RSI(2) < 8",
+   "teks_penapis": "RSI14 < 40 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 8,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2420",
+   "kedudukan": 45,
+   "markah": 64.8,
+   "takrif": "N202|F15+F17|G6|PB|",
+   "pencetus": "N202",
+   "fs": [
+    14,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "N202 (benih N)",
+   "teks_penapis": "Supertrend naik + RS >= 90",
+   "jenis": "benih",
+   "modul": "kaedah.N202X36",
+   "param": null
+  },
+  {
+   "id": "F2449",
+   "kedudukan": 46,
+   "markah": 64.7,
+   "takrif": "K05.005|F05+F14|G6|PB|QF06",
+   "pencetus": "K05.005",
+   "fs": [
+    4,
+    13
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K05.005 tutup silang atas jalur atas BB(20, 1.5)",
+   "teks_penapis": "MA50 > MA200 + ADX < 20",
+   "jenis": "K",
+   "keluarga": "K05",
+   "param": {
+    "n": 20,
+    "k": 1.5
+   }
+  },
+  {
+   "id": "F2560",
+   "kedudukan": 47,
+   "markah": 64.6,
+   "takrif": "K01.021|F21+F23|G6|PB|",
+   "pencetus": "K01.021",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.021 RSI(3) < 8",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 8,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2241",
+   "kedudukan": 48,
+   "markah": 64.6,
+   "takrif": "K01.005|F05+F23|G6|PB|",
+   "pencetus": "K01.005",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.005 RSI(2) < 8",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 8,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2694",
+   "kedudukan": 49,
+   "markah": 64.1,
+   "takrif": "K03.052|F21+F23|G6|PB|",
+   "pencetus": "K03.052",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.052 tutup < jalur bawah BB(50, 2.0)",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 50,
+    "k": 2.0,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2509",
+   "kedudukan": 50,
+   "markah": 64.1,
+   "takrif": "K01.059|F13+F23|G6|PB|",
+   "pencetus": "K01.059",
+   "fs": [
+    12,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.059 RSI(5) < 20",
+   "teks_penapis": "ADX > 25 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 5,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2768",
+   "kedudukan": 51,
+   "markah": 64.0,
+   "takrif": "K01.079|F23|G6|PB|",
+   "pencetus": "K01.079",
+   "fs": [
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.079 RSI(10) < 25",
+   "teks_penapis": "ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 10,
+    "x": 25,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2366",
+   "kedudukan": 52,
+   "markah": 64.0,
+   "takrif": "K16.001|F11+F14|G6|PB|QF06",
+   "pencetus": "K16.001",
+   "fs": [
+    10,
+    13
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K16.001 gap-and-go (buka > tinggi semalam + 0.0%)",
+   "teks_penapis": "MACD > isyarat + ADX < 20",
+   "jenis": "K",
+   "keluarga": "K16",
+   "param": {
+    "g": 0.0,
+    "v": 0
+   }
+  },
+  {
+   "id": "F2136",
+   "kedudukan": 53,
+   "markah": 63.9,
+   "takrif": "K01.011|F16+F23|G6|PB|QD01",
+   "pencetus": "K01.011",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD01"
+   ],
+   "teks_prasyarat": "sektor 3 teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K01.011 RSI(2) < 20",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2371",
+   "kedudukan": 54,
+   "markah": 63.9,
+   "takrif": "K03.045|F21+F23|G6|PB|",
+   "pencetus": "K03.045",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.045 tutup < jalur bawah BB(30, 2.5) + RSI14 < 40",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 30,
+    "k": 2.5,
+    "r": 40
+   }
+  },
+  {
+   "id": "F2344",
+   "kedudukan": 55,
+   "markah": 63.9,
+   "takrif": "K01.009|F08+F17|G6|PB|",
+   "pencetus": "K01.009",
+   "fs": [
+    7,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.009 RSI(2) < 15",
+   "teks_penapis": "RSI14 > 50 + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 15,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2667",
+   "kedudukan": 56,
+   "markah": 63.9,
+   "takrif": "K03.030|F22+F23|G6|PB|",
+   "pencetus": "K03.030",
+   "fs": [
+    21,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.030 tutup < jalur bawah BB(20, 2.0) + RSI14 < 40",
+   "teks_penapis": "volum 10 hari > volum 50 hari + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 20,
+    "k": 2.0,
+    "r": 40
+   }
+  },
+  {
+   "id": "F2539",
+   "kedudukan": 57,
+   "markah": 63.8,
+   "takrif": "K03.013|F13|G6|PB|QF06",
+   "pencetus": "K03.013",
+   "fs": [
+    12
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K03.013 tutup < jalur bawah BB(15, 1.5)",
+   "teks_penapis": "ADX > 25",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 15,
+    "k": 1.5,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2324",
+   "kedudukan": 58,
+   "markah": 63.5,
+   "takrif": "K18.008|F13+F17|G6|PB|",
+   "pencetus": "K18.008",
+   "fs": [
+    12,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.008 jatuh >= 5% dalam 3 hari",
+   "teks_penapis": "ADX > 25 + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 3,
+    "y": 0.05
+   }
+  },
+  {
+   "id": "F2133",
+   "kedudukan": 59,
+   "markah": 63.3,
+   "takrif": "K21.006|F17+F23|G6|PB|",
+   "pencetus": "K21.006",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K21.006 NR7 + hari dalam",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K21",
+   "param": {
+    "k": 7,
+    "d": 1
+   }
+  },
+  {
+   "id": "F2746",
+   "kedudukan": 60,
+   "markah": 63.3,
+   "takrif": "K06.007|F04|G6|PB|QF06",
+   "pencetus": "K06.007",
+   "fs": [
+    3
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K06.007 5 tutup menurun berturut",
+   "teks_penapis": "MA20 > MA50",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 5,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2198",
+   "kedudukan": 61,
+   "markah": 63.1,
+   "takrif": "K01.015|F07+F23|G6|PB|",
+   "pencetus": "K01.015",
+   "fs": [
+    6,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.015 RSI(2) < 30",
+   "teks_penapis": "templat trend Minervini + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2480",
+   "kedudukan": 62,
+   "markah": 63.1,
+   "takrif": "K01.021|F05+F23|G6|PB|",
+   "pencetus": "K01.021",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.021 RSI(3) < 8",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 8,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2533",
+   "kedudukan": 63,
+   "markah": 63.1,
+   "takrif": "N40|F03+F12|G6|PB|QF06",
+   "pencetus": "N40",
+   "fs": [
+    2,
+    11
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "N40 OBV tinggi baharu + MA50 (benih N)",
+   "teks_penapis": "tutup > MA200 + MACD > 0",
+   "jenis": "benih",
+   "modul": "kaedah.N40X16",
+   "param": null
+  },
+  {
+   "id": "F2491",
+   "kedudukan": 64,
+   "markah": 63.1,
+   "takrif": "K01.081|F13+F23|G6|PB|",
+   "pencetus": "K01.081",
+   "fs": [
+    12,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.081 RSI(10) < 30",
+   "teks_penapis": "ADX > 25 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 10,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2247",
+   "kedudukan": 65,
+   "markah": 63.0,
+   "takrif": "K17.008|F17+F23|G6|PB|QE04",
+   "pencetus": "K17.008",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE04"
+   ],
+   "teks_prasyarat": ">= 60% saham industri di atas MA50",
+   "teks_isyarat": "K17.008 undur ke ema10 yang naik (tol 1.0%) + atas MA200",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K17",
+   "param": {
+    "n": 10,
+    "tol": 0.01,
+    "j": "ema",
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2192",
+   "kedudukan": 66,
+   "markah": 63.0,
+   "takrif": "K01.041|F21+F23|G6|PB|",
+   "pencetus": "K01.041",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.041 RSI(4) < 15",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 15,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2444",
+   "kedudukan": 67,
+   "markah": 62.9,
+   "takrif": "K06.006|F06+F16|G6|PB|QF06",
+   "pencetus": "K06.006",
+   "fs": [
+    5,
+    15
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K06.006 4 tutup menurun berturut + atas MA200",
+   "teks_penapis": "MA50 naik (lawan 20 bar lalu) + RS >= 70",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 4,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2267",
+   "kedudukan": 68,
+   "markah": 62.7,
+   "takrif": "K01.047|F23|G6|PB|QD01",
+   "pencetus": "K01.047",
+   "fs": [
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD01"
+   ],
+   "teks_prasyarat": "sektor 3 teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K01.047 RSI(4) < 30",
+   "teks_penapis": "ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2335",
+   "kedudukan": 69,
+   "markah": 62.6,
+   "takrif": "K07.001|F17+F23|G6|PB|QE04",
+   "pencetus": "K07.001",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE04"
+   ],
+   "teks_prasyarat": ">= 60% saham industri di atas MA50",
+   "teks_isyarat": "K07.001 tutup silang atas sma5",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K07",
+   "param": {
+    "n": 5,
+    "j": "sma"
+   }
+  },
+  {
+   "id": "F2178",
+   "kedudukan": 70,
+   "markah": 62.6,
+   "takrif": "K18.008|F17+F18|G6|PB|",
+   "pencetus": "K18.008",
+   "fs": [
+    16,
+    17
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.008 jatuh >= 5% dalam 3 hari",
+   "teks_penapis": "RS >= 90 + dalam 15% dari puncak 52 minggu",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 3,
+    "y": 0.05
+   }
+  },
+  {
+   "id": "F2482",
+   "kedudukan": 71,
+   "markah": 62.5,
+   "takrif": "K03.016|F16+F23|G6|PB|",
+   "pencetus": "K03.016",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.016 tutup < jalur bawah BB(15, 2.0)",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 15,
+    "k": 2.0,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2214",
+   "kedudukan": 72,
+   "markah": 62.5,
+   "takrif": "K01.015|F03+F17|G6|PB|QD03",
+   "pencetus": "K01.015",
+   "fs": [
+    2,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD03"
+   ],
+   "teks_prasyarat": ">= 60% saham sektor di atas MA50",
+   "teks_isyarat": "K01.015 RSI(2) < 30",
+   "teks_penapis": "tutup > MA200 + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2082",
+   "kedudukan": 73,
+   "markah": 62.3,
+   "takrif": "N36|F14+F30|G6|PB|QF06",
+   "pencetus": "N36",
+   "fs": [
+    13,
+    29
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "N36 Pocket pivot (benih N)",
+   "teks_penapis": "ADX < 20 + hari naik (tutup > buka)",
+   "jenis": "benih",
+   "modul": "kaedah.N36X14",
+   "param": null
+  },
+  {
+   "id": "F2622",
+   "kedudukan": 74,
+   "markah": 62.2,
+   "takrif": "K21.005|F16+F23|G6|PB|QE01",
+   "pencetus": "K21.005",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE01"
+   ],
+   "teks_prasyarat": "industri 20% teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K21.005 NR7",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K21",
+   "param": {
+    "k": 7,
+    "d": 0
+   }
+  },
+  {
+   "id": "F2779",
+   "kedudukan": 75,
+   "markah": 62.2,
+   "takrif": "K06.007|F05+F17|G6|PB|",
+   "pencetus": "K06.007",
+   "fs": [
+    4,
+    16
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K06.007 5 tutup menurun berturut",
+   "teks_penapis": "MA50 > MA200 + RS >= 90",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 5,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2196",
+   "kedudukan": 76,
+   "markah": 61.9,
+   "takrif": "K06.006|F12+F23|G6|PB|",
+   "pencetus": "K06.006",
+   "fs": [
+    11,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K06.006 4 tutup menurun berturut + atas MA200",
+   "teks_penapis": "MACD > 0 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 4,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2117",
+   "kedudukan": 77,
+   "markah": 61.8,
+   "takrif": "K01.027|F16+F23|G6|PB|",
+   "pencetus": "K01.027",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.027 RSI(3) < 20",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 3,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2079",
+   "kedudukan": 78,
+   "markah": 61.8,
+   "takrif": "K18.010|F05+F23|G6|PB|",
+   "pencetus": "K18.010",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.010 jatuh >= 10% dalam 3 hari",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 3,
+    "y": 0.1
+   }
+  },
+  {
+   "id": "F2692",
+   "kedudukan": 79,
+   "markah": 61.8,
+   "takrif": "K03.019|F04+F16|G6|PB|",
+   "pencetus": "K03.019",
+   "fs": [
+    3,
+    15
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.019 tutup < jalur bawah BB(15, 2.5)",
+   "teks_penapis": "MA20 > MA50 + RS >= 70",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 15,
+    "k": 2.5,
+    "r": 0
+   }
+  },
+  {
+   "id": "F2650",
+   "kedudukan": 80,
+   "markah": 61.7,
+   "takrif": "K01.089|F05+F23|G6|PB|",
+   "pencetus": "K01.089",
+   "fs": [
+    4,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.089 RSI(14) < 35",
+   "teks_penapis": "MA50 > MA200 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 14,
+    "x": 35,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2528",
+   "kedudukan": 81,
+   "markah": 61.7,
+   "takrif": "K01.081|F21+F23|G6|PB|",
+   "pencetus": "K01.081",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.081 RSI(10) < 30",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 10,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2403",
+   "kedudukan": 82,
+   "markah": 61.6,
+   "takrif": "K09.007|F14+F30|G6|PB|QF06",
+   "pencetus": "K09.007",
+   "fs": [
+    13,
+    29
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K09.007 MACD(5,35,5) silang naik",
+   "teks_penapis": "ADX < 20 + hari naik (tutup > buka)",
+   "jenis": "K",
+   "keluarga": "K09",
+   "param": {
+    "f": 5,
+    "s": 35,
+    "g": 5,
+    "z": 0
+   }
+  },
+  {
+   "id": "F2174",
+   "kedudukan": 83,
+   "markah": 61.5,
+   "takrif": "K01.063|F16+F23|G6|PB|",
+   "pencetus": "K01.063",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.063 RSI(5) < 30",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 5,
+    "x": 30,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2713",
+   "kedudukan": 84,
+   "markah": 61.5,
+   "takrif": "K10.002|F02+F05|G6|PB|QF06",
+   "pencetus": "K10.002",
+   "fs": [
+    1,
+    4
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K10.002 pecah tinggi 5 hari + volum 1.5x",
+   "teks_penapis": "tutup > MA50 + MA50 > MA200",
+   "jenis": "K",
+   "keluarga": "K10",
+   "param": {
+    "n": 5,
+    "v": 1.5
+   }
+  },
+  {
+   "id": "F2514",
+   "kedudukan": 85,
+   "markah": 61.3,
+   "takrif": "K03.042|F21+F23|G6|PB|",
+   "pencetus": "K03.042",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.042 tutup < jalur bawah BB(30, 2.0) + RSI14 < 40",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 30,
+    "k": 2.0,
+    "r": 40
+   }
+  },
+  {
+   "id": "F2463",
+   "kedudukan": 86,
+   "markah": 61.1,
+   "takrif": "K03.053|F21+F23|G6|PB|",
+   "pencetus": "K03.053",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K03.053 tutup < jalur bawah BB(50, 2.0) + RSI14 < 30",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K03",
+   "param": {
+    "n": 50,
+    "k": 2.0,
+    "r": 30
+   }
+  },
+  {
+   "id": "F2466",
+   "kedudukan": 87,
+   "markah": 61.1,
+   "takrif": "K14.001|F02+F05|G6|PB|QF06",
+   "pencetus": "K14.001",
+   "fs": [
+    1,
+    4
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K14.001 lonjakan >= 0.0% + volum 1.5x",
+   "teks_penapis": "tutup > MA50 + MA50 > MA200",
+   "jenis": "K",
+   "keluarga": "K14",
+   "param": {
+    "r": 0.0,
+    "v": 1.5,
+    "p": 0.0
+   }
+  },
+  {
+   "id": "F2469",
+   "kedudukan": 88,
+   "markah": 61.1,
+   "takrif": "M13.2|F14+F30|G6|PB|QF06",
+   "pencetus": "M13.2",
+   "fs": [
+    13,
+    29
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "M13 Garis Trend Action/Safety Line (benih M, varian 2: k=4)",
+   "teks_penapis": "ADX < 20 + hari naik (tutup > buka)",
+   "jenis": "benih",
+   "modul": "M13",
+   "param": {
+    "k": 4
+   }
+  },
+  {
+   "id": "F2245",
+   "kedudukan": 89,
+   "markah": 61.1,
+   "takrif": "K01.005|F22+F23|G6|PB|",
+   "pencetus": "K01.005",
+   "fs": [
+    21,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.005 RSI(2) < 8",
+   "teks_penapis": "volum 10 hari > volum 50 hari + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 8,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2281",
+   "kedudukan": 90,
+   "markah": 61.0,
+   "takrif": "K01.048|F02+F23|G6|PB|",
+   "pencetus": "K01.048",
+   "fs": [
+    1,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.048 RSI(4) < 30 + atas MA200",
+   "teks_penapis": "tutup > MA50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 30,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2601",
+   "kedudukan": 91,
+   "markah": 61.0,
+   "takrif": "K09.015|F05+F11|G6|PB|QF06",
+   "pencetus": "K09.015",
+   "fs": [
+    4,
+    10
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QF06"
+   ],
+   "teks_prasyarat": "hasil suku terkini tumbuh >= 20%",
+   "teks_isyarat": "K09.015 MACD(10,20,7) silang naik atas sifar",
+   "teks_penapis": "MA50 > MA200 + MACD > isyarat",
+   "jenis": "K",
+   "keluarga": "K09",
+   "param": {
+    "f": 10,
+    "s": 20,
+    "g": 7,
+    "z": 1
+   }
+  },
+  {
+   "id": "F2235",
+   "kedudukan": 92,
+   "markah": 60.7,
+   "takrif": "K01.073|F16+F23|G6|PB|",
+   "pencetus": "K01.073",
+   "fs": [
+    15,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.073 RSI(7) < 35",
+   "teks_penapis": "RS >= 70 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 7,
+    "x": 35,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2382",
+   "kedudukan": 93,
+   "markah": 60.6,
+   "takrif": "K01.045|F21+F23|G6|PB|",
+   "pencetus": "K01.045",
+   "fs": [
+    20,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.045 RSI(4) < 25",
+   "teks_penapis": "volum hari isyarat >= 1.5x purata 50 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 25,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2359",
+   "kedudukan": 94,
+   "markah": 60.6,
+   "takrif": "K01.003|F22+F23|G6|PB|",
+   "pencetus": "K01.003",
+   "fs": [
+    21,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.003 RSI(2) < 5",
+   "teks_penapis": "volum 10 hari > volum 50 hari + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 2,
+    "x": 5,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2396",
+   "kedudukan": 95,
+   "markah": 60.5,
+   "takrif": "M161.2|F17+F23|G6|PB|QE04",
+   "pencetus": "M161.2",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE04"
+   ],
+   "teks_prasyarat": ">= 60% saham industri di atas MA50",
+   "teks_isyarat": "M161 EMA 10/21 + Supertrend (10,3) (benih M, varian 2: ema_21=33, had_henti=0.931, henti_pct=10.323, rolling_10=19, rolling_5=2, supertrend_hijau_10=11)",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "benih",
+   "modul": "M161",
+   "param": {
+    "ema_21": 33,
+    "had_henti": 0.9314297096244366,
+    "henti_pct": 10.322619224106736,
+    "rolling_10": 19,
+    "rolling_5": 2,
+    "supertrend_hijau_10": 11
+   }
+  },
+  {
+   "id": "F2146",
+   "kedudukan": 96,
+   "markah": 60.5,
+   "takrif": "K06.004|F12+F23|G6|PB|QD01",
+   "pencetus": "K06.004",
+   "fs": [
+    11,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QD01"
+   ],
+   "teks_prasyarat": "sektor 3 teratas (pulangan 63 sesi)",
+   "teks_isyarat": "K06.004 3 tutup menurun berturut + atas MA200",
+   "teks_penapis": "MACD > 0 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K06",
+   "param": {
+    "k": 3,
+    "tren": 1
+   }
+  },
+  {
+   "id": "F2527",
+   "kedudukan": 97,
+   "markah": 60.5,
+   "takrif": "K01.069|F13+F23|G6|PB|",
+   "pencetus": "K01.069",
+   "fs": [
+    12,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.069 RSI(7) < 25",
+   "teks_penapis": "ADX > 25 + ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 7,
+    "x": 25,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2208",
+   "kedudukan": 98,
+   "markah": 60.2,
+   "takrif": "N08|F17+F23|G6|PB|QE04",
+   "pencetus": "N08",
+   "fs": [
+    16,
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [
+    "QE04"
+   ],
+   "teks_prasyarat": ">= 60% saham industri di atas MA50",
+   "teks_isyarat": "N08 tutup>EMA20 tidak terlalu jauh (benih N)",
+   "teks_penapis": "RS >= 90 + ATR% >= 4",
+   "jenis": "benih",
+   "modul": "kaedah.N08X16",
+   "param": null
+  },
+  {
+   "id": "F2309",
+   "kedudukan": 99,
+   "markah": 60.2,
+   "takrif": "K01.043|F23|G6|PB|",
+   "pencetus": "K01.043",
+   "fs": [
+    22
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K01.043 RSI(4) < 20",
+   "teks_penapis": "ATR% >= 4",
+   "jenis": "K",
+   "keluarga": "K01",
+   "param": {
+    "n": 4,
+    "x": 20,
+    "tren": 0
+   }
+  },
+  {
+   "id": "F2744",
+   "kedudukan": 100,
+   "markah": 59.9,
+   "takrif": "K18.003|F10+F13|G6|PB|",
+   "pencetus": "K18.003",
+   "fs": [
+    9,
+    12
+   ],
+   "pasaran": [],
+   "syarikat": [],
+   "teks_prasyarat": "tiada",
+   "teks_isyarat": "K18.003 jatuh >= 10% dalam 2 hari",
+   "teks_penapis": "RSI14 < 40 + ADX > 25",
+   "jenis": "K",
+   "keluarga": "K18",
+   "param": {
+    "x": 2,
+    "y": 0.1
+   }
+  }
+ ]
+}

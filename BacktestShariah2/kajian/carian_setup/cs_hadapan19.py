@@ -600,7 +600,7 @@ def nilai(pan):
     for k, r in enumerate(S.itertuples()):
         d = dict.fromkeys(lajur, '')
         d.update(id=r.id, saham=r.saham, tarikh_isyarat=r.d, lewat=int(str(r.lewat) == '1' or lewat_masa(r.d, r.direkod)),
-                 tarikh_laporan=r.tarikh_laporan, hingga=r.hingga, diambil=0)
+                 tarikh_laporan=getattr(r, 'tarikh_laporan', ''), hingga=getattr(r, 'hingga', ''), diambil=0)
         if not ada[k]:
             d['status_B'] = d['status_50'] = 'TIADA_DATA'
             out.append(d)

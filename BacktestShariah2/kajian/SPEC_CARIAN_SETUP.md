@@ -1822,6 +1822,31 @@ kumpulan saham tenang (alam `ATR% <= 2.5`, jualan 5 % dari tutup tertinggi) tida
 **Stop loss kumpulan saham laju tidak ditukar** (4×ATR14 dari harga beli; cara pegang B). Tiada perubahan pada registry F,
 senarai utama, Top 100 atau penjejak.
 
+### Pindaan 4 Dis 2026 (al) — PAPERTRADE Top 100 "Setiap minggu" (penjejak baharu `carian_setup/cs_hadapan25.py` → `BacktestShariah2/jejak_f3/`)
+
+**Keputusan pengguna 4 Dis 2026** ("saya perlu jalankan papertrade F"; pilihan: "Top 100 Setiap minggu"). Ditulis SEBELUM
+isyarat pertama direkod. Maya; tiada order; bukan Lejar; tidak dinilai kad skor. Papertrade 29 setup gred A (`jejak_f2/`,
+pindaan (ae)/(af)) KEKAL DIJEDA; penjejak lama `jejak_f/` tidak disentuh.
+
+- **Ahli (100, dikunci):** Top 100 "Setiap minggu" `hasil/CS23/TOP100.md` §5 (`skor.csv.gz`: `kegunaan` = Setiap minggu,
+  `top_guna` 1–100), takrif `registry_F.csv` → `jejak_f3/kohort.json`. 92 pencetus K, 8 benih M / N (`kausal=True`).
+- **Prasyarat:** hanya yang dibenarkan CS20 (tiada tarikh laporan kewangan, tiada kalendar). Sektor / industri (`QD`, `QE`)
+  dikira atas saham layak hari itu dengan logik lapisan backtest (`cs_prasyarat.kumpulan`); pertumbuhan hasil (`QF06`) = suku
+  yang diumumkan SEBELUM hari isyarat (`data/sec/sue.csv`, dikemas setiap hari).
+- **Alam:** sama seperti pindaan (af): 3,260 saham alam A02 (`jejak_f2/alam.txt`), layak = 2,000 paling cair setiap bulan,
+  harga 3 tahun ditarik segar setiap larian (liputan < 90 % = tiada isyarat ditulis).
+- **Log isyarat tambah-sahaja (`jejak_f3/isyarat.csv`):** hari harga TERAKHIR sahaja; hari terlepas diisi kemudian dengan
+  `lewat = 1` dan dikecualikan daripada bacaan. Mula: larian pertama selepas penjejak ini berada di `main`.
+- **Mekanik = pindaan (ae) Bahagian D:** beli buka esok; stop loss harga beli − 4×ATR14 hari isyarat; tiada jualan pada hari
+  beli; cara pegang **B** (cara markah CS23; F27 yang asalnya keluar X07/X21 juga dinilai cara B seperti dalam CS23) dan
+  **50** direkod sebelah-menyebelah; satu belian setiap (setup, saham) sehingga dijual; kos 0.5 %.
+- **Ukuran:** kadar tangkap (`terus`) dahulu, bersama naik / jatuh ≥ 5 % minggu pertama, kadar menang dan purata setiap cara
+  pegang — masing-masing lawan saham rawak hari sama (tercile ATR % sama) yang dipegang sama. Tiada kawalan `KW1`.
+- **Ujian lulus / gagal (SEKALI, apabila belian unik dengan tetingkap 20 sesi lengkap ≥ 300):** (P1) tangkap − rawak > 0;
+  (P2) `arah` > 0; (P3) kadar menang cara B − rawak > 0; (P3b) kadar menang cara 50 − rawak > 0. Semua dilaporkan walau apa
+  pun hasilnya; tiada setup dibuang atau ditambah semasa papertrade tanpa keputusan pengguna dan pindaan bertarikh.
+- **Jeda:** fail `jejak_f3/JEDA` membuat workflow dan skrip melangkau penjejak ini (hanya dengan keputusan pengguna).
+
 ## 8. Apa yang TIDAK dibuat dalam CS01
 
 Penalaan Optuna penuh 1,303 parameter kaedah M (hanya dua varian rawak setiap kaedah), gabungan ≥ 3 penapis, gabungan

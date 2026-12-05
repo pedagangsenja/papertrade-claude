@@ -52,11 +52,23 @@ jobs:
           python3 BacktestShariah2/kajian/carian_setup/cs_hadapan19.py harga --ke "$H"
           python3 BacktestShariah2/kajian/carian_setup/cs_hadapan19.py kalendar --stor "$H" --ke "$H/kalendar.json"
           python3 BacktestShariah2/kajian/carian_setup/cs_hadapan19.py jejak --stor "$H" --kalendar "$H/kalendar.json"
+      # Papertrade Top 100 "Setiap minggu" (pindaan 4 Dis 2026 (al), keputusan pengguna 4 Dis 2026): senarai kerja rasmi
+      # CS23 §5. Alam dan harga sama seperti gred A (3,260 saham, ditarik segar, tidak dikomit; liputan < 90 % = gagal, hari
+      # itu diisi kemudian sebagai lewat). Tiada kalendar laporan (setup ini tidak memakainya). Dilangkau selagi jejak_f3/JEDA wujud.
+      - name: Papertrade Top 100 setiap minggu
+        id: top100
+        if: ${{ hashFiles('BacktestShariah2/jejak_f3/JEDA') == '' }}
+        continue-on-error: true
+        timeout-minutes: 50
+        run: |
+          H="$RUNNER_TEMP/harga_semua"
+          [ -f "$H/status.json" ] || python3 BacktestShariah2/kajian/carian_setup/cs_hadapan25.py harga --ke "$H"
+          python3 BacktestShariah2/kajian/carian_setup/cs_hadapan25.py jejak --stor "$H"
       - name: Commit dan push
         run: |
           git config user.name "jejak-f[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add BacktestShariah2/jejak_f/lejar.csv BacktestShariah2/jejak_f/RINGKASAN.md BacktestShariah2/jejak_f2
+          git add BacktestShariah2/jejak_f/lejar.csv BacktestShariah2/jejak_f/RINGKASAN.md BacktestShariah2/jejak_f2 BacktestShariah2/jejak_f3
           if git diff --cached --quiet; then echo "tiada perubahan"; exit 0; fi
           git commit -q -m "Jejak hadapan F: harga $(tail -n +2 BacktestShariah2/data/harga/stor/harga_idx.csv | cut -d, -f2 | sort | tail -1)"
           for n in 1 2 3; do
@@ -70,4 +82,9 @@ jobs:
         if: steps.greda.outcome == 'failure'
         run: |
           echo "Papertrade gred A gagal (harga semua saham, kalendar atau jejak; lihat langkah Papertrade gred A)." >&2
+          exit 1
+      - name: Gagal jika papertrade Top 100 gagal
+        if: steps.top100.outcome == 'failure'
+        run: |
+          echo "Papertrade Top 100 setiap minggu gagal (harga semua saham atau jejak; lihat langkah Papertrade Top 100)." >&2
           exit 1
