@@ -438,3 +438,6 @@
 
 ## Analisis mingguan 2026-11-28 (Sabtu)
 - `WFO/kod/analisis_sebenar.py`: 228 kaedah; AMARAN 25, SELARI 111, data belum cukup 92. Kaedah AMARAN (terburuk dahulu, ikut t): M50, M123, M57, M76, M127, M102, M119, M148, M74, M155, M116, M159, M28, M14, M19, M77, M156, M153, M92, M03, M23, M08, M128, M20, M47. Terburuk: M50 (matang 37, purata -4.97%, t -10.19), M123 (123, -1.91%, t -9.52), M57 (40, -4.80%, t -8.16). db `analisis/sebenar` dikemas kini. Tiada order. Tiada wang sebenar.
+
+## Analisis mingguan 2026-12-05 (Sabtu)
+- `WFO/kod/analisis_sebenar.py`: 230 kaedah; AMARAN 31, SELARI 115, data belum cukup 84. Kaedah AMARAN (terburuk dahulu, ikut t): M50, M123, M76, M155, M148, M116, M102, M127, M03, M57, M92, M13, M19, M77, M128, M156, M14, M159, M28, M119, M160, M153, M106, M08, M99, M02, M161, M66, M18, M47, M20. Terburuk: M50 (matang 46, purata -4.83%, t -12.08), M123 (148, -1.94%, t -8.67), M76 (79, -2.67%, t -5.69). db `analisis/sebenar` dikemas kini. Tiada order. Tiada wang sebenar.
