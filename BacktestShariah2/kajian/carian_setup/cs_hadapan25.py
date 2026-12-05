@@ -204,7 +204,8 @@ def lapor(pan, PM, Kh, L, alam_teks):
         A += ['| Saham | Setup (kedudukan Top 100) |', '|---|---|']
         for t, g in beli.groupby('saham'):
             ids = sorted(set(g.id), key=lambda x: kd.get(x, 999))
-            A.append(f"| {t} | {', '.join(f'`{x}` (#{kd.get(x, "–")})' for x in ids)} |")
+            sel = ', '.join(f"`{x}` (#{kd.get(x, '–')})" for x in ids)
+            A.append(f'| {t} | {sel} |')
     else:
         A.append('Tiada.')
     A += ['', '## Hasil setakat ini (isyarat tidak lewat; kurungan = saham rawak hari sama, dipegang cara sama)', '',
