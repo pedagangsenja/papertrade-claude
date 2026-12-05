@@ -45,6 +45,16 @@ MAKS_KAEDAH = 10           # isyarat baharu setiap kaedah setiap imbasan (431 da
 MAKS_WATCH = 5             # calon Hampir Signal setiap kaedah
 # Kaedah isyarat MINGGUAN (tugasan_v3 §3a): sah hanya jika sesi isyarat = hari dagangan terakhir minggu
 MINGGUAN = {'M37', 'M38', 'M41', 'M50', 'M52', 'M64', 'M78'}
+
+
+def kaedah_henti_beli():
+    """Kaedah yang tidak dibeli lagi dalam Papertrade C (keputusan pengguna; data/kaedah_henti_beli.csv).
+    Posisi sedia ada kekal sehingga keluar; Lejar Penuh tidak terjejas."""
+    p = os.path.join(BS2, 'data', 'kaedah_henti_beli.csv')
+    if not os.path.exists(p):
+        return set()
+    with open(p, newline='', encoding='utf-8') as f:
+        return {r['kaedah'] for r in csv.DictReader(f) if r.get('kaedah')}
 BEZA_HARGA_MAKS = KL.BEZA_HARGA_MAKS   # buka stor hari beli lawan harga_beli > 15% -> data tidak sepadan (split), tidak dinilai
 NOTA_HENTI = {'M06': 'max(0.99 x low 15 hari, 0.92 x buka masuk)', 'M08': '0.99 x low terendah 6 hari', 'M52': '0.60 x buka masuk'}
 SENARAI_LAJUR = ['saham', 'nama', 'kaedah', 'sektor', 'industri', 'pct_dipenuhi', 'harga_rujukan', 'henti', 'nota_henti',
@@ -613,11 +623,16 @@ def imbas(folder, S, hasil, masa, ringkas, isyarat_dir):
     aa = TL.tapis(FR, St)   # diambil alih / tidak cair (kod/tidak_layak.py): isyarat palsu, tidak dibeli, tiada watchlist
     senarai, watch, rekod = [], [], []
     tolak = Counter()
+    henti_beli = kaedah_henti_beli()
     for mid in senarai_kaedah():
         h = hasil.get(mid) or {}
         sig = sorted(h.get('isyarat', []), key=lambda x: (x['sumber'] != '431', -(x['rank'] if x['rank'] is not None else -1e9)))
         dirancang = set()
-        if mid in MINGGUAN and not minggu_akhir:
+        if mid in henti_beli:
+            if sig:
+                tolak['henti_beli'] += len(sig)
+            sig_ok = []
+        elif mid in MINGGUAN and not minggu_akhir:
             if sig:
                 tolak['mingguan'] += len(sig)
             sig_ok = []
