@@ -5,6 +5,7 @@
   python3 cs_hadapan25.py jejak --stor DIR       tambah isyarat hari harga TERAKHIR ke isyarat.csv; nilai semua -> lejar.csv,
                                                  RINGKASAN.md (alam = semua saham alam backtest; 2,000 paling cair setiap bulan)
   python3 cs_hadapan25.py jejak                  yang sama pada stor harga repo (senarai Shariah; untuk ujian sahaja)
+  python3 cs_hadapan25.py ntfy                   cetak satu baris ringkasan untuk notifikasi telefon (workflow jejak_f.yml)
 
 Senarai kerja rasmi pengguna (17 Nov 2026) = Top 100 "Setiap minggu" (`hasil/CS23/TOP100.md` §5). Setup ini tidak memakai
 tarikh laporan kewangan (larangan CS20), jadi isyarat hanya bergantung pada harga hingga hari isyarat dan data yang sudah
@@ -247,9 +248,29 @@ def lapor(pan, PM, Kh, L, alam_teks):
     open(_p('RINGKASAN.md'), 'w', encoding='utf-8').write('\n'.join(A))
 
 
+def pesan_ntfy():
+    """Satu baris telefon (< 200 aksara) selepas hari baharu diproses: belian esok, dagangan dipegang / ditutup, kemajuan
+    ujian lulus / gagal. Kosong jika belum ada hari diproses."""
+    H = h19.baca(_p('hari.csv'), L_HARI)
+    if not len(H):
+        return ''
+    D = str(int(H.tarikh.astype(int).max()))
+    L = h19.baca(_p('lejar.csv'), [])
+    if not len(L):
+        return f'Sesi {D}: tiada isyarat; tiada dagangan. Ujian lulus/gagal: 0/{MIN_BACAAN} belian lengkap.'
+    A = L[L.diambil.astype(str) == '1']
+    beli = A[(A.tarikh_isyarat.astype(str) == D) & (A.status_B == 'TUNGGU_BELI')].saham.nunique()
+    o = h19.ringkas(h19.unik(L))
+    t = (f"Sesi {D}: {beli} saham beli buka esok. Dipegang {int(A.status_B.isin(['TERBUKA', 'JUAL_ESOK']).sum())}, "
+         f"ditutup {int((A.status_B == 'TUTUP').sum())}.")
+    if o['lengkap']:
+        t += f" Tangkap {o['terus'] * 100:.0f}% (rawak {o['a_terus'] * 100:.0f}%)."
+    return (t + f" Ujian lulus/gagal: {o['lengkap']}/{MIN_BACAAN} belian lengkap.")[:199]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument('arahan', choices=['kohort', 'harga', 'jejak'])
+    ap.add_argument('arahan', choices=['kohort', 'harga', 'jejak', 'ntfy'])
     ap.add_argument('--stor', help='folder harga semua saham (hasil `harga`)')
     ap.add_argument('--ke', help='destinasi `harga` (folder)')
     a = ap.parse_args(argv)
@@ -258,6 +279,8 @@ def main(argv=None):
         return
     if a.arahan == 'kohort':
         bina_kohort()
+    elif a.arahan == 'ntfy':
+        print(pesan_ntfy())
     elif a.arahan == 'harga':
         h19.tarik_harga(a.ke)
     elif a.stor:

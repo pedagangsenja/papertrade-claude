@@ -62,8 +62,14 @@ jobs:
         timeout-minutes: 50
         run: |
           H="$RUNNER_TEMP/harga_semua"
-          [ -f "$H/status.json" ] || python3 BacktestShariah2/kajian/carian_setup/cs_hadapan25.py harga --ke "$H"
-          python3 BacktestShariah2/kajian/carian_setup/cs_hadapan25.py jejak --stor "$H"
+          J=BacktestShariah2/kajian/carian_setup/cs_hadapan25.py
+          N0=$(cat BacktestShariah2/jejak_f3/hari.csv 2>/dev/null | wc -l)
+          [ -f "$H/status.json" ] || python3 $J harga --ke "$H"
+          python3 $J jejak --stor "$H"
+          # ntfy hanya apabila hari baharu diproses (Lejar berjalan dua kali sehari; tiada mesej berganda)
+          if [ "$(cat BacktestShariah2/jejak_f3/hari.csv | wc -l)" -gt "$N0" ]; then
+            { echo "pesan<<AKHIR"; python3 $J ntfy; echo "AKHIR"; } >> "$GITHUB_OUTPUT"
+          fi
       - name: Commit dan push
         run: |
           git config user.name "jejak-f[bot]"
@@ -78,6 +84,17 @@ jobs:
           done
           echo "Push gagal; larian seterusnya menjana semula." >&2
           exit 1
+      # Ringkasan harian papertrade Top 100 ke telefon (permintaan pengguna 27 Okt 2026: ntfy setiap kali kerja papertrade
+      # siap; topik sama dengan amaran_ntfy.yml). Dihantar selepas commit supaya data sudah selamat.
+      - name: Notifikasi ntfy (papertrade Top 100)
+        if: steps.top100.outputs.pesan != ''
+        env:
+          TOPIK: ${{ secrets.NTFY_TOPIC || 'claude_azim' }}
+          PESAN: ${{ steps.top100.outputs.pesan }}
+          URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/BacktestShariah2/jejak_f3/RINGKASAN.md
+        run: |
+          curl -sS -m 20 -H "Title: Papertrade Top 100" -H "Tags: chart_with_upwards_trend" -H "Click: $URL" -d "$PESAN" \
+            "https://ntfy.sh/$TOPIK" > /dev/null || echo "::warning::ntfy gagal"
       - name: Gagal jika papertrade gred A gagal
         if: steps.greda.outcome == 'failure'
         run: |
@@ -88,3 +105,14 @@ jobs:
         run: |
           echo "Papertrade Top 100 setiap minggu gagal (harga semua saham atau jejak; lihat langkah Papertrade Top 100)." >&2
           exit 1
+      # Larian yang dicetus Lejar melalui dispatch bot (GITHUB_TOKEN) tidak mencetus amaran_ntfy.yml (lihat lejar.yml):
+      # hantar terus. Larian lain dilapor amaran_ntfy.yml supaya tiada amaran berganda.
+      - name: Amaran ntfy (kegagalan larian dispatch bot)
+        if: failure() && github.actor == 'github-actions[bot]'
+        env:
+          TOPIK: ${{ secrets.NTFY_TOPIC || 'claude_azim' }}
+          URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -sS -m 20 -H "Title: papertrade-claude: Jejak hadapan F (failure)" -H "Tags: warning" -H "Priority: high" \
+            -H "Click: $URL" -d "Jejak hadapan F (papertrade) berakhir dengan status failure. Tekan untuk buka larian." \
+            "https://ntfy.sh/$TOPIK" > /dev/null || echo "::warning::ntfy gagal"
