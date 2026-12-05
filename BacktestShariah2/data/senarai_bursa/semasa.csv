@@ -350,7 +350,6 @@ AHLT,AHL Trend ETF,NYSE Arca,1,0,2026-10-27
 AHMA,Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 AHR,"American Healthcare REIT, Inc. Common Stock",NYSE,0,1,2026-10-27
 AHRT,"AH Realty Trust, Inc. Common Stock",NYSE,0,1,2026-10-27
-AHT,Ashford Hospitality Trust Inc Common Stock,NYSE,0,1,2026-10-27
 AHYB,American Century Select High Yield ETF,NYSE Arca,1,0,2026-10-27
 AHYM,Allspring High Yield Municipal Bond Fund ETF,NASDAQ,1,0,2026-10-27
 AI,"C3.ai, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
@@ -6231,7 +6230,7 @@ JFLX,JPMorgan Flexible Debt ETF,NYSE Arca,1,0,2026-10-27
 JFR,Nuveen Floating Rate Income Fund Common Stock,NYSE,0,0,2026-10-27
 JFU,9F Inc. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 JG,Aurora Mobile Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
-JGH,Nuveen Global High Income Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
+JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 JGLO,JPMorgan Global Select Equity ETF,NASDAQ,1,0,2026-10-27
 JGRO,JPMorgan Active Growth ETF,NYSE Arca,1,0,2026-10-27
 JGRW,Jensen Quality Growth ETF,NYSE Arca,1,0,2026-10-27
@@ -7685,7 +7684,6 @@ MYMJ,State Street My2030 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYMK,State Street My2031 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYML,State Street My2032 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",NYSE,0,0,2026-10-27
-MYND,"Mynd.ai, Inc. American Depositary Shares",NYSE American,0,1,2026-10-27
 MYO,Myomo Inc. Common Stock,NYSE American,0,1,2026-10-27
 MYPS,"PLAYSTUDIOS, Inc.  - Class A Common Stock",NASDAQ,0,1,2026-10-27
 MYRG,"MYR Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -7706,7 +7704,7 @@ NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 NABL,"N-able, Inc. Common Stock",NYSE,0,1,2026-10-27
 NAC,Nuveen California Quality Municipal Income Fund,NYSE,0,0,2026-10-27
 NACP,Impact Shares NAACP Minority Empowerment ETF,NYSE Arca,1,0,2026-10-27
-NAD,Nuveen Quality Municipal Income Fund Common Stock,NYSE,0,0,2026-10-27
+NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NAII,"Natural Alternatives International, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NAIL,Direxion Daily Homebuilders & Supplies Bull 3X ETF,NYSE Arca,1,0,2026-10-27
@@ -7807,7 +7805,7 @@ NDSN,Nordson Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 NE,Noble Corporation plc A Ordinary Shares,NYSE,0,1,2026-10-27
 NE.A,Noble Corporation plc Tranche 2 Warrants,NYSE,0,0,2026-10-27
 NE.W,Noble Corporation plc Tranche 1 Warrants,NYSE,0,0,2026-10-27
-NEA,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,NYSE,0,0,2026-10-27
+NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 NEAR,iShares Short Duration Bond Active ETF,Cboe BZX,1,0,2026-10-27
 NEBX,Tradr 2X Long NBIS Daily ETF,Cboe BZX,1,0,2026-10-27
 NECB,"NorthEast Community Bancorp, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -7937,7 +7935,7 @@ NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,NYSE,0,0,2026-10-2
 NMFC,New Mountain Finance Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 NMFCZ,New Mountain Finance Corporation - 8.250% Notes due 2028,NASDAQ,0,0,2026-10-27
 NMG,Nouveau Monde Graphite Inc. Common Shares,NYSE,0,1,2026-10-27
-NMI,"Nuveen Municipal Income Fund, Inc. Common Stock",NYSE,0,0,2026-10-27
+NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock",NYSE,0,0,2026-10-27
 NMIH,NMI Holdings Inc - Common Stock,NASDAQ,0,1,2026-10-27
 NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,NYSE American,0,0,2026-10-27
 NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,NYSE,0,0,2026-10-27
@@ -7995,7 +7993,7 @@ NPACU,New Providence Acquisition Corp. III - Units,NASDAQ,0,0,2026-10-27
 NPACW,New Providence Acquisition Corp. III - Warrants,NASDAQ,0,0,2026-10-27
 NPB,"Northpointe Bancshares, Inc. Common Stock",NYSE,0,1,2026-10-27
 NPCE,"Neuropace, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
+NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 NPFD,Nuveen Variable Rate Preferred & Income Fund Common Shares,NYSE,0,0,2026-10-27
 NPFE,NPF Core Equity ETF,Cboe BZX,1,0,2026-10-27
 NPFI,Nuveen Preferred and Income ETF,NASDAQ,1,0,2026-10-27
@@ -8421,7 +8419,7 @@ OPP,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",NYSE,0
 OPPE,WisdomTree European Opportunities Fund,NYSE Arca,1,0,2026-10-27
 OPPG,WisdomTree GeoAlpha Opportunities Fund,NYSE Arca,1,0,2026-10-27
 OPPJ,WisdomTree Japan Opportunities Fund,NASDAQ,1,0,2026-10-27
-OPRA,Opera Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
+OPRA,Opera Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
 OPRT,Oportun Financial Corporation - common stock,NASDAQ,0,1,2026-10-27
 OPRX,OptimizeRx Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 OPTC,Themes Optical ETF,Cboe BZX,1,0,2026-12-03
