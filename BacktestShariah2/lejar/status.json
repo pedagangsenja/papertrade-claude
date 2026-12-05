@@ -2,7 +2,7 @@
  "mula": "2026-10-15",
  "lorong2": "chandelier_tutup_4xATR14",
  "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 17e2fe4e",
- "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 17e2fe4e",
+ "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026)",
  "keluar": "laluan penuh + dagangan sendiri v1 (22 Okt 2026)",
  "bina_semula": [
   {
@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-11-27",
- "kemaskini": "2026-12-05 21:00 MYT",
+ "sesi_terakhir": "2026-12-04",
+ "kemaskini": "2026-12-06 02:57 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -520,6 +520,71 @@
    "ralat": [],
    "nota": [],
    "masa_s": 599
+  },
+  {
+   "sesi": "2026-11-30",
+   "beli": 2645,
+   "tutup": 172,
+   "langkau": 34,
+   "isyarat": 11285,
+   "terbuka": 64018,
+   "tunggu": 2374,
+   "kaedah_isyarat": 183,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 546
+  },
+  {
+   "sesi": "2026-12-01",
+   "beli": 2323,
+   "tutup": 343,
+   "langkau": 51,
+   "isyarat": 12523,
+   "terbuka": 65998,
+   "tunggu": 2705,
+   "kaedah_isyarat": 191,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 545
+  },
+  {
+   "sesi": "2026-12-02",
+   "beli": 2633,
+   "tutup": 575,
+   "langkau": 72,
+   "isyarat": 12113,
+   "terbuka": 68056,
+   "tunggu": 2410,
+   "kaedah_isyarat": 195,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 545
+  },
+  {
+   "sesi": "2026-12-03",
+   "beli": 2320,
+   "tutup": 749,
+   "langkau": 90,
+   "isyarat": 12748,
+   "terbuka": 69627,
+   "tunggu": 2726,
+   "kaedah_isyarat": 201,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 553
+  },
+  {
+   "sesi": "2026-12-04",
+   "beli": 2654,
+   "tutup": 984,
+   "langkau": 72,
+   "isyarat": 12361,
+   "terbuka": 71297,
+   "tunggu": 2254,
+   "kaedah_isyarat": 202,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 546
   }
  ]
 }

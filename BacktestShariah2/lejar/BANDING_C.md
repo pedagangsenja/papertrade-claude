@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-03. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-04. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 36274; ada dalam lejar: 23059; tiada: 13215 {'isyarat ada, dipegang lejar': 11989, 'tiada isyarat dalam lejar': 141, 'isyarat batal pada buka (peraturan kaedah)': 7, 'isyarat ada, belum diproses': 1074, 'saham tidak cair': 4}
-- Posisi lejar: 98674 (C hanya 36274; lejar 2.7×)
-- Harga beli berbeza > 0.5%: 165 daripada 23059
-- Status keluar sama: 23050 daripada 23059; berbeza: 9
+- Posisi C (isyarat >= 2026-10-15): 36274; ada dalam lejar: 24110; tiada: 12164 {'isyarat ada, dipegang lejar': 11988, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 8, 'isyarat ada, belum diproses': 15, 'saham tidak cair': 4}
+- Posisi lejar: 101329 (C hanya 36274; lejar 2.8×)
+- Harga beli berbeza > 0.5%: 170 daripada 24110
+- Status keluar sama: 24098 daripada 24110; berbeza: 12
 
 ## Harga beli berbeza > 0.5%
 
@@ -79,5 +79,8 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - M92 TS 2026-11-05: C keluar 2026-11-18 / lejar keluar 2026-11-17 isyarat keluar
 - M49 TS 2026-11-06: C keluar 2026-11-18 / lejar keluar 2026-11-10 henti
 - M124 TS 2026-11-09: C keluar 2026-11-20 / lejar keluar 2026-11-23 isyarat keluar
+- N50X17 JBSS 2026-11-16: C keluar 2026-11-25 / lejar terbuka
+- M106 JBSS 2026-11-17: C keluar 2026-11-27 / lejar terbuka
 - M13 SBH 2026-10-15: C keluar 2026-10-19 / lejar keluar 2026-10-20 henti
 - M18 MHK 2026-10-27: C keluar 2026-11-05 / lejar keluar 2026-11-02 sasaran
+- M01 JBSS 2026-10-29: C keluar 2026-11-20 / lejar keluar 2026-11-17 sasaran
