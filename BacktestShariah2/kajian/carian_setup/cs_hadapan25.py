@@ -160,6 +160,7 @@ def jejak(stor=STOR, keluar=None, direkod=None, semua=False, alam=None):
     layak = int((pan['calon'] & (pan['hari'] == akhir_h)).sum())
     lapor(pan, PM, Kh, L, h19.TEKS_ALAM[bool(semua)] + f'; saham layak hari ini: {layak}'
           + (f"; harga diperoleh bagi {st['ada_sesi']} daripada {st['alam']} saham" if st else ''))
+    tulis_ringkas(pan, Kh, L)
     print(f"papertrade Top 100 setiap minggu ({'semua saham' if semua else 'stor Shariah'}; layak {layak}): harga hingga "
           f"{int(hu[-1])}; hari diproses {len(h19.baca(_p('hari.csv'), L_HARI))}; isyarat {len(L)}")
 
@@ -175,6 +176,69 @@ def nilai(pan):
     L = L.drop(columns=['tarikh_laporan', 'hingga'])
     L.to_csv(_p('lejar.csv'), index=False)
     return L
+
+
+def ujian_p(ok):
+    """Ujian lulus / gagal pindaan (al): senarai (teks, lulus)."""
+    return [('P1 tangkap melebihi saham rawak', bool(ok['terus'] - ok['a_terus'] > 0)),
+            ('P2 tambahan naik ≥ 5 % melebihi tambahan jatuh ≥ 5 %', bool(ok['arah'] > 0)),
+            ('P3 kadar menang cara B melebihi saham rawak', bool(ok['menang_B'] - ok['a_menang_B'] > 0)),
+            ('P3b kadar menang cara 50 melebihi saham rawak', bool(ok['menang_50'] - ok['a_menang_50'] > 0))]
+
+
+def _n(v, d=4):
+    try:
+        v = float(v)
+    except (TypeError, ValueError):
+        return None
+    return None if v != v else round(v, d)
+
+
+def _iso(x):
+    x = str(x).split('.')[0]
+    return f'{x[:4]}-{x[4:6]}-{x[6:8]}' if len(x) == 8 and x.isdigit() else ''
+
+
+def tulis_ringkas(pan, Kh, L, had=2500):
+    """jejak_f3/ringkas.json untuk dashboard (db `papertrade/f3`, jana_db.py): ringkasan, belian esok (tutup, ATR14, stop
+    anggaran = tutup - 4xATR14; stop sebenar dikira daripada harga buka), dipegang setiap saham, dan ringkasan setiap setup."""
+    D = int(pan['hari_unik'][-1])
+    H = h19.baca(_p('hari.csv'), L_HARI)
+    kd = {a['id']: a['kedudukan'] for a in Kh['ahli']}
+    ok = h19.ringkas(h19.unik(L)) if len(L) else dict(belian=0, terbuka=0, lengkap=0)
+    A = L[L.diambil.astype(str) == '1'] if len(L) else L
+    beli, pegang = [], []
+    if len(A):
+        tid = {t: j for j, t in enumerate(pan['ticker'])}
+        hi = A[(A.tarikh_isyarat.astype(str) == str(D)) & (A.status_B == 'TUNGGU_BELI')]
+        for t, g in hi.groupby('saham'):
+            ids = sorted(set(g.id), key=lambda x: kd.get(x, 999))
+            j = pan['mula'][tid[t] + 1] - 1 if t in tid else -1
+            c, atr = (float(pan['c'][j]), float(pan['atr'][j])) if j >= 0 and int(pan['tarikh'][j]) == D else (np.nan, np.nan)
+            beli.append(dict(s=t, id=ids, kd=kd.get(ids[0]), c=_n(c, 2), atr=_n(atr, 3), stop=_n(c - h19.ATR_STOP * atr, 2)))
+        P = A[A.status_B.isin(['TERBUKA', 'JUAL_ESOK'])].copy()
+        for c_ in ('harga_beli', 'harga_terkini', 'untung_B'):
+            P[c_] = pd.to_numeric(P[c_], errors='coerce')
+        for t, g in P.groupby('saham'):
+            pegang.append(dict(s=t, n=len(g), b=_iso(g.tarikh_beli.min()), hb=_n(g.harga_beli.mean(), 2), hk=_n(g.harga_terkini.iloc[0], 2),
+                               u=_n(g.untung_B.mean(), 2), js=int((g.status_B == 'JUAL_ESOK').sum())))
+        pegang.sort(key=lambda r: (-r['n'], r['s']))
+    semua = {k: _n(v) for k, v in ok.items()}
+    setup = []
+    for a in Kh['ahli']:
+        g = L[L.id == a['id']] if len(L) else L
+        if len(g):
+            o = h19.ringkas(g)
+            setup.append(dict(id=a['id'], kd=a['kedudukan'], **{k: _n(o[k]) for k in ('belian', 'terbuka', 'lengkap', 'terus', 'a_terus',
+                                                                                     'menang_B', 'a_menang_B', 'untung_B', 'a_untung_B')}))
+    doc = dict(spec=SPEC, sesi=_iso(D), hari=len(H), mula=_iso(H.tarikh.astype(int).min()) if len(H) else '',
+               lewat=sum(1 for r in H.itertuples() if str(r.lewat) == '1' or h19.lewat_masa(r.tarikh, r.direkod)) if len(H) else 0,
+               min_bacaan=MIN_BACAAN, semua=semua, dipegang=int(len(A[A.status_B.isin(['TERBUKA', 'JUAL_ESOK'])])) if len(A) else 0,
+               ditutup=int((A.status_B == 'TUTUP').sum()) if len(A) else 0, n_pegang=len(pegang),
+               ujian=[dict(t=t, lulus=v) for t, v in ujian_p(ok)] if ok['lengkap'] >= MIN_BACAAN else None,
+               beli=beli, pegang=pegang[:had], setup=setup)
+    json.dump(doc, open(_p('ringkas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    return doc
 
 
 def lapor(pan, PM, Kh, L, alam_teks):
@@ -229,11 +293,7 @@ def lapor(pan, PM, Kh, L, alam_teks):
         ok = dict(lengkap=0)
     A += ['', '## Ujian lulus / gagal (dibuat sekali)', '']
     if ok['lengkap'] >= MIN_BACAAN:
-        P = [('P1 tangkap melebihi saham rawak', ok['terus'] - ok['a_terus'] > 0),
-             ('P2 tambahan naik ≥ 5 % melebihi tambahan jatuh ≥ 5 %', ok['arah'] > 0),
-             ('P3 kadar menang cara B melebihi saham rawak', ok['menang_B'] - ok['a_menang_B'] > 0),
-             ('P3b kadar menang cara 50 melebihi saham rawak', ok['menang_50'] - ok['a_menang_50'] > 0)]
-        A += [f"- {t}: **{'YA' if v else 'TIDAK'}**" for t, v in P]
+        A += [f"- {t}: **{'YA' if v else 'TIDAK'}**" for t, v in ujian_p(ok)]
         A.append(f"- Dibaca pada {ok['lengkap']} belian unik dengan tetingkap lengkap (perlu ≥ {MIN_BACAAN}). Bacaan pertama yang direkod dalam "
                  'nota serahan ialah bacaan rasmi; angka selepas itu maklumat sahaja.')
     else:

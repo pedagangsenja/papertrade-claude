@@ -517,6 +517,20 @@ def portfolio_slot(dibina, folder=os.path.join(BS2, 'portfolio_slot'), spus=None
                      '(data/analisis/gabungan_beku.json) lawan #1 sahaja lawan kaedah rawak, sejak mula_jejak. Dibina semula setiap malam oleh lejar.yml.')
 
 
+def papertrade_f3(dibina, path=os.path.join(BS2, 'jejak_f3', 'ringkas.json')):
+    """Dokumen db `papertrade/f3` daripada jejak_f3/ringkas.json; None jika tiada / rosak (gagal-lembut). Senarai dipegang
+    dipotong supaya dokumen kekal di bawah had db."""
+    try:
+        d = json.load(open(path, encoding='utf-8'))
+    except (OSError, ValueError):
+        return None
+    d['dibina'] = dibina
+    while d.get('pegang') and bait(d) > HAD_DB - 2000:
+        d['pegang'] = d['pegang'][:int(len(d['pegang']) * 0.8)]
+        d['pegang_dipotong'] = True
+    return d
+
+
 def kuarantin_aktif(path=None, had=80):
     """harian/status.kuarantin: [{ticker, tarikh_mula, sebab}] baris data/harga/kuarantin.csv yang MASIH aktif
     (status terakhir bagi (ticker, tarikh_mula) = aktif; standard/kuarantin.py keadaan()). sebab dipotong ke `had` aksara.
@@ -1544,6 +1558,11 @@ def main(argv=None):
     ps = portfolio_slot(dibina)
     if ps:
         docs['prestasi/portfolio_slot'] = ps
+    # papertrade/f3: papertrade Top 100 "Setiap minggu" (kajian/carian_setup/cs_hadapan25.py, jejak_f.yml; keputusan pengguna
+    # 5 Dis 2026: laporan dan semakan sama seperti M/N). Dokumen dijana penjejak; di sini hanya dibaca dan dicap masa.
+    pf3 = papertrade_f3(dibina)
+    if pf3:
+        docs['papertrade/f3'] = pf3
     # analisis/papan: Papan Penganalisis (standard/penganalisis.py, Actions analisis.yml selepas Lejar Penuh) untuk tab Analisis
     pa = os.path.join(BS2, 'data', 'analisis', 'papan.json')
     if os.path.exists(pa):

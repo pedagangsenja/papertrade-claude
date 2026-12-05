@@ -5859,6 +5859,53 @@ function kadPos(r,akaun){const u=pvU(r),j1=v5j1(r),par=r.keluar_henti?null:paras
 /* v138: satu angka utama + penunjuk perubahan + penanda aras + ayat biasa + carta lebar.
    SPY tempoh sama = purata pulangan SPY merentas tingkap pegang setiap posisi (spyPos), iaitu perbandingan
    epal dengan epal; bukan pulangan SPY kalendar. */
+/* v193 (5 Dis 2026, keputusan pengguna "laporan & semakan sama seperti M dan N"): papertrade F Top 100 "Setiap minggu"
+   (db papertrade/f3 = jejak_f3/ringkas.json daripada kajian/carian_setup/cs_hadapan25.py; jana_db.papertrade_f3). Maya; diukur
+   dengan ujian lulus/gagal pindaan (al) (kadar tangkap lawan saham rawak hari sama), BUKAN kad skor. Medan tiada -> teks menunggu. */
+function panelF3(){const d=S.pf3;
+  const kepala=`<div class="panel-h"><h2>Papertrade F · Top 100 setiap minggu${d&&d.sesi?` · isyarat ${esc(tkO(d.sesi))}`:''}</h2><span class="sub">papertrade/f3 · 100 setup · maya</span></div>`;
+  if(!d)return `<div class="panel">${kepala}<div class="empty">${S.pf3Siap||S.live?'Belum ditolak ke pangkalan data (papertrade/f3). Data pertama selepas larian Jejak hadapan F untuk sesi 4 Dis 2026.':'Memuatkan…'}</div></div>`;
+  const o=d.semua||{},f=S.f3f||(S.f3f={v:'beli',shown:AWAL,q:''}),pc=v=>v==null?'–':fx(v*100,0)+'%',n$=(v,dp)=>v==null?'<span class="mut">–</span>':fx(v,dp??2);
+  const B=d.beli||[],P=d.pegang||[],U=d.setup||[],lk=o.lengkap||0,mb=d.min_bacaan||300;
+  const banding=(a,b,u)=>a==null?'<span class="mut">–</span>':`<b class="${cls(a-b)}">${u?sg2(a):pc(a)}</b> <span class="mut">(rawak ${u?sg2(b):pc(b)})</span>`;
+  let rows,cols,lp,def,empty;
+  if(f.v==='beli'){rows=B;def={k:'kd',dir:1};empty='Tiada isyarat pada tutup sesi terakhir.';
+    cols=[{k:'s',t:'Saham',l:1,frz:1,f:r=>`<b>${esc(r.s)}</b>`,c:()=>'tk'},
+      {k:'kd',t:'Setup (kedudukan terbaik)',l:1,f:r=>`<span title="${esc(r.id.join(', '))}">${r.id.slice(0,3).map(x=>`<b>${esc(x)}</b>`).join(', ')}${r.id.length>3?` <span class="mut">+${r.id.length-3} lagi</span>`:''}</span> <span class="mut">#${r.kd??'–'}</span>`},
+      {k:'n',t:'Bil. setup',v:r=>r.id.length,f:r=>nf(r.id.length)},
+      {k:'c',t:'Tutup',f:r=>n$(r.c)},
+      {k:'stop',t:'Stop anggaran',f:r=>r.stop==null?'<span class="mut">–</span>':`${n$(r.stop)}<span class="vv">${r.c?sg2((r.stop/r.c-1)*100):''}</span>`}];
+    lp={key:r=>r.s,line:r=>`<b>${esc(r.s)}</b><span class="mlx">${esc(r.id.slice(0,3).join(', '))}${r.id.length>3?` +${r.id.length-3}`:''}</span><span class="mlr">stop ${fx(r.stop,2)}</span>`};}
+  else if(f.v==='pegang'){rows=P;def={k:'n',dir:-1};empty='Tiada dagangan dipegang.';
+    cols=[{k:'s',t:'Saham',l:1,frz:1,f:r=>`<b>${esc(r.s)}</b>${r.js?' <span class="pill p-mute">jual esok</span>':''}`,c:()=>'tk'},
+      {k:'n',t:'Bil. setup',f:r=>nf(r.n)},
+      {k:'b',t:'Beli',l:1,f:r=>esc(tkO(r.b))},
+      {k:'hb',t:'Harga beli',f:r=>n$(r.hb)},
+      {k:'hk',t:'Harga kini',f:r=>n$(r.hk)},
+      {k:'u',t:'Untung %',f:r=>`<b class="${cls(r.u)}">${sg2(r.u)}</b>`}];
+    lp={key:r=>r.s,line:r=>`<b>${esc(r.s)}</b><span class="mlx">${nf(r.n)} setup · beli ${esc(tkO(r.b))}${r.js?' · jual esok':''}</span><span class="mlr ${cls(r.u)}">${sg2(r.u)}</span>`};}
+  else{rows=U;def={k:'kd',dir:1};empty='Belum ada belian.';
+    cols=[{k:'kd',t:'#',f:r=>nf(r.kd)},
+      {k:'id',t:'Setup',l:1,frz:1,f:r=>`<b>${esc(r.id)}</b>`,c:()=>'tk'},
+      {k:'belian',t:'Belian',f:r=>nf(r.belian)},
+      {k:'terbuka',t:'Dipegang',f:r=>nf(r.terbuka)},
+      {k:'lengkap',t:'Lengkap 20 hari',f:r=>nf(r.lengkap)},
+      {k:'terus',t:'Tangkap',f:r=>banding(r.terus,r.a_terus)},
+      {k:'menang_B',t:'Menang',f:r=>banding(r.menang_B,r.a_menang_B)},
+      {k:'untung_B',t:'Purata',f:r=>banding(r.untung_B,r.a_untung_B,1)}];
+    lp={key:r=>r.id,line:r=>`<b>${esc(r.id)}</b><span class="mlx">#${r.kd} · ${nf(r.belian)} belian</span><span class="mlr">${pc(r.terus)}</span>`};}
+  if(f.q){const q=f.q.toLowerCase();rows=rows.filter(r=>[r.s||'',...(Array.isArray(r.id)?r.id:[r.id||''])].join(' ').toLowerCase().includes(q));}
+  const uj=d.ujian?d.ujian.map(x=>`<li>${esc(x.t)}: <b class="${x.lulus?'pos':'neg'}">${x.lulus?'YA':'TIDAK'}</b></li>`).join(''):'';
+  return `<div class="panel" id="pf3">${kepala}
+    <p class="headline"><b>${nf(B.length)}</b> saham akan dibeli maya pada harga buka sesi berikutnya · <b>${nf(d.dipegang)}</b> dagangan dipegang (${nf(d.n_pegang)} saham) · <b>${nf(d.ditutup)}</b> ditutup. Ujian lulus/gagal: <b>${nf(lk)}</b> daripada ${nf(mb)} belian lengkap 20 hari${lk>=mb?'':' — belum boleh dibaca'}.</p>
+    ${lk?`<p class="sub">Semua setup (belian unik): tangkap ${banding(o.terus,o.a_terus)} · naik ≥ 5% ${banding(o.m5,o.a_m5)} · jatuh ≥ 5% ${banding(o.j5,o.a_j5)} · menang cara B ${banding(o.menang_B,o.a_menang_B)} · purata cara B ${banding(o.untung_B,o.a_untung_B,1)}</p>`:''}
+    ${uj?`<ol class="utama3">${uj}</ol>`:''}
+    <div class="filters" style="margin-bottom:10px">${segH('f3V',f.v,[['beli',`Belian esok (${B.length})`],['pegang',`Dipegang (${P.length})`],['setup',`Setiap setup (${U.length})`]],'Papar')}<input type="search" id="f3Q" placeholder="Cari saham atau setup" value="${esc(f.q)}"></div>
+    ${sortTable({id:'f3t_'+f.v,rows,cols,lp,def,limit:f.shown,empty,foot:kakiLagi('f3More')})}
+    <p class="sub" style="margin-top:8px">Beli pada harga buka sesi berikutnya; stop loss 4×ATR14 dari harga beli (stop anggaran = tutup − 4×ATR14); pegang sekurang-kurangnya 20 sesi, kemudian jual selepas tutup di bawah purata 20 hari (paling lama 126 sesi). Tangkap = naik ≥ 5% minggu pertama dan naik lagi hingga minggu ke-4 tanpa jatuh 8%. Kurungan = saham rawak hari sama dipegang cara sama. Dijana jejak_f.yml selepas Lejar penuh${d.dibina?` · ditolak ${esc(d.dibina)}`:''}${d.pegang_dipotong?' · senarai dipegang dipotong (had db)':''}. Tiada order · tiada wang sebenar.</p></div>`;}
+function f3Bind(){const f=S.f3f;if(!f)return;bindSegH('f3V',v=>{f.v=v;f.shown=AWAL;});bindLagi('f3More',f);
+  const q=$('#f3Q');let t;if(q)q.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{f.q=q.value.trim();f.shown=AWAL;renderAll();const n=$('#f3Q');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length);}},220);};}
+
 function renderUtama(){
   /* v155 (audit v154 Pilihan B): Hari ini = jawapan kaedah (kad skor, satu baris) + apa berlaku esok + apa berubah
      + keadaan akaun. Dibuang: hero lawan SPY, Peluang ikut sektor (paparan sahaja, KAJIAN_GRED_KUMPULAN.md),
@@ -5887,11 +5934,12 @@ function renderUtama(){
   ${v5Utama()}
   <div class="grid2 eq">${panelEsok()}${panelBerubah(src)}</div>
   ${panelBeli()}
+  ${panelF3()}
   <div class="panel"><div class="panel-h"><h2>3 perkara utama</h2><span class="sub">Ditulis automatik daripada data terkini</span></div>
     <ol class="utama3">${p3.map(x=>`<li>${x}</li>`).join('')}</ol>${blokExplainer(src)}</div>
   <div class="strip next"><b class="t">Cara baca</b><span><b>Pilih kaedah</b> = satu jawapan, satu kad skor, gate yang dipradaftar; hanya status TERBUKTI bermakna untuk wang sebenar. <b>Posisi</b> = apa yang dipegang dan watchlist. <b>Akaun</b> = untung rugi akaun lawan ${paNama()}. <b>Rujukan</b> = peraturan kaedah, backtest dan kajian. <button type="button" class="lnk" data-panduan>Buka panduan & glosari</button></span></div>
   <div class="foot"><span>Papertrade C sahaja. Moomoo lama (${nf(prSrc('m').length)} posisi, tiada belian baharu sejak 13 Okt 2026): tab Akaun.</span><span>Tiada order · tiada wang sebenar</span></div>`;
-  beliBind();v5UtamaLukis();v5Semula('#hiJl>svg,#v5al>svg,#v5hs>svg',v5UtamaLukis);
+  beliBind();f3Bind();v5UtamaLukis();v5Semula('#hiJl>svg,#v5al>svg,#v5hs>svg',v5UtamaLukis);
 }
 
 function emptyState(){return `<div class="panel empty">${S.live?'Belum ada keputusan backtest dalam pangkalan data.':'Memuatkan keputusan backtest…'}</div>`;}
@@ -7592,6 +7640,7 @@ renderNav();renderAll();
   subBhg('prestasi/mae','mae',['prestasi']);subBhg('prestasi/mae_atr','maeAtr',['prestasi','ptc']);
   subBhg('prestasi/garis','garis',['utama','ptc','prestasi','watch']);subBhg('prestasi/mfe','mfe',['prestasi']);subBhg('prestasi/harian_kaedah','hk',['utama','prestasi','analisis']);subBhg('posisi/lorong2','l2s',['ptc']);subBhg('posisi/jalur','jlr',['ptc']);subBhg('harian/trend','trend',['ptc','watch','utama']);subBhg('harian/stage','stage',['ptc','watch']);
   sub('prestasi/portfolio_slot','pslot',['utama','prestasi']);
+  sub('papertrade/f3','pf3',['utama']);
   /* 274,573 bait pada 228 kaedah = 12,429 MELEBIHI had dokumen db 262,144, jadi dokumen
      ini mesti dipecah. subBhg serasi ke belakang (laluan n=1 membaca dokumen yang belum
      dipecah seperti biasa), jadi baris ini selamat diterbitkan SEBELUM jana_db.py mula

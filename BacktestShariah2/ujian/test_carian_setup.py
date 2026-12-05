@@ -3459,6 +3459,11 @@ class TestPapertradeTop100(unittest.TestCase):
             Lj = pd.read_csv(os.path.join(kel, 'lejar.csv'))
             self.assertNotIn('tarikh_laporan', Lj.columns)
             self.assertIn('Papertrade Top 100', open(os.path.join(kel, 'RINGKASAN.md'), encoding='utf-8').read())
+            R = json.load(open(os.path.join(kel, 'ringkas.json'), encoding='utf-8'))
+            self.assertEqual((R['sesi'], R['hari'], R['min_bacaan']), (h25._iso(H.tarikh.iloc[-1]), 4, 300))
+            self.assertTrue({'semua', 'beli', 'pegang', 'setup', 'dipegang', 'ditutup', 'ujian'} <= set(R))
+            for b in R['beli']:
+                self.assertAlmostEqual(b['stop'], b['c'] - 4 * b['atr'], delta=0.02)
             m = h25.pesan_ntfy()
             self.assertTrue(m.startswith(f"Sesi {H.tarikh.iloc[-1]}:") and len(m) < 200 and 'Ujian lulus/gagal' in m, m)
         finally:

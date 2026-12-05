@@ -1,9 +1,9 @@
 {
   "artifact": "https://claude.ai/code/artifact/12bb853e-34ef-4d6c-885d-10f46984437e",
-  "versi_artifact": "1794967129-3775",
-  "nombor": 227,
-  "sha256": "8ddcc011df9d603650352555130b695497bcb8914d6471d846dfa430e8d6eb80",
-  "bait": 1028251,
-  "dikemas": "2026-11-18 01:59 UTC",
-  "nota": "v192 (18 Nov 2026): Setup F paparan mudah — kad komputer disusun ikut lebar kad (graf dihadkan 430 px; kad >= 1000 px tiga lajur: graf + kotak | empat soalan | padan); telefon tidak berubah; atas v191 #226"
+  "versi_artifact": "1796433591-08b5",
+  "nombor": 228,
+  "sha256": "05a55ddd126fd48f12f24a777a6deeebaedec86c607afdd1c0356a127c748d72",
+  "bait": 1034168,
+  "dikemas": "2026-12-05 01:20 UTC",
+  "nota": "v193 (5 Dis 2026): Hari ini → panel Papertrade F · Top 100 setiap minggu (db papertrade/f3: belian esok, dipegang, setiap setup, ujian lulus/gagal); atas v192 #227"
 }
