@@ -108,3 +108,22 @@ class UjianPortfolioSlotJalur(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class UjianPapertradeF3(unittest.TestCase):
+    """papertrade/f3 (5 Dis 2026): dibaca daripada jejak_f3/ringkas.json; gagal-lembut; dipotong di bawah had db."""
+
+    def test_tiada_rosak_dan_potong(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            self.assertIsNone(jd.papertrade_f3('t', os.path.join(d, 'tiada.json')))
+            self.assertIsNone(jd.papertrade_f3('t', tulis(d, 'r.json', '{rosak')))
+            pg = [dict(s=f'S{i:05d}', n=1, b='2026-12-04', hb=10.0, hk=10.5, u=4.5, js=0) for i in range(6000)]
+            x = jd.papertrade_f3('dibina', tulis(d, 'b.json', json.dumps(dict(sesi='2026-12-04', beli=[], pegang=pg))))
+            self.assertEqual(x['dibina'], 'dibina')
+            self.assertTrue(x['pegang_dipotong'])
+            self.assertLess(jd.bait(x), jd.HAD_DB)
+            self.assertEqual(x['pegang'][0]['s'], 'S00000')                    # susunan dikekalkan
+            y = jd.papertrade_f3('t', tulis(d, 'k.json', json.dumps(dict(sesi='2026-12-04', pegang=pg[:3]))))
+            self.assertNotIn('pegang_dipotong', y)
+

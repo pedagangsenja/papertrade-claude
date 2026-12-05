@@ -3393,9 +3393,12 @@ class TestPapertradeTop100(unittest.TestCase):
         from contextlib import redirect_stdout
         import cs_hadapan25 as h25
         wf = open(os.path.join(SINI, '..', '..', '.github', 'workflows', 'jejak_f.yml'), encoding='utf-8').read()
-        for x in ("if: ${{ hashFiles('BacktestShariah2/jejak_f3/JEDA') == '' }}", 'cs_hadapan25.py jejak --stor "$H"',
-                  'BacktestShariah2/jejak_f2 BacktestShariah2/jejak_f3', "steps.top100.outcome == 'failure'"):
+        for x in ("if: ${{ hashFiles('BacktestShariah2/jejak_f3/JEDA') == '' }}", 'J=BacktestShariah2/kajian/carian_setup/cs_hadapan25.py', '$J jejak --stor "$H"',
+                  'BacktestShariah2/jejak_f2 BacktestShariah2/jejak_f3', "steps.top100.outcome == 'failure'",
+                  "if: steps.top100.outputs.pesan != ''", '$J ntfy', "if: failure() && github.actor == 'github-actions[bot]'"):
             self.assertIn(x, wf)
+        am = open(os.path.join(SINI, '..', '..', '.github', 'workflows', 'amaran_ntfy.yml'), encoding='utf-8').read()
+        self.assertIn('      - Jejak hadapan F\n', am)
         asal, d = h25.KELUAR, tempfile.mkdtemp()
         try:
             h25.KELUAR = d
@@ -3456,6 +3459,13 @@ class TestPapertradeTop100(unittest.TestCase):
             Lj = pd.read_csv(os.path.join(kel, 'lejar.csv'))
             self.assertNotIn('tarikh_laporan', Lj.columns)
             self.assertIn('Papertrade Top 100', open(os.path.join(kel, 'RINGKASAN.md'), encoding='utf-8').read())
+            R = json.load(open(os.path.join(kel, 'ringkas.json'), encoding='utf-8'))
+            self.assertEqual((R['sesi'], R['hari'], R['min_bacaan']), (h25._iso(H.tarikh.iloc[-1]), 4, 300))
+            self.assertTrue({'semua', 'beli', 'pegang', 'setup', 'dipegang', 'ditutup', 'ujian'} <= set(R))
+            for b in R['beli']:
+                self.assertAlmostEqual(b['stop'], b['c'] - 4 * b['atr'], delta=0.02)
+            m = h25.pesan_ntfy()
+            self.assertTrue(m.startswith(f"Sesi {H.tarikh.iloc[-1]}:") and len(m) < 200 and 'Ujian lulus/gagal' in m, m)
         finally:
             h25.KELUAR = asal
             shutil.rmtree(d, ignore_errors=True)
