@@ -457,11 +457,11 @@ M08,FRPT,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),67.01,
 M08,ROL,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),35.26,31.482
 M08,WS,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),40.03,37.9368
 M13,GNTX,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),20.21,20.6397
-M13,JBSS,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),67.51,67.625
 M13,MTX,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),63.49,64.4204
 M13,SKY,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),77.5,86.5856
 M14,ALV,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),115.04,115.21
 M14,PVH,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),82.25,82.83
+M19,JBSS,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),67.51,61.7893
 M23,SSNC,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),87.19,87.42
 M35,ALV,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),115.04,115.43
 M37,QGEN,2026-10-22,2026-10-23,isyarat batal pada buka (peraturan kaedah),50.38,41.94
@@ -704,7 +704,7 @@ M27,FSS,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),105.82,
 M27,FTI,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),67.44,67.7041
 M27,HLN,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),8.55,9.7809
 M27,INDV,2026-10-28,2026-10-29,saham ambil alih,,32.4496
-M27,JBSS,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),62.84,64.628
+M27,JBSS,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),60.7506,62.3712
 M27,MNRO,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),12.25,13.4129
 M27,MRVL,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),223.0,225.4036
 M27,OSK,2026-10-28,2026-10-29,isyarat batal pada buka (peraturan kaedah),120.0,130.3299
