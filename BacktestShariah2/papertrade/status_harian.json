@@ -224,13 +224,13 @@
   "fail_isyarat": "data/isyarat/2026-12-04_malam.csv.gz"
  },
  "gred": {
-  "tarikh": "2026-12-05",
-  "masa": "2026-12-05 13:52 MYT",
+  "tarikh": "2026-12-07",
+  "masa": "2026-12-07 20:21 MYT",
   "pemangkin": {
-   "D": 1197,
+   "D": 1201,
    "A": 53,
    "B": 29,
-   "C": 28,
+   "C": 24,
    "–": 8
   }
  }
