@@ -451,7 +451,16 @@
  "ADP": {
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Automatic Data Processing Sees Healthy Demand Amid “Low Hire, Low Fire” Job Market",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.marketbeat.com/instant-alerts/event-automatic-data-processing-sees-healthy-demand-amid-low-hire-low-fire-job-market-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -1245,6 +1254,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight?",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/why-are-chip-equipment-stocks-lrcx-amat-klac-rising-overnight/cN50SK8R9uz?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Applied Materials (AMAT) Forecasts More Growth After a Record Year",
     "tarikh": "2026-12-07",
     "selepas_tutup": false,
@@ -1281,16 +1298,7 @@
  "AMBA": {
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -1799,14 +1807,6 @@
     "selepas_tutup": false,
     "hari_lalu": 4,
     "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-corporation-app-trending-stock-130005186.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3",
-    "tarikh": "2026-12-02",
-    "selepas_tutup": false,
-    "hari_lalu": 6,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/competition-concerns-weighed-applovin-app-170906490.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -3694,14 +3694,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Can BROS' 100-Basis-Point SG&A Leverage Support 2026 Earnings Growth?",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bros-100-basis-point-sg-110900892.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "Is Dutch Bros (BROS) Trading At A Discount To Cash Flow?",
     "tarikh": "2026-12-04",
     "selepas_tutup": true,
@@ -4833,14 +4825,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Is Cooper Companies (COO) A Bargain After Its Q3 Revenue Miss And Guidance Cut?",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cooper-companies-coo-bargain-q3-070738664.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "The Cooper Companies (COO) Surpasses Q4 Earnings and Revenue Estimates",
     "tarikh": "2026-12-03",
     "selepas_tutup": true,
@@ -5824,6 +5808,14 @@
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "DHT Holdings, Inc. (NYSE: DHT) Announces Major Fleet Expansion with 10 VLCC Newbuilding Resales",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dht-holdings-inc-nyse-dht-114800497.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "DHT Holdings (DHT) Declares a $1.45 Quarterly Dividend—Can the Tanker Windfall Last?",
     "tarikh": "2026-11-30",
@@ -7240,14 +7232,6 @@
     "hari_lalu": 6,
     "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-inc-fcx-attracting-130004569.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "ETFs Are Net Sellers of Freeport-McMoRan (FCX) on Nov. 25",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-freeport-mcmoran-110310046.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -7645,6 +7629,14 @@
     "selepas_tutup": false,
     "hari_lalu": 6,
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-fox-foxa-1-4-153011614.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Does Fox (FOXA) Stock Still Have More Value In Its Cash Flow?",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/does-fox-foxa-stock-still-060902696.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -8139,7 +8131,16 @@
  "GIB": {
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "GSW Immobilien (HMSE:GIB) Stock Looks Fully Priced Only After Closer Review",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/real-estate/articles/gsw-immobilien-hmse-gib-stock-091201709.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -9780,6 +9781,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "ITT (ITT) Stock May Be 22% Undervalued Despite Loan Extension",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/itt-itt-stock-may-22-090802112.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "ITT Inc. (ITT) Hits Fresh High: Is There Still Room to Run?",
     "tarikh": "2026-12-04",
     "selepas_tutup": false,
@@ -10923,6 +10932,22 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Michael Burry Questions Lululemon’s Long-Term Prospects As LULU Heads Into Earnings: ‘Business Is In A Down Cycle’",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lululemon-lulu-stock-earnings-business-downturn-birk/cN50hggR9uF?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Lululemon Athletica (LULU) Faces Founder Pressure As Undervalued Case Gains Attention",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-lulu-faces-founder-061027387.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Lululemon Q3 Earnings Preview: Here’s What Options Traders and Analysts Expect from LULU Stock",
     "tarikh": "2026-12-07",
     "selepas_tutup": false,
@@ -11642,24 +11667,7 @@
  "MSFT": {
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
-    "tarikh": "2026-12-07",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
-    "tarikh": "2026-12-07",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -11694,16 +11702,7 @@
  "MSTR": {
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "MSTR's $227M Preferred Buyback: Is Its Capital Strategy Shifting?",
-    "tarikh": "2026-12-07",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/mstrs-227m-preferred-buyback-capital-143700650.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -11723,14 +11722,6 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/arcelormittal-enxtam-mt-stock-sees-190708445.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "ArcelorMittal (ENXTAM:MT) Furloughs 14,500 Workers At Its Ukraine Plant",
-    "tarikh": "2026-12-01",
-    "selepas_tutup": true,
-    "hari_lalu": 7,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/arcelormittal-enxtam-mt-furloughs-14-031521834.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -12105,14 +12096,6 @@
     "selepas_tutup": false,
     "hari_lalu": 8,
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-newmont-corporation-130005908.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is Newmont (NEM) Still Cheap After A 173% Three Year Gain?",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": true,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-still-cheap-173-010900614.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -13163,14 +13146,6 @@
     "hari_lalu": 1,
     "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "What Could The NSA Quantum Warning Mean For Palo Alto Networks (PANW)?",
-    "tarikh": "2026-12-06",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/technology/ai/articles/could-nsa-quantum-warning-mean-060924021.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -13224,6 +13199,14 @@
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Bull of the Day: Paycom Software (PAYC)",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bull-day-paycom-software-payc-090000817.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Why Is Paycom (PAYC) Down 0.4% Since Last Earnings Report?",
     "tarikh": "2026-12-04",
@@ -14177,14 +14160,6 @@
     "selepas_tutup": false,
     "hari_lalu": 4,
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-qualcomm-qcom-7-8-153011801.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 4,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -15743,6 +15718,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is SM Energy (SM) Stock Fully Priced After Its $2 Billion Asset Sale?",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sm-energy-sm-stock-fully-070752223.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "SM Energy Company (SM) Is a Trending Stock: Facts to Know Before Betting on It",
     "tarikh": "2026-12-04",
     "selepas_tutup": false,
@@ -17059,14 +17042,6 @@
     "hari_lalu": 5,
     "url": "https://finance.yahoo.com/real-estate/articles/toll-brothers-tol-unveils-luxury-111303245.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Toll Brothers (TOL) Stock May Be Undervalued After Weaker 2027 Outlook",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": false,
-    "hari_lalu": 5,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-tol-stock-may-100857565.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -17366,16 +17341,7 @@
  "TTC": {
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Is Toro (TTC) Priced For Perfection After A 55% Run?",
-    "tarikh": "2026-11-27",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/toro-ttc-priced-perfection-55-100833317.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null
@@ -17420,14 +17386,6 @@
     "selepas_tutup": false,
     "hari_lalu": 4,
     "url": "https://finance.yahoo.com/energy/articles/totalenergies-enxtpa-tte-acquires-7-171315065.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is TotalEnergies (TTE) Stock Outpacing Its Oils-Energy Peers This Year?",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": false,
-    "hari_lalu": 5,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-tte-stock-outpacing-oils-134004126.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -18903,6 +18861,14 @@
   "dikumpul": "2026-12-08",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "WPP (LSE:WPP) Raises Global Ad Forecasts As AI Reshapes Search And Social",
+    "tarikh": "2026-12-08",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/media-advertising/articles/wpp-lse-wpp-raises-global-111333438.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "WPP (LSE:WPP) Lawsuit Over Media Buying Practices Can Proceed",
     "tarikh": "2026-12-05",
