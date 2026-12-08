@@ -1,9 +1,9 @@
 {
- "dijana": "2026-12-07 22:21 UTC",
+ "dijana": "2026-12-08 07:18 UTC",
  "sumber": "https://scanner.tradingview.com/america/scan",
  "tv": {
-  "baris": 4056,
-  "jumlah_padan": 4056,
+  "baris": 4057,
+  "jumlah_padan": 4057,
   "harga_min": 5.0,
   "medan_tiada_data": [
    "is_shariah_compliant"
@@ -11,7 +11,7 @@
   "is_shariah_compliant": {
    "benar": 0,
    "salah": 0,
-   "tiada": 4056
+   "tiada": 4057
   }
  },
  "etf": {
@@ -80,6 +80,7 @@
    "OMC",
    "PAYX",
    "PFE",
+   "PH",
    "PSX",
    "SMCI",
    "SNA",
