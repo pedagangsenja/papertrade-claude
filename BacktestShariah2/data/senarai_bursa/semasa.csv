@@ -276,9 +276,6 @@ AFGE,"American Financial Group, Inc. 4.500% Subordinated Debentures due 2060",NY
 AFGR,First Trust Multi-Manager Large Growth ETF,NYSE Arca,1,0,2026-10-27
 AFIF,Anfield Universal Fixed Income ETF,Cboe BZX,1,0,2026-10-27
 AFIX,Allspring Broad Market Core Bond ETF,NYSE Arca,1,0,2026-10-27
-AFJK,"Aimei Health Technology Co., Ltd - Ordinary Share",NASDAQ,0,1,2026-10-27
-AFJKR,"Aimei Health Technology Co., Ltd - Right",NASDAQ,0,0,2026-10-27
-AFJKU,"Aimei Health Technology Co., Ltd - Unit",NASDAQ,0,0,2026-10-27
 AFK,VanEck Africa Index ETF,NYSE Arca,1,0,2026-10-27
 AFL,AFLAC Incorporated Common Stock,NYSE,0,1,2026-10-27
 AFLG,First Trust Active Factor Large Cap ETF,NYSE Arca,1,0,2026-10-27
@@ -1306,7 +1303,6 @@ BFIX,Build Bond Innovation ETF,NYSE Arca,1,0,2026-10-27
 BFJA,FT Vest Bitcoin Strategy Floor15 ETF - January,NYSE Arca,1,0,2026-10-27
 BFJL,FT Vest Bitcoin Strategy Floor15 ETF July,NYSE Arca,1,0,2026-10-27
 BFLB,BufferLABS US Equity Dynamic Buffer ETF,Cboe BZX,1,0,2026-10-27
-BFLR,"BlueFlare, Inc. - Common Stock",NASDAQ,0,1,2026-11-25
 BFLX,iShares Flexible Equity Active ETF,NASDAQ,1,0,2026-10-27
 BFLY,"Butterfly Network, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 BFOC,FT Vest Bitcoin Strategy Floor15 ETF - October,NYSE Arca,1,0,2026-10-27
@@ -5250,6 +5246,7 @@ HESM,Hess Midstream LP Class A Representing Limited Partner Interests,NYSE,0,1,2
 HEWJ,iShares Currency Hedged MSCI Japan ETF,NYSE Arca,1,0,2026-10-27
 HEZU,iShares Currency Hedged MSCI Eurozone ETF,NYSE Arca,1,0,2026-10-27
 HF,DGA Core Plus Absolute Return ETF,NYSE,1,0,2026-10-27
+HFA,NAA Allocation ETF,Cboe BZX,1,0,2026-12-08
 HFBL,"Home Federal Bancorp, Inc. of Louisiana - Common Stock",NASDAQ,0,1,2026-10-27
 HFEQ,Unlimited HFEQ Equity Long/Short ETF,NYSE,1,0,2026-10-27
 HFFG,HF Foods Group Inc. - Common Stock,NASDAQ,0,1,2026-10-27
@@ -6177,7 +6174,6 @@ JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ,0,0,2026-10-27
 JAVA,JPMorgan Active Value ETF,NYSE Arca,1,0,2026-10-27
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,0,1,2026-10-27
 JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX,1,0,2026-10-27
-JBDI,JBDI Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 JBGS,JBG SMITH Properties Common Shares ,NYSE,0,1,2026-10-27
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 JBI,"Janus International Group, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -6567,7 +6563,7 @@ KROP,Global X AgTech & Food Innovation ETF,NASDAQ,1,0,2026-10-27
 KROS,"Keros Therapeutics, Inc. - common stock",NASDAQ,0,1,2026-10-27
 KRP,Kimbell Royalty Partners Common Units Representing Limited Partner Interests,NYSE,0,0,2026-10-27
 KRRO,"Korro Bio, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-KRSA,"Korsana Biosciences, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
+KRSA,"Korsana Biosciences, Inc. - Ordinary Shares",NASDAQ,0,1,2026-10-27
 KRSP,Rice Acquisition Corporation 3 Class A Ordinary Shares,NYSE,0,0,2026-10-27
 KRSP.U,"Rice Acquisition Corporation 3 Units, each consisting of one Class A ordinary share, and one-sixth of one redeemable warrant",NYSE,0,0,2026-10-27
 KRSP.W,"Rice Acquisition Corporation 3 Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,0,0,2026-10-27
@@ -7683,6 +7679,7 @@ MYMJ,State Street My2030 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYMK,State Street My2031 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYML,State Street My2032 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",NYSE,0,0,2026-10-27
+MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",NYSE American,0,1,2026-12-08
 MYO,Myomo Inc. Common Stock,NYSE American,0,1,2026-10-27
 MYPS,"PLAYSTUDIOS, Inc.  - Class A Common Stock",NASDAQ,0,1,2026-10-27
 MYRG,"MYR Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -8358,8 +8355,8 @@ OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 OMF,"OneMain Holdings, Inc. Common Stock",NYSE,0,1,2026-10-27
 OMFL,Invesco Russell 1000 Dynamic Multifactor ETF,Cboe BZX,1,0,2026-10-27
 OMFS,Invesco Russell 2000 Dynamic Multifactor ETF,Cboe BZX,1,0,2026-10-27
-OMH,Ohmyhome Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 OMSE,OMS Energy Technologies Inc. - Ordinary Shares,NASDAQ,0,1,2026-10-27
+OMSW,Ohmyswift Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-12-08
 ON,ON Semiconductor Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 ONB,Old National Bancorp - Common Stock,NASDAQ,0,1,2026-10-27
 ONBPO,"Old National Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock",NASDAQ,0,0,2026-10-27
@@ -10030,6 +10027,7 @@ SCDS,JPMorgan Fundamental Data Science Small Core ETF,NASDAQ,1,0,2026-10-27
 SCDV,Bahl & Gaynor Small Cap Dividend ETF,NYSE Arca,1,0,2026-10-27
 SCEC,Sterling Capital Enhanced Core Bond ETF,Cboe BZX,1,0,2026-10-27
 SCEP,Sterling Capital Hedged Equity Premium Income ETF,Cboe BZX,1,0,2026-10-27
+SCFL,Sterling Capital Large Cap Value Focused Factor ETF,Cboe BZX,1,0,2026-12-08
 SCHA,Schwab U.S. Small-Cap ETF,NYSE Arca,1,0,2026-10-27
 SCHB,Schwab U.S. Broad Market ETF,NYSE Arca,1,0,2026-10-27
 SCHC,Schwab International Small-Cap Equity ETF,NYSE Arca,1,0,2026-10-27
@@ -10069,6 +10067,7 @@ SCM,Stellus Capital Investment Corporation Common Stock,NYSE,0,1,2026-10-27
 SCMB,Schwab Municipal Bond ETF,NYSE Arca,1,0,2026-10-27
 SCMC,Sterling Capital Multi-Strategy Income ETF,Cboe BZX,1,0,2026-10-27
 SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,Cboe BZX,1,0,2026-10-27
+SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,Cboe BZX,1,0,2026-12-08
 SCNI,Scinai Immunotherapeutics Ltd. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 SCNM,Sterling Capital National Municipal Bond ETF,Cboe BZX,1,0,2026-10-27
 SCNX,"Scienture Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -10086,9 +10085,11 @@ SCQCW,SPACCircle Acquisition Corp. - Warrants,NASDAQ,0,0,2026-11-11
 SCSB,Sterling Capital Short Duration Bond ETF,Cboe BZX,1,0,2026-10-27
 SCSC,"ScanSource, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SCSE,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,Cboe BZX,1,0,2026-10-27
+SCSV,Sterling Capital Small Cap Value ETF,Cboe BZX,1,0,2026-12-08
 SCTX,Scribe Therapeutics Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 SCUB,Sterling Capital Ultra Short Bond ETF,Cboe BZX,1,0,2026-10-27
 SCUS,Schwab Ultra-Short Income ETF,NYSE Arca,1,0,2026-10-27
+SCVA,Sterling Capital Virginia Intermediate Tax-Free ETF,Cboe BZX,1,0,2026-12-08
 SCWO,374Water Inc. - common stock,NASDAQ,0,1,2026-10-27
 SCYB,Schwab High Yield Bond ETF,NYSE Arca,1,0,2026-10-27
 SCYX,"SCYNEXIS, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -10358,7 +10359,6 @@ SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
 SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
-SLDPW,"Solid Power, Inc. - Warrant",NASDAQ,0,0,2026-10-27
 SLDR,Global X Short-Term Treasury Ladder ETF,NYSE Arca,1,0,2026-10-27
 SLF,Sun Life Financial Inc. Common Stock,NYSE,0,1,2026-10-27
 SLG,SL Green Realty Corp Common Stock,NYSE,0,1,2026-10-27
@@ -10419,6 +10419,7 @@ SMCY,YieldMax SMCI Option Income Strategy ETF,NYSE Arca,1,0,2026-10-27
 SMCZ,Defiance Daily Target 2X Short SMCI ETF,NASDAQ,1,0,2026-10-27
 SMDC,Nomura Small and Mid Cap ETF,NYSE Arca,1,0,2026-11-10
 SMDD,UltraPro Short MidCap400,NYSE Arca,1,0,2026-10-27
+SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",NYSE,0,1,2026-12-08
 SMDV,ProShares Russell 2000 Dividend Growers ETF,Cboe BZX,1,0,2026-10-27
 SMDX,Intech S&P Small-Mid Cap Diversified Alpha ETF,NYSE Arca,1,0,2026-10-27
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),NYSE,0,1,2026-10-27
@@ -12895,4 +12896,5 @@ ZVRA,"Zevra Therapeutics, Inc.  - Common Stock",NASDAQ,0,1,2026-10-27
 ZWS,Zurn Elkay Water Solutions Corporation Common Stock,NYSE,0,1,2026-10-27
 ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 ZYME,Zymeworks Inc. - Common Stock,NASDAQ,0,1,2026-10-27
+ZYMX,JBDI Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-12-08
 ZYN,PTL LTD - Class A Ordinary Shares,NASDAQ,0,1,2026-11-13
