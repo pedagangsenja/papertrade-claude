@@ -12,3 +12,4 @@ CWT,2026-11-16,direktori Nasdaq tukar_nama 2026-11-28 dalam tetingkap bar baharu
 CWT,2026-11-16,"sejarah segar konsisten dengan bar stor dipercayai (< 2026-11-16): nisbah 1, serak 0.0000, 40 bar; bar >= 2026-11-16 diganti",2026-12-01 07:49 UTC,lepas
 VAL,2026-11-30,direktori Nasdaq buang 2026-12-01 dalam tetingkap bar baharu 20261130..20261201; bar stor tidak ditimpa,2026-12-02 04:18 UTC,aktif
 OPRA,2026-11-23,direktori Nasdaq tukar_nama 2026-12-05 dalam tetingkap bar baharu 20261123..20261207; bar stor tidak ditimpa,2026-12-08 05:45 UTC,aktif
+OPRA,2026-11-23,"sejarah segar konsisten dengan bar stor dipercayai (< 2026-11-23): nisbah 1, serak 0.0000, 40 bar; bar >= 2026-11-23 diganti",2026-12-08 07:56 UTC,lepas
