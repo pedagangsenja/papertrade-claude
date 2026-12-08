@@ -1,29 +1,36 @@
 {
- "dikemaskini": "2026-12-05 14:16 UTC",
- "bar_terakhir": 20261204,
+ "dikemaskini": "2026-12-08 05:45 UTC",
+ "bar_terakhir": 20261207,
  "laras": {
   "FTW": 1.038052,
   "JBSS": 1.034393,
-  "SBLK": 1.037313,
+  "SBLK": 1.037312,
   "SUPN": 0.866171
  },
  "perlu_sejarah": [
+  "OPRA",
   "SUPN"
  ],
  "harga_A.csv": {
   "ticker_dikemaskini": 426,
-  "bar_terakhir": 20261204
+  "bar_terakhir": 20261207
  },
  "harga_B.csv": {
   "ticker_dikemaskini": 497,
-  "bar_terakhir": 20261204
+  "bar_terakhir": 20261207
  },
  "harga_idx.csv": {
   "ticker_dikemaskini": 2,
-  "bar_terakhir": 20261204
+  "bar_terakhir": 20261207
  },
  "kuarantin": {
-  "baru": [],
+  "baru": [
+   [
+    "OPRA",
+    "2026-11-23",
+    "direktori Nasdaq tukar_nama 2026-12-05 dalam tetingkap bar baharu 20261123..20261207; bar stor tidak ditimpa"
+   ]
+  ],
   "dilepaskan": [],
   "kekal_beku": {
    "VAL": "sejarah segar bertindih 0 bar < 20 sebelum 2026-11-30",
@@ -31,11 +38,11 @@
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 0,
+ "log_laras": 1,
  "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 13,
+  "ditampal": 10,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
