@@ -220,3 +220,16 @@ class TestSempadanAutoBetul(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class UjianBarisF3(unittest.TestCase):
+    """Baris ntfy pengawal memuatkan papertrade F Top 100 (8 Dis 2026)."""
+
+    def test_baris_f3(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(P.baris_f3(os.path.join(d, 'tiada.json')), 'F tiada data')
+            f = os.path.join(d, 'r.json')
+            json.dump(dict(sesi='2026-12-04', beli=[{}] * 173, dipegang=5), open(f, 'w'))
+            self.assertEqual(P.baris_f3(f), 'F (sesi 2026-12-04): beli 173 · pegang 5')
+

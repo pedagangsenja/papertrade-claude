@@ -300,7 +300,7 @@ def main(argv=None):
                 pos[fam(r.get('kaedah'))] += 1
             dib = [h['nama'] for h in S.hasil if h['dibetulkan'] is True]
             print(f"Pengawal {m.get('sesi') or '-'}: semua baik · beli M{sk.get('M', 0)} N{sk.get('N', 0)}"
-                  f" · pegang M{pos.get('M', 0)} N{pos.get('N', 0)}"
+                  f" · pegang M{pos.get('M', 0)} N{pos.get('N', 0)} · {baris_f3()}"
                   + (f" · dibetulkan: {', '.join(dib)}" if dib else ''))
         else:
             print('⚠ Pengawal: ' + '; '.join(f"{h['nama']} — {h['butiran']}" for h in tinggal)[:180])
@@ -308,6 +308,18 @@ def main(argv=None):
         cetus = sorted({h['cetus'] for h in S.tinggal() if h.get('cetus')})
         print(json.dumps(dict(ok=not tinggal, cetus=cetus, semakan=S.hasil), ensure_ascii=False, indent=1))
     return 1 if tinggal else 0
+
+
+def baris_f3(path=os.path.join(BS2, 'jejak_f3', 'ringkas.json')):
+    """Ringkasan papertrade F Top 100 (jejak_f3/ringkas.json, cs_hadapan25.py) untuk baris ntfy harian, supaya F dilapor
+    bersama M dan N (keputusan pengguna 8 Dis 2026). Sesi F boleh ketinggalan satu sesi daripada M/N kerana ia dijana selepas
+    Lejar penuh. Fail tiada / rosak -> 'F tiada data'."""
+    try:
+        d = json.load(open(path, encoding='utf-8'))
+    except (OSError, ValueError):
+        return 'F tiada data'
+    s = str(d.get('sesi') or '-')
+    return f"F (sesi {s}): beli {len(d.get('beli') or [])} · pegang {d.get('dipegang', 0)}"
 
 
 if __name__ == '__main__':
