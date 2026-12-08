@@ -13358,3 +13358,6 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-05,NMI,tukar_nama,"Nuveen Municipal High Income Fund, Inc. Common Stock",NYSE,0,0
 2026-12-05,NPCT,tukar_nama,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,NYSE,0,0
 2026-12-05,OPRA,tukar_nama,Opera Limited - Ordinary Shares,NASDAQ,0,1
+2026-12-08,TSGB,tambah,Treasure Global Inc. - Common Stock,NASDAQ,0,1
+2026-12-08,FTHM,buang,Fathom Holdings Inc. - Common Stock,NASDAQ,0,1
+2026-12-08,TGL,buang,Treasure Global Inc. - Common Stock,NASDAQ,0,1
