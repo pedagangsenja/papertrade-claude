@@ -1,6 +1,6 @@
 {
  "terkini": {
-  "dijana": "2026-12-09 22:22 UTC",
+  "dijana": "2026-12-09 22:19 UTC",
   "sesi": 20261209,
   "bil_ticker": 925,
   "bil_universe": 932,
@@ -61,6 +61,7 @@
    "POLE",
    "PRLB",
    "RAL",
+   "RGS",
    "RVTY",
    "SBH",
    "SDHC",
@@ -83,11 +84,11 @@
    "WLYB",
    "WWW"
   ],
-  "bil_tiada_bar_sesi": 68,
+  "bil_tiada_bar_sesi": 69,
   "dividen_baharu": 0
  },
  "sejarah": {
-  "dijana": "2026-12-09 22:22 UTC",
+  "dijana": "2026-12-09 22:19 UTC",
   "bil_ticker": 1,
   "diminta": [
    "SUPN"
