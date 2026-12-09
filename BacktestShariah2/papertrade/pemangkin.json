@@ -209,7 +209,16 @@
  "AAP": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Advance Auto Parts (AAP) Stock Looks Fairly Valued After Its 80% Five Year Slide",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/advance-auto-parts-aap-stock-070840255.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -349,6 +358,14 @@
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Adobe (ADBE) Stock Fair Value Edges Lower As Analysts Split On Growth Risks",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-fair-value-081053560.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
     "tarikh": "2026-12-07",
@@ -1739,14 +1756,6 @@
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-stock-looks-undervalued-042905145.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 5,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-12-6-since-153018982.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -2119,7 +2128,10 @@
   "sumber_pemangkin": "yahoo",
   "berita": [],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-12-03"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-12",
   "earnings_lalu_hari": 19,
@@ -2131,6 +2143,22 @@
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Academy Sports And Outdoors (ASO) Stock May Look Reasonable Following Q3 Earnings Forecast Changes",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-aso-stock-100705074.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "How Raised Guidance Will Impact Academy Sports Shares",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-impact-academy-sports-091401422.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Here's What Key Metrics Tell Us About Academy Sports and Outdoors (ASO) Q3 Earnings",
     "tarikh": "2026-12-08",
@@ -2193,22 +2221,6 @@
     "selepas_tutup": false,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-inc-aso-131028717.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Academy Sports + Outdoors Reports Third Quarter Fiscal 2026 Results",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-reports-third-130000697.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Academy Sports + Outdoors Announces Quarterly Cash Dividend",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 5,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-announces-quarterly-140500325.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -2448,7 +2460,10 @@
    }
   ],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-12-07"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-05",
   "earnings_lalu_hari": 24,
@@ -4637,7 +4652,10 @@
    }
   ],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-12-03"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-05",
   "earnings_lalu_hari": 24,
@@ -7167,6 +7185,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Ferguson Enterprises (FERG) Stock Still Looks Cheap Despite A 73% Run",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ferguson-enterprises-ferg-stock-still-070928982.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Robust Non-Residential Demand Anchors Solid Operating Performance at Ferguson Enterprises (FERG)",
     "tarikh": "2026-12-02",
     "selepas_tutup": false,
@@ -8465,16 +8491,7 @@
  "HAYW": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Hayward (HAYW) Stock Stays Near Fair Value On A 36% Run",
-    "tarikh": "2026-11-28",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/hayward-hayw-stock-stays-near-071150201.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -10578,6 +10595,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Should You Invest in Louisiana-Pacific (LPX) Based on Bullish Wall Street Views?",
     "tarikh": "2026-12-08",
     "selepas_tutup": false,
@@ -10708,6 +10733,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Michael Burry Bought LULU Before Its ‘Kitchen Sink Quarter’ — Now He Wants Shares Lower So Lululemon’s Buyback Can Do ‘More Damage’",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lulu-kitchen-sink-quarter-wants-shares-lower-buyback-damage/cN5jNClR9vV?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
     "tarikh": "2026-12-08",
     "selepas_tutup": true,
@@ -10737,14 +10770,6 @@
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-inc-lulu-q3-232022596.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Compared to Estimates, Lululemon (LULU) Q3 Earnings: A Look at Key Metrics",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-lululemon-lulu-q3-220001339.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -11485,16 +11510,7 @@
  "MSFT": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-urges-congress-pass-220827046.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -12994,16 +13010,7 @@
  "OSW": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "OneSpaWorld (OSW) Stock Could Trade At A 15% Discount Despite Raised Guidance",
-    "tarikh": "2026-11-28",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/onespaworld-osw-stock-could-trade-070856159.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -13069,6 +13076,14 @@
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Is PANW Stock Paying You Enough For The Swings?",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.trefis.com/stock/panw/articles/632407/is-panw-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Palo Alto Networks (PANW) Stock Sees Modest Fair Value Lift As AI Security Optimism Grows",
     "tarikh": "2026-12-08",
@@ -13336,7 +13351,24 @@
  "PFE": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Is Pfizer (PFE) Above Fair Value After Its Patent Cliff Warning?",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pfe-above-fair-value-110814909.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Pfizer (PFE) Uses AI Gateway Backed By $24.7 Million Funding Round",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/pfizer-pfe-uses-ai-gateway-100544542.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -15565,6 +15597,22 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Why Did SK hynix (NasdaqGS:SKHY) Move Today?",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-sk-hynix-nasdaqgs-081227505.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Has SK Hynix (NasdaqGS:SKHY) Fallen Far Enough on Earnings?",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-nasdaqgs-skhy-fallen-061430104.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "What Is SK hynix (NasdaqGS:SKHY) Signaling With Its 12 Layer HBM4 Milestone?",
     "tarikh": "2026-12-08",
     "selepas_tutup": false,
@@ -16767,16 +16815,7 @@
  "TENB": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Tenable (TENB) Stock Trades Below Fair Value On Its 108% Run",
-    "tarikh": "2026-11-28",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tenable-tenb-stock-trades-below-071010038.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -16984,6 +17023,14 @@
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Toll Brothers (TOL) Cuts 2027 Outlook After Earnings Miss As Valuation Debate Builds",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/real-estate/articles/toll-brothers-tol-cuts-2027-081254391.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Toll (TOL) Q4 2026 Earnings Call Transcript",
     "tarikh": "2026-12-08",
@@ -18630,7 +18677,10 @@
   "sumber_pemangkin": "yahoo",
   "berita": [],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-12-08"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-10-28",
   "earnings_lalu_hari": 30,
@@ -18788,6 +18838,14 @@
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "WPP (LSE:WPP) Could Be 6% Above Fair Value Following AI Ad Forecasts",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/media-advertising/articles/wpp-lse-wpp-could-6-081144925.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "WPP (LSE:WPP) Stock Trades At A Premium To Cash Flow Value",
     "tarikh": "2026-12-08",
@@ -19459,16 +19517,7 @@
  "ZLAB": {
   "dikumpul": "2026-12-09",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "How Investors May Respond To Zai Lab (ZLAB) Shelf Registration Filing",
-    "tarikh": "2026-11-28",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-zai-lab-081048130.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {
    "bilangan": 1,
