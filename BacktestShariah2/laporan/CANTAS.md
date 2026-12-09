@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-09 07:24 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-08. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-09 11:48 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-08. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-08):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 148 · GAGAL 81 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,7 +11,7 @@ Dijana 2026-12-09 07:24 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 12 |
 | C2 | 81 |
 | C3 | 0 |
-| C4 | 79 |
+| C4 | 81 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -56,9 +56,9 @@ Dijana 2026-12-09 07:24 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N16X13` RSI2<10 tanpa penapis → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N16X15` RSI2<10 tanpa penapis → ekori  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N201X36` MA20 silang MA50 atas MA50 x X | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N202X36` RSI2<10 dalam trend naik x X36 | GAGAL | C2 | pantau BERSARA | 1 |
+| `N202X36` RSI2<10 dalam trend naik x X36 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N203X36` Gap 2% lalu MA20 silang MA50 x | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N22X16` BB pecah atas + RSI → keluar b | GAGAL | C2 | pantau BERSARA | 1 |
+| `N22X16` BB pecah atas + RSI → keluar b | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N24X16` Supertrend(10,3) + ADX>20 → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N24X17` Supertrend(10,3) + ADX>20 → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N24X36` Supertrend(10,3) + ADX>20 → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
