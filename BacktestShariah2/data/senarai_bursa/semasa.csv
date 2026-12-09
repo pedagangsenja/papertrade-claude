@@ -1343,6 +1343,8 @@ BGX,Blackstone Long Short Credit Income Fund Common Shares,NYSE,0,0,2026-10-27
 BGY,Blackrock Enhanced International Dividend Trust,NYSE,0,1,2026-10-27
 BH,Biglari Holdings Inc. Class B Common Stock,NYSE,0,1,2026-10-27
 BH.A,Biglari Holdings Inc. Class A Common Stock,NYSE,0,1,2026-10-27
+BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,NASDAQ,0,0,2026-12-09
+BHAIR,BHAV Acquisition Corp II - Rights,NASDAQ,0,0,2026-12-09
 BHAIU,BHAV Acquisition Corp II - Units,NASDAQ,0,0,2026-10-30
 BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
 BHAVR,BHAV Acquisition Corp - Rights,NASDAQ,0,0,2026-10-27
@@ -1893,6 +1895,7 @@ CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,NASDAQ,1,0,2026-10-27
 CAFX,Congress Intermediate Bond ETF,NYSE Arca,1,0,2026-10-27
 CAG,"ConAgra Brands, Inc. Common Stock",NYSE,0,1,2026-10-27
 CAGE,Calamos Autocallable Growth ETF,NYSE Arca,1,0,2026-10-27
+CAGQ,Calamos Nasdaq Autocallable Growth ETF,NASDAQ,1,0,2026-12-09
 CAH,"Cardinal Health, Inc. Common Stock",NYSE,0,1,2026-10-27
 CAI,"Caris Life Sciences, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 CAIE,Calamos Autocallable Income ETF,NYSE Arca,1,0,2026-10-27
@@ -2038,6 +2041,7 @@ CCJ,Cameco Corporation Common Stock,NYSE,0,1,2026-10-27
 CCK,"Crown Holdings, Inc.",NYSE,0,1,2026-10-27
 CCL,Carnival Corporation Ltd. Common Shares,NYSE,0,1,2026-10-27
 CCLD,"CareCloud, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
+CCLO,Carbon Collective Long Horizon Core Equity ETF,NASDAQ,1,0,2026-12-09
 CCM,Concord Medical Services Holdings Limited American Depositary Shares (Each represents thirty (30) Class A ordinary shares),NYSE,0,1,2026-10-27
 CCML,Roundhill MLCC & Electronic Components ETF,NASDAQ,1,0,2026-10-27
 CCNE,CNB Financial Corporation - Common Stock,NASDAQ,0,1,2026-10-27
@@ -11238,6 +11242,7 @@ TLTI,NEOS Enhanced Income 20+ Year Treasury Bond ETF,Cboe BZX,1,0,2026-10-27
 TLTP,Amplify TLT U.S. Treasury 12% Option Income ETF,Cboe BZX,1,0,2026-10-27
 TLTW,iShares TLT Premium Income+ ETF,Cboe BZX,1,0,2026-10-27
 TLTX,Global X Treasury Bond Enhanced Income ETF,Cboe BZX,1,0,2026-10-27
+TLWR,Talawar Tx Inc. - Common stock,NASDAQ,0,1,2026-12-09
 TLX,Telix Pharmaceuticals Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
 TLYS,"Tilly's, Inc. Common Stock",NYSE,0,1,2026-10-27
 TM,Toyota Motor Corporation Common Stock,NYSE,0,1,2026-10-27
