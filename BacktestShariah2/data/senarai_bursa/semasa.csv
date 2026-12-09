@@ -847,9 +847,6 @@ ASMU,Direxion Daily ASML Bull 2X ETF,NASDAQ,1,0,2026-10-27
 ASMZ,Corgi ASML 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ,0,1,2026-10-27
 ASO,"Academy Sports and Outdoors, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
-ASPCR,A SPAC III Acquisition Corp. - Right,NASDAQ,0,0,2026-10-27
-ASPCU,A SPAC III Acquisition Corp. - Unit,NASDAQ,0,0,2026-10-27
 ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ,0,1,2026-10-31
 ASPI,ASP Isotopes Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 ASPN,"Aspen Aerogels, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -1485,7 +1482,7 @@ BLLN,"BillionToOne, Inc. - Class A common stock",NASDAQ,0,1,2026-10-27
 BLMN,"Bloomin' Brands, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 BLND,"Blend Labs, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 BLNE,"Beeline Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-BLNK,Blink Charging Co. - Common Stock,NASDAQ,0,1,2026-10-27
+BLNK,Blink Energy Co. - Common Stock,NASDAQ,0,1,2026-10-27
 BLOK,Amplify Blockchain Technology ETF,NYSE Arca,1,0,2026-10-27
 BLOX,Nicholas Crypto Income ETF,NYSE Arca,1,0,2026-10-27
 BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
@@ -4770,6 +4767,7 @@ GIB,CGI Inc. Common Stock,NYSE,0,1,2026-10-27
 GIBO,GIBO Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 GIBOW,GIBO Holdings Limited - Warrants,NASDAQ,0,0,2026-10-27
 GIC,Global Industrial Company Common Stock,NYSE,0,1,2026-10-27
+GICP,Guggenheim Core Plus Bond ETF,NYSE Arca,1,0,2026-12-09
 GIEQ,Goldman Sachs Data Enhanced International Equity ETF,NASDAQ,1,0,2026-10-27
 GIFT,"Giftify, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,NYSE Arca,1,0,2026-10-27
@@ -6172,7 +6170,6 @@ JANW,AllianzIM U.S. Large Cap Buffer20 Jan ETF,Cboe BZX,1,0,2026-10-27
 JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 JANZ,TrueShares Structured Outcome (January) ETF,Cboe BZX,1,0,2026-10-27
 JAPN,Horizon Kinetics Japan Owner Operator ETF,NASDAQ,1,0,2026-10-27
-JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ,0,0,2026-10-27
 JAVA,JPMorgan Active Value ETF,NYSE Arca,1,0,2026-10-27
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,0,1,2026-10-27
 JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX,1,0,2026-10-27
@@ -6620,7 +6617,6 @@ KYNB,"Kyntra Bio, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 KYTX,"Kyverna Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 KZIA,Kazia Therapeutics Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
 L,Loews Corporation Common Stock,NYSE,0,1,2026-10-27
-LAB,Standard BioTools Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 LABD,Direxion Daily S&P Biotech Bear 3X ETF,NYSE Arca,1,0,2026-10-27
 LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 LABU,Direxion Daily S&P Biotech Bull 3X ETF,NYSE Arca,1,0,2026-10-27
@@ -11392,6 +11388,7 @@ TRIN,Trinity Capital Inc. Common Stock,NYSE,0,1,2026-10-27
 TRIO,MC Trio Equity Buffered ETF,Cboe BZX,1,0,2026-10-27
 TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 TRLL,Direxion Trillions ETF,NYSE Arca,1,0,2026-11-18
+TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ,0,1,2026-12-09
 TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,NYSE,0,1,2026-10-27
 TRMB,Trimble Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 TRMD,TORM plc - Class A Common Stock,NASDAQ,0,1,2026-10-27
