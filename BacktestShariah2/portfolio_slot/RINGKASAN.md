@@ -2,17 +2,17 @@
 
 Dibina semula daripada Lejar Penuh oleh `standard/portfolio_slot.py`; kajian `kajian/KAJIAN_PORTFOLIO.md`. Tiada order, tiada wang sebenar. Jangan ubah secara manual.
 
-> **Status keputusan (kad skor, harga 2026-12-07):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 158 · GAGAL 71 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-07):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 150 · GAGAL 79 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
 Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (rujukan sahaja; penanda aras yang sah ialah SPUS: `laporan/BANDING_SPUS.md`).
 
 | Portfolio | Pulangan % | MDD % | Posisi dipegang | Dagangan keluar | Kadar menang % | Purata untung keluar % |
 |---|---|---|---|---|---|---|
 | RS_10 — RS pasaran tertinggi | -6.02 | -11.11 | 10 | 8 | 12 | -9.47 |
-| RAWAK_10 — Rawak (kawalan) | -5.46 | -11.24 | 10 | 8 | 0 | -15.95 |
-| GABUNGAN_10 — Gabungan kaedah beku | -4.43 | -9.08 | 8 | 37 | 14 | -2.11 |
-| TOP1_10 — Kaedah #1 sahaja | +2.28 | -7.29 | 10 | 57 | 0 | -1.87 |
-| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -4.04 | -16.96 | 10 | 10 | 10 | -13.33 |
+| RAWAK_10 — Rawak (kawalan) | -5.60 | -11.24 | 10 | 8 | 0 | -15.95 |
+| GABUNGAN_10 — Gabungan kaedah beku | -4.35 | -9.08 | 8 | 39 | 13 | -2.07 |
+| TOP1_10 — Kaedah #1 sahaja | +2.29 | -7.29 | 9 | 58 | 0 | -1.89 |
+| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -5.10 | -16.96 | 10 | 11 | 9 | -13.56 |
 | RISIKO_10 — RS pasaran tertinggi, saiz berskala risiko | +0.72 | -5.11 | 10 | 8 | 12 | -9.47 |
 
 ## RS_10 — posisi dipegang
@@ -28,7 +28,7 @@ Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (r
 | TANH | M161 | 97 | 2026-11-20 | 39.04 | 17.50 | -55.17 |
 | AAOI | M155 | 98 | 2026-11-23 | 42.25 | 35.23 | -16.63 |
 | AXTI | M155 | 99 | 2026-11-24 | 36.15 | 33.36 | -7.72 |
-| AGL | M136 | 98 | 2026-12-03 | 90.39 | 101.05 | +11.79 |
+| AGL | M136 | 99 | 2026-12-03 | 90.39 | 101.05 | +11.79 |
 
 ## RAWAK_10 — posisi dipegang
 
@@ -36,12 +36,12 @@ Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (r
 |---|---|---|---|---|---|---|
 | BRZE | M82 |  | 2026-10-16 | 30.65 | 46.64 | +52.17 |
 | RXO | M153 |  | 2026-10-16 | 29.09 | 29.48 | +1.34 |
-| TTC | M27 |  | 2026-10-16 | 101.46 | 106.68 | +5.14 |
+| TTC | M27 |  | 2026-10-16 | 101.46 | 105.76 | +4.24 |
 | EXTR | M105 | 56 | 2026-10-29 | 24.58 | 30.59 | +24.45 |
 | GMED | M158 | 71 | 2026-11-06 | 74.10 | 75.32 | +1.65 |
 | TGLS | M148 | 21 | 2026-11-06 | 44.33 | 57.46 | +29.62 |
 | TXO | M01 | 27 | 2026-11-06 | 12.45 | 12.66 | +1.72 |
-| USPH | M95 | 79 | 2026-11-06 | 96.62 | 99.66 | +3.15 |
+| USPH | M95 | 79 | 2026-11-06 | 96.62 | 97.93 | +1.36 |
 | TANH | M73 | 97 | 2026-11-20 | 39.04 | 17.50 | -55.17 |
 | FTK | M03 | 85 | 2026-11-27 | 24.97 | 25.66 | +2.76 |
 
@@ -49,11 +49,11 @@ Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (r
 
 | Saham | Kaedah | RS | Beli | Harga beli | Terkini | Untung % |
 |---|---|---|---|---|---|---|
-| BDC | M03 |  | 2026-10-22 | 105.50 | 103.47 | -1.92 |
+| BDC | M03 |  | 2026-10-22 | 105.50 | 104.28 | -1.16 |
 | JBTM | M03 |  | 2026-10-22 | 106.16 | 123.13 | +15.99 |
 | ATMU | M18 | 33 | 2026-10-30 | 45.64 | 55.14 | +20.82 |
 | ESCA | M70 | 81 | 2026-11-02 | 19.60 | 20.93 | +6.79 |
-| BKE | M03 | 24 | 2026-11-23 | 44.93 | 39.72 | -11.60 |
+| BKE | M03 | 24 | 2026-11-23 | 44.93 | 40.89 | -8.99 |
 | SENEA | M70 | 75 | 2026-11-23 | 34.98 | 34.76 | -0.63 |
 | RPM | M18 | 46 | 2026-11-27 | 108.05 | 105.06 | -2.77 |
 | RGLD | M70 | 74 | 2026-12-01 | 255.72 | 264.06 | +3.26 |
@@ -70,7 +70,6 @@ Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (r
 | MGRT | M70 | 99 | 2026-11-19 | 144.50 | 140.00 | -3.11 |
 | PNRG | M70 | 86 | 2026-11-23 | 212.19 | 243.45 | +14.73 |
 | SENEA | M70 | 75 | 2026-11-23 | 34.98 | 34.76 | -0.63 |
-| PHM | M70 | 52 | 2026-11-24 | 126.38 | 123.12 | -2.58 |
 | BIIB | M70 | 83 | 2026-12-03 | 274.90 | 300.06 | +9.15 |
 
 ## RAWAK_KAEDAH_10 — posisi dipegang
@@ -81,12 +80,12 @@ Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (r
 | ICLR | M111 |  | 2026-10-22 | 180.09 | 208.00 | +15.50 |
 | DASH | M11 | 18 | 2026-11-05 | 190.71 | 174.04 | -8.74 |
 | ADP | M11 | 76 | 2026-11-17 | 309.87 | 321.71 | +3.82 |
-| ASO | M11 | 94 | 2026-11-17 | 70.06 | 60.19 | -14.09 |
 | AXON | M11 | 7 | 2026-11-20 | 303.81 | 397.42 | +30.81 |
 | PANW | M148 | 93 | 2026-11-20 | 359.04 | 471.11 | +31.21 |
 | DHT | M11 | 88 | 2026-11-23 | 20.45 | 23.06 | +12.76 |
 | TGLS | M11 | 67 | 2026-11-23 | 48.10 | 57.46 | +19.46 |
 | APG | M111 | 73 | 2026-11-24 | 45.06 | 45.09 | +0.07 |
+| USNA | M111 | 23 | 2026-12-08 | 19.02 | 17.23 | -9.41 |
 
 ## RISIKO_10 — posisi dipegang
 
@@ -101,15 +100,15 @@ Tempoh: 2026-10-16 hingga 2026-12-08 (37 sesi). SPY dalam tempoh sama: -6.32% (r
 | TANH | M161 | 97 | 2026-11-20 | 39.04 | 17.50 | -55.17 |
 | AAOI | M155 | 98 | 2026-11-23 | 42.25 | 35.23 | -16.63 |
 | AXTI | M155 | 99 | 2026-11-24 | 36.15 | 33.36 | -7.72 |
-| AGL | M136 | 98 | 2026-12-03 | 90.39 | 101.05 | +11.79 |
+| AGL | M136 | 99 | 2026-12-03 | 90.39 | 101.05 | +11.79 |
 
 ## Gabungan beku (jejak hadapan sejak 2026-10-22; data/analisis/gabungan_beku.json)
 
 | Portfolio | Kaedah (slot, lorong) | Sesi | Pulangan % | SPY tempoh sama % |
 |---|---|---|---|---|
-| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 33 | -4.43 | -5.48 |
-| TOP1_10 | M70 (10, kaedah) | 33 | +2.28 | -5.48 |
-| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 33 | -4.04 | -5.48 |
+| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 33 | -4.35 | -5.48 |
+| TOP1_10 | M70 (10, kaedah) | 33 | +2.29 | -5.48 |
+| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 33 | -5.10 | -5.48 |
 
 Penilaian adil memerlukan sekurang-kurangnya 6–12 bulan (KAJIAN_PORTFOLIO.md). Kelebihan yang dicari: RS_10 mengatasi RAWAK_10 dan SPY dengan MDD yang setanding; GABUNGAN_10 mengatasi TOP1_10, RAWAK_KAEDAH_10 dan SPY.
 
@@ -119,16 +118,16 @@ RISIKO_10 dipasangkan dengan RS_10: susunan calon SAMA, hanya saiz berbeza (risi
 
 ### Jalur kawalan rawak (20 cabutan, sesi 2026-12-08)
 
-Jalur: min 0.9162 | p10 0.9290 | median 0.9857 | p90 1.0568 | maks 1.1750
+Jalur: min 0.9162 | p10 0.9290 | median 0.9856 | p90 1.0560 | maks 1.1687
 
 | Lorong | Ekuiti | Persentil dalam jalur | Di luar jalur? |
 |---|---|---|---|
-| GABUNGAN_10 | 0.9557 | 20 | tidak |
-| RAWAK_10 | 0.9454 | 20 | tidak |
-| RAWAK_KAEDAH_10 | 0.9596 | 25 | tidak |
-| RISIKO_10 | 1.0072 | 70 | tidak |
+| GABUNGAN_10 | 0.9565 | 20 | tidak |
+| RAWAK_10 | 0.9440 | 20 | tidak |
+| RAWAK_KAEDAH_10 | 0.9490 | 20 | tidak |
+| RISIKO_10 | 1.0072 | 75 | tidak |
 | RS_10 | 0.9398 | 15 | tidak |
-| TOP1_10 | 1.0228 | 80 | tidak |
+| TOP1_10 | 1.0229 | 80 | tidak |
 
 **Cara membaca:** lorong yang berada DALAM jalur tidak dapat dibezakan daripada pemilihan rawak — jurangnya hingar, bukan dapatan. Hanya lorong di luar jalur (dan kekal di luar apabila jalur memanjang) bermakna apa-apa. Pada 10 slot hingar pemilihan besar: `REVERSE/KEPEKATAN_BENIH.md` mengukur SD 4.15 mata setahun pada 8 slot, jadi ambang 95% ialah ~9.7 mata antara dua lorong dan ~7.0 mata lawan median jalur. (Angka 17.3 yang pernah disebut ialah JULAT 20 cabutan, bukan ambang: julat berkembang dengan bilangan cabutan.)
 

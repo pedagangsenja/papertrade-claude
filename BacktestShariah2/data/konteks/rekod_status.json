@@ -1,14 +1,14 @@
 {
- "dikemas": "2026-12-08 21:57 UTC",
+ "dikemas": "2026-12-09 07:21 UTC",
  "versi_peraturan": "28563da716",
- "rekod": 103856,
- "tutup_beku": 66025,
- "baharu": 0,
- "tutup_baharu": 0,
+ "rekod": 105276,
+ "tutup_beku": 68084,
+ "baharu": 1420,
+ "tutup_baharu": 2059,
  "hanyut": {
-  "berubah": 489,
+  "berubah": 495,
   "hilang": 222,
-  "dibuka_semula": 11
+  "dibuka_semula": 5
  },
  "contoh": {
   "berubah": [
@@ -48,13 +48,7 @@
   "dibuka_semula": [
    "M54|GIC|2026-10-21|1",
    "M95|GIC|2026-10-21|1",
-   "N24X17|JBSS|2026-11-18|1",
-   "N25X17|JBSS|2026-11-18|1",
-   "N50X17|JBSS|2026-11-16|1",
    "M106|JBSS|2026-11-17|1",
-   "N28X17|JBSS|2026-10-15|1",
-   "N56X17|JBSS|2026-10-22|1",
-   "N75X17|JBSS|2026-10-15|1",
    "N75X13|NEGG|2026-10-21|1",
    "N75X15|NEGG|2026-10-21|1"
   ]
