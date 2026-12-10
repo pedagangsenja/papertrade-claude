@@ -146,6 +146,7 @@ ACOG,Alpha Cognition Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 ACOM,Harbor Active Commodity ETF,NYSE Arca,1,0,2026-10-27
 ACON,"Aclarion, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 ACONW,"Aclarion, Inc. - Warrant",NASDAQ,0,0,2026-10-27
+ACOR,Allspring Large Cap Core Fund,NASDAQ,1,0,2026-12-10
 ACP,abrdn Income Credit Strategies Fund Common Shares,NYSE,0,0,2026-10-27
 ACQQ,ProShares Nasdaq-100 Autocallable Income ETF,NASDAQ,1,0,2026-10-27
 ACR,ACRES Commercial Realty Corp. Common Stock,NYSE,0,1,2026-10-27
@@ -676,6 +677,7 @@ API,"Agora, Inc. - ADS",NASDAQ,0,1,2026-10-27
 APIE,ActivePassive International Equity ETF,NYSE Arca,1,0,2026-10-27
 APLD,Applied Digital Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 APLE,"Apple Hospitality REIT, Inc. Common Shares",NYSE,0,1,2026-10-27
+APLG,Allspring Premier Large Company Growth Fund,NASDAQ,1,0,2026-12-10
 APLM,Apollomics Inc. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 APLMW,Apollomics Inc. - Warrant,NASDAQ,0,0,2026-10-27
 APLU,Allspring Core Plus ETF,NYSE Arca,1,0,2026-10-27
@@ -1838,6 +1840,7 @@ BWA,BorgWarner Inc. Common Stock,NYSE,0,1,2026-10-27
 BWAY,BrainsWay Ltd. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 BWB,"Bridgewater Bancshares, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 BWBBP,"Bridgewater Bancshares, Inc. - Depositary Shares, Each Representing a 1/100th Interest in a Share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series A",NASDAQ,0,0,2026-10-27
+BWEM,Brickworks Extended Market ETF,NASDAQ,1,0,2026-12-10
 BWEN,"Broadwind, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 BWET,Breakwave Tanker Shipping ETF,NYSE Arca,1,0,2026-10-27
 BWFG,"Bankwell Financial Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -3210,8 +3213,11 @@ DRN,Direxion Daily Real Estate Bull 3X ETF,NYSE Arca,1,0,2026-10-27
 DRNZ,REX Drone ETF,NASDAQ,1,0,2026-10-27
 DRS,"Leonardo DRS, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 DRSK,Aptus Defined Risk ETF,Cboe BZX,1,0,2026-10-27
+DRTG,WisdomTree Structured Gold Fund,NASDAQ,1,0,2026-12-10
 DRTS,Alpha Tau Medical Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 DRTSW,Alpha Tau Medical Ltd. - Warrant,NASDAQ,0,0,2026-10-27
+DRTU,WisdomTree Unconstrained Defined Outcome Fund,NASDAQ,1,0,2026-12-10
+DRTW,WisdomTree U.S. Core Defined Outcome Fund,NASDAQ,1,0,2026-12-10
 DRUG,Bright Minds Biosciences Inc. - common stock,NASDAQ,0,1,2026-10-27
 DRUP,GraniteShares Nasdaq Select Disruptors ETF,NYSE Arca,1,0,2026-10-27
 DRV,Direxion Daily Real Estate Bear 3X ETF,NYSE Arca,1,0,2026-10-27
@@ -5464,6 +5470,7 @@ HWBK,"Hawthorn Bancshares, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 HWC,Hancock Whitney Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 HWCPZ,Hancock Whitney Corporation - 6.25% Subordinated Notes due 2060,NASDAQ,0,0,2026-10-27
 HWGV,Hotchkis & Wiley Global Value Fund,NASDAQ,1,0,2026-10-27
+HWHY,Hotchkis & Wiley High Yield Fund,NASDAQ,1,0,2026-12-10
 HWIV,Hotchkis & Wiley International Value Fund,NASDAQ,1,0,2026-10-27
 HWKN,"Hawkins, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 HWM,Howmet Aerospace Inc. Common Stock,NYSE,0,1,2026-10-27
