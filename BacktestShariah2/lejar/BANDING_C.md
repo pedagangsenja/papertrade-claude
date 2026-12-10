@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-08. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-09. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 38464; ada dalam lejar: 24722; tiada: 13742 {'isyarat ada, dipegang lejar': 12801, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 8, 'isyarat ada, belum diproses': 780, 'saham tidak cair': 4}
-- Posisi lejar: 104931 (C hanya 38464; lejar 2.7×)
-- Harga beli berbeza > 0.5%: 170 daripada 24722
-- Status keluar sama: 24710 daripada 24722; berbeza: 12
+- Posisi C (isyarat >= 2026-10-15): 38457; ada dalam lejar: 25485; tiada: 12972 {'isyarat ada, dipegang lejar': 12796, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 8, 'isyarat ada, belum diproses': 15, 'saham tidak cair': 4}
+- Posisi lejar: 106611 (C hanya 38457; lejar 2.8×)
+- Harga beli berbeza > 0.5%: 194 daripada 25485
+- Status keluar sama: 25473 daripada 25485; berbeza: 12
 
 ## Harga beli berbeza > 0.5%
 
@@ -36,6 +36,7 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - M93 QLYS 2026-10-30: C 222.77 / lejar 224.15 (-0.62%)
 - M94 LFST 2026-10-30: C 13.6 / lejar 13.5 (+0.74%)
 - M96 TRMD 2026-10-30: C 42.01 / lejar 40.4638 (+3.82%)
+- M96 INSW 2026-10-30: C 110.02 / lejar 104.967 (+4.81%)
 - M106 INTA 2026-10-30: C 41.78 / lejar 42.03 (-0.59%)
 - M107 PPIH 2026-10-30: C 30.0 / lejar 29.54 (+1.56%)
 - M118 HOFT 2026-10-30: C 14.314 / lejar 14.4 (-0.60%)
@@ -68,7 +69,6 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - N24X36 LFST 2026-10-30: C 13.6 / lejar 13.5 (+0.74%)
 - N75X17 AUGO 2026-10-30: C 67.62 / lejar 68.005 (-0.57%)
 - N07X36 LFST 2026-10-30: C 13.6 / lejar 13.5 (+0.74%)
-- N07X36 TRMD 2026-10-30: C 42.01 / lejar 40.4638 (+3.82%)
 
 ## Status keluar berbeza
 
