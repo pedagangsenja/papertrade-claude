@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-10 00:01 UTC",
+ "dikemaskini": "2026-12-10 01:28 UTC",
  "bar_terakhir": 20261209,
  "laras": {
   "JBSS": 1.034393,
@@ -13,7 +13,7 @@
   "bar_terakhir": 20261209
  },
  "harga_B.csv": {
-  "ticker_dikemaskini": 497,
+  "ticker_dikemaskini": 496,
   "bar_terakhir": 20261209
  },
  "harga_idx.csv": {

@@ -1,12 +1,12 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-10 00:05 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-10 01:30 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
 | Cawangan | HEAD | Commit di belakang origin/main | origin/main (fetch terakhir) |
 |---|---|---|---|
-| main | 2026-12-09 | 0 | 2026-12-09 |
+| main | 2026-12-10 | 0 | 2026-12-10 |
 
 
 Selari dengan `origin/main` pada fetch terakhir — angka kesegaran di bawah boleh dipercayai.
@@ -52,12 +52,12 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Lorong | Ekuiti | Dipegang | Keluar | Sesi terakhir |
 |---|---|---|---|---|
-| RS_10 | 0.939844 | 10 | 8 | 2026-12-08 |
-| RAWAK_10 | 0.944016 | 10 | 8 | 2026-12-08 |
-| GABUNGAN_10 | 0.956526 | 8 | 39 | 2026-12-08 |
-| TOP1_10 | 1.022858 | 9 | 58 | 2026-12-08 |
-| RAWAK_KAEDAH_10 | 0.949009 | 10 | 11 | 2026-12-08 |
-| RISIKO_10 | 1.00716 | 10 | 8 | 2026-12-08 |
+| RS_10 | 0.95886 | 10 | 8 | 2026-12-09 |
+| RAWAK_10 | 0.963776 | 10 | 8 | 2026-12-09 |
+| GABUNGAN_10 | 0.968301 | 8 | 39 | 2026-12-09 |
+| TOP1_10 | 1.014221 | 9 | 58 | 2026-12-09 |
+| RAWAK_KAEDAH_10 | 0.949804 | 10 | 11 | 2026-12-09 |
+| RISIKO_10 | 1.010175 | 10 | 8 | 2026-12-09 |
 
 
 `RISIKO_10` (sejak 28 Okt 2026) dipasangkan dengan `RS_10`: susunan calon sama, hanya saiz berbeza. **MDD-nya mesti dibaca bersama lajur `tunai`** — pendedahannya lebih rendah, jadi sebahagian kelebihan MDD datang daripada pendedahan, bukan saiz. Ia menguji saiz atas **isyarat Mxx** dan bukan ujian ke hadapan dapatan REVERSE fasa 1b (`REVERSE/SPEC_FASA2.md` §9.2).
@@ -67,11 +67,11 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Status pantau | Bilangan |
 |---|---|
-| AMARAN | 2 |
+| AMARAN | 3 |
 | BELUM CUKUP | 83 |
 | BERSARA | 80 |
 | GANTUNG | 1 |
-| OK | 66 |
+| OK | 65 |
 
 
 ## 4. Kesegaran data
@@ -81,7 +81,7 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 | Stor harga | 20261209 | 1 | OK |
 | Trend D10H2-r2 | 20261209 | 1 | OK |
 | Lejar Penuh | 2026-12-08 | 2 | OK |
-| portfolio_slot | 2026-12-08 | 2 | OK |
+| portfolio_slot | 2026-12-09 | 1 | OK |
 | Papan Penganalisis | 2026-12-10 | 0 | OK |
 | RS pasaran | 2026-12-09 | 1 | OK |
 | Gred kumpulan | 2026-12-09 | 1 | OK |
