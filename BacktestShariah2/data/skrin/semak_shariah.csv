@@ -191,7 +191,7 @@ CHRD,tiada_maklumat,,0,0,1,1
 CHRN,tiada_maklumat,,0,0,1,1
 CHRW,disahkan_etf,SPUS,1,1,1,1
 CHT,tiada_maklumat,,0,0,1,1
-CHWY,tiada_maklumat,,0,0,1,0
+CHWY,tiada_maklumat,,0,0,1,1
 CIEN,disahkan_etf,SPTE+SPUS,1,1,1,1
 CLMB,tiada_maklumat,,0,0,1,1
 CLS,tiada_maklumat,,0,0,1,1
@@ -374,7 +374,7 @@ HL,tiada_maklumat,,0,0,1,1
 HLIO,tiada_maklumat,,0,0,1,1
 HLIT,tiada_maklumat,,0,0,1,1
 HLN,tiada_maklumat,,0,0,1,0
-HMH,tiada_maklumat,,0,0,1,0
+HMH,tiada_maklumat,,0,0,1,1
 HMY,tiada_maklumat,,0,0,1,1
 HNI,tiada_maklumat,,0,0,1,1
 HNRG,tiada_maklumat,,0,0,1,0
@@ -448,7 +448,7 @@ KE,tiada_maklumat,,0,0,1,1
 KELYA,tiada_maklumat,,0,0,1,1
 KELYB,tiada_maklumat,,0,0,1,0
 KEQU,tiada_maklumat,,0,0,1,0
-KEX,tiada_maklumat,,0,0,1,0
+KEX,tiada_maklumat,,0,0,1,1
 KEYS,sp500_tiada_spus,,0,1,1,1
 KFRC,tiada_maklumat,,0,0,1,1
 KFY,tiada_maklumat,,0,0,1,1
@@ -467,7 +467,7 @@ LBRT,tiada_maklumat,,0,0,1,1
 LEA,tiada_maklumat,,0,0,1,0
 LEN,sp500_tiada_spus,,0,1,1,1
 LFST,tiada_maklumat,,0,0,1,1
-LFUS,tiada_maklumat,,0,0,1,0
+LFUS,tiada_maklumat,,0,0,1,1
 LIME,tiada_maklumat,,0,0,1,0
 LIN,disahkan_etf,SPUS,1,1,1,1
 LITE,disahkan_etf,SPTE+SPUS,1,1,0,1
@@ -532,7 +532,7 @@ MSTR,tiada_maklumat,,0,0,1,1
 MT,tiada_maklumat,,0,0,1,1
 MTDR,tiada_maklumat,,0,0,1,1
 MTH,tiada_maklumat,,0,0,1,0
-MTRN,tiada_maklumat,,0,0,1,0
+MTRN,tiada_maklumat,,0,0,1,1
 MTUS,tiada_maklumat,,0,0,1,0
 MTW,tiada_maklumat,,0,0,1,1
 MTX,tiada_maklumat,,0,0,1,1
@@ -724,7 +724,7 @@ SHOP,tiada_maklumat,,0,0,1,1
 SIBN,tiada_maklumat,,0,0,1,1
 SIG,tiada_maklumat,,0,0,1,1
 SILC,tiada_maklumat,,0,0,1,1
-SIMO,tiada_maklumat,,0,0,1,0
+SIMO,tiada_maklumat,,0,0,1,1
 SITE,tiada_maklumat,,0,0,1,1
 SKHY,tiada_maklumat,,0,0,1,1
 SKY,tiada_maklumat,,0,0,1,1
@@ -793,10 +793,10 @@ TFPM,tiada_maklumat,,0,0,1,1
 TGLS,tiada_maklumat,,0,0,1,1
 TGTX,tiada_maklumat,,0,0,1,1
 THO,tiada_maklumat,,0,0,1,1
-THRM,tiada_maklumat,,0,0,1,1
+THRM,tiada_maklumat,,0,0,1,0
 TILE,tiada_maklumat,,0,0,1,1
 TIMB,tiada_maklumat,,0,0,1,1
-TKR,tiada_maklumat,,0,0,1,0
+TKR,tiada_maklumat,,0,0,1,1
 TLK,tiada_maklumat,,0,0,1,1
 TNC,tiada_maklumat,,0,0,1,1
 TOL,tiada_maklumat,,0,0,1,1
@@ -906,7 +906,7 @@ YORW,tiada_maklumat,,0,0,1,1
 YOU,tiada_maklumat,,0,0,1,1
 YPF,tiada_maklumat,,0,0,1,1
 ZBH,sp500_tiada_spus,,0,1,1,1
-ZBIO,tiada_maklumat,,0,0,1,0
+ZBIO,tiada_maklumat,,0,0,1,1
 ZBRA,disahkan_etf,SPTE+SPUS,1,1,1,1
 ZETA,tiada_maklumat,,0,0,1,1
 ZGN,tiada_maklumat,,0,0,1,1
