@@ -4,6 +4,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Agilent (A) Stock Could Be 45% Above Fair Value Following Thailand Center Launch",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/agilent-stock-could-45-above-111518534.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Growing Volumes Across Product Portfolio Lifted Agilent Technologies (A) in Q3",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
@@ -73,14 +81,6 @@
     "selepas_tutup": false,
     "hari_lalu": 6,
     "url": "https://finance.yahoo.com/healthcare/articles/genomics-proteomics-reagents-kits-instruments-151400452.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "NGS-Based RNA-Sequencing - Global Strategic Business Report 2026-2032 Featuring Illumina, Agilent, Qiagen, Oxford Nanopore and Thermo Fisher",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": false,
-    "hari_lalu": 7,
-    "url": "https://finance.yahoo.com/healthcare/articles/ngs-based-rna-sequencing-global-151600968.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -242,6 +242,14 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
     "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
+    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -394,6 +402,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
     "tarikh": "2026-12-09",
     "selepas_tutup": true,
@@ -423,14 +439,6 @@
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://stocktwits.com/news-articles/markets/equity/adbe-stock-drops-8-after-hours-as-2027-sales-outlook-lags-expectations-amid-rising-ai-rivals-customers-want-best-of-both-worlds-ceo-says/cN5k9jWR9D4?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Adobe Systems (ADBE) Q4 Earnings and Revenues Top Estimates",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-systems-adbe-q4-earnings-212002079.html?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -1346,6 +1354,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Applied Materials (AMAT) Agreed To A $252.5 Million Export Control Penalty",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
@@ -2237,6 +2253,14 @@
     "sumber": "yahoo"
    },
    {
+    "tajuk": "Academy Sports and Outdoors, Inc. Q3 2026 Earnings Call Summary",
+    "tarikh": "2026-12-09",
+    "selepas_tutup": false,
+    "hari_lalu": 1,
+    "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-academy-sports-and-outdoors-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Academy Sports And Outdoors (ASO) Could Be 8% Undervalued As Guidance Rises",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
@@ -2290,14 +2314,6 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-inc-aso-172019027.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Academy Sports and Outdoors Third-Quarter Earnings, Comparable Sales Miss Estimates",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-third-quarter-154303183.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -2599,43 +2615,27 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
-    "tajuk": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
+    "tajuk": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss",
+    "tajuk": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
-    "tajuk": "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-telling-investors-ai-001558709.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss",
+    "tajuk": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -2803,7 +2803,10 @@
    }
   ],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 2,
+   "tarikh": "2026-12-09"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-10-28",
   "earnings_lalu_hari": 31,
@@ -3525,6 +3528,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Birkenstock (BIRK) Q4 Earnings and Revenues Beat Estimates",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/birkenstock-birk-q4-earnings-revenues-111003102.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Analysts Estimate Birkenstock (BIRK) to Report a Decline in Earnings: What to Look Out for",
     "tarikh": "2026-12-03",
     "selepas_tutup": false,
@@ -3689,7 +3700,10 @@
    }
   ],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-12-08"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-12-02",
   "earnings_lalu_hari": 6,
@@ -4714,14 +4728,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-key-metrics-tell-us-143001461.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Chewy Inc (CHWY) (Q3 2026) Earnings Call Highlights: Sales Beat, Margin Expansion and ...",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-inc-chwy-q3-2026-142019429.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -5197,14 +5203,6 @@
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/want-buy-costco-cost-stock-203134652.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Costco Wholesale (COST) Lands Unlabel LAB Rollout As Valuation Looks Pricey",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-lands-unlabel-140954526.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -5412,6 +5410,22 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "What Are Cintas Stock Investors Betting On?",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.trefis.com/stock/ctas/articles/632476/what-are-cintas-stock-investors-betting-on/2026-12-10?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Cintas (CTAS) Could Be 22% Above Fair Value On Its Latest Board Update",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-ctas-could-22-above-061634247.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
     "tarikh": "2026-12-09",
     "selepas_tutup": true,
@@ -5473,22 +5487,6 @@
     "selepas_tutup": false,
     "hari_lalu": 7,
     "url": "https://www.trefis.com/stock/ctas/articles/630948/how-much-upside-is-left-in-cintas-stock/2026-12-03?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "UniFirst Issues Statement Regarding Regulatory Challenges to Proposed Transaction with Cintas Corporation",
-    "tarikh": "2026-12-03",
-    "selepas_tutup": false,
-    "hari_lalu": 7,
-    "url": "https://finance.yahoo.com/economy/policy/articles/unifirst-issues-statement-regarding-regulatory-120000108.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Cintas Comments on Regulatory Actions to Block Proposed Acquisition of UniFirst",
-    "tarikh": "2026-12-02",
-    "selepas_tutup": true,
-    "hari_lalu": 8,
-    "url": "https://finance.yahoo.com/economy/policy/articles/cintas-comments-regulatory-actions-block-011100504.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -7845,7 +7843,24 @@
  "FNV": {
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Is Franco-Nevada (TSX:FNV) Fully Valued After Its New Silver Stream Deal?",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/franco-nevada-tsx-fnv-fully-110913011.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Franco Nevada (TSX:FNV) Stock May Trade At A Discount As Its 171% Run Continues",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/franco-nevada-tsx-fnv-stock-081023436.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -9153,7 +9168,16 @@
  "HPQ": {
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "What Is HP (HPQ) Telling Investors With Its Broad New Enterprise AI Push?",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/hp-hpq-telling-investors-broad-111706468.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -9907,6 +9931,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
     "tarikh": "2026-12-09",
     "selepas_tutup": true,
@@ -9952,22 +9984,6 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://www.barchart.com/story/news/9193058/dear-iren-stock-fans-citi-just-initiated-coverage-with-a-buy-rating?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "IREN (IREN) After The Auditor Vote Is This Sell Off A Buying Opportunity",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-auditor-vote-sell-181402133.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap?",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-plunges-67-qtd-153700618.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -10187,6 +10203,30 @@
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Should AI Venture In India Require Action From Jabil (JBL) Investors?",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/ai-venture-india-require-action-101300944.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Why Jabil (JBL) Is Getting Fresh Attention Today",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-jabil-jbl-getting-fresh-091039143.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Jabil (JBL) Stock Still Looks Undervalued On Its 282% Run",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-stock-still-looks-081226215.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Jabil (JBL) Declined in Q3 Despite Strong Results",
     "tarikh": "2026-12-09",
@@ -11123,14 +11163,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-could-55-220917577.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Lam Research Corp. (LRCX): Why Long-Term Semiconductor Demand Still Supports the Investment Thesis",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-corp-lrcx-why-160143033.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -11222,6 +11254,22 @@
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "LULU Stock: Freedom Broker Sees Little Evidence Of Meaningful Business Recovery Despite Earnings Beat",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/lulu-stock-freedom-broker-sees-little-evidence-of-meaningful-business-recovery-despite-earnings-beat/cN5NGuwR9xI?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "LULU Stock Dips Overnight: Analysts See More Pressure Ahead As Lululemon Prepares For A ‘2027 Reset’",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/lulu-stock-dips-overnight-analysts-see-more-pressure-ahead-as-lululemon-prepares-for-a-2027-reset/cN5ZMRKR9Dr?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Lululemon (LULU) Stock Rebounds As Q3 Results Expose Profit Quality Risk",
     "tarikh": "2026-12-09",
@@ -12043,7 +12091,24 @@
  "MT": {
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Is ArcelorMittal (ENXTAM:MT) A Bargain Following Its Latest Share Price Move?",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/arcelormittal-enxtam-mt-bargain-following-101027738.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "ArcelorMittal (ENXTAM:MT) Stock Trades At A Discount On Its 144% Run",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/arcelormittal-enxtam-mt-stock-trades-091431630.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -12068,8 +12133,8 @@
   ],
   "analisis": [],
   "orang_dalam": {
-   "bilangan": 1,
-   "tarikh": "2026-12-01"
+   "bilangan": 2,
+   "tarikh": "2026-12-09"
   },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-03",
@@ -12425,7 +12490,16 @@
  "NE": {
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Noble (NE) Stock Looks Overvalued Despite Its 125% Five Year Run",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/noble-ne-stock-looks-overvalued-071237752.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -13275,14 +13349,6 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-okta-inc-130004352.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Okta (OKTA) Stock Sees Fair Value Lift As Analysts Split On AI Outlook",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": true,
-    "hari_lalu": 6,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-stock-sees-fair-011016125.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -16005,6 +16071,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Should Shopify (SHOP) Investors Rethink Its Moat After Morningstar's Upgrade?",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-investors-rethink-moat-101326414.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "SPT or SHOP: Which Is the Better Value Stock Right Now?",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
@@ -16419,19 +16493,19 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "SanDisk Corporation (SNDK) Is Betting on an AI Memory Boom: Could NAND Demand Drive Higher Earnings?",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-corporation-sndk-betting-ai-194427911.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is Sandisk (SNDK) Undervalued After Warnings Of Peaking NAND And DRAM Prices?",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-undervalued-warnings-peaking-141347876.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -16494,14 +16568,6 @@
     "selepas_tutup": true,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-stock-gets-fair-020941822.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Synopsys Inc (SNPS) (Q4 2026) Earnings Call Highlights: Record $14 Billion Backlog and 39% ...",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": true,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-inc-snps-q4-2026-002030207.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -17657,7 +17723,16 @@
  "TPC": {
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Tutor Perini (TPC) Stock Still Looks Undervalued Following Its 10x Run",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tutor-perini-tpc-stock-still-111054552.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -18074,6 +18149,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Bull of the Day: Take-Two Interactive (TTWO)",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bull-day-two-interactive-ttwo-080000264.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
     "tarikh": "2026-12-09",
     "selepas_tutup": true,
@@ -18367,6 +18450,14 @@
   "dikumpul": "2026-12-10",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Ulta Beauty (ULTA) Expands Wellness On A Fair Value View",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-ulta-expands-wellness-081036636.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "What Is Ulta Beauty (ULTA) Signaling With New Wellness And Skincare Launches?",
     "tarikh": "2026-12-09",
@@ -19072,6 +19163,22 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Workday (WDAY) Stock Looks About Right On Fresh Saudi AI Expansion News",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/workday-wday-stock-looks-fresh-110906659.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Workday (WDAY) Expands Its AI Push In Saudi Arabia",
+    "tarikh": "2026-12-10",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/workday-wday-expands-ai-push-101033315.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Workday (WDAY) Dropped, So What Is Behind The Fresh Attention?",
     "tarikh": "2026-12-04",
     "selepas_tutup": false,
@@ -19099,14 +19206,6 @@
     "selepas_tutup": false,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-may-171037138.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "What Is Western Digital (WDC) Revealing With Its New TrackFlex Technology?",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": true,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/technology/ai/articles/western-digital-wdc-revealing-trackflex-042703149.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
