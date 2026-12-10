@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-10 07:10 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-09. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-10 10:54 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-09. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-09):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 147 · GAGAL 82 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,7 +11,7 @@ Dijana 2026-12-10 07:10 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 12 |
 | C2 | 82 |
 | C3 | 0 |
-| C4 | 81 |
+| C4 | 82 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -76,7 +76,7 @@ Dijana 2026-12-10 07:10 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N31X36` Turtle sistem 2 → keluar selep | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N33X16` Donchian20 + penapis MA200 → k | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N35X36` Pecah 52 minggu tinggi → kelua | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N36X16` Pocket pivot → keluar bila sup | GAGAL | C2 | pantau BERSARA | 1 |
+| `N36X16` Pocket pivot → keluar bila sup | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N36X36` Pocket pivot → keluar selepas  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N38X36` VCP pecah → keluar selepas DUA | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X16` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
