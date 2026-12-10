@@ -645,6 +645,7 @@ AOD,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest,NYSE,
 AOHY,Angel Oak High Yield Opportunities ETF,NASDAQ,1,0,2026-10-27
 AOK,iShares Core 30/70 Conservative Allocation ETF,NYSE Arca,1,0,2026-10-27
 AOM,iShares Core 40/60 Moderate Allocation ETF,NYSE Arca,1,0,2026-10-27
+AOMC,American Ocean Minerals Corporation - Common Stock,NASDAQ,0,1,2026-12-10
 AOMD,"Angel Oak Mortgage REIT, Inc. 9.750% Senior Notes due 2030",NYSE,0,0,2026-10-27
 AOMN,"Angel Oak Mortgage REIT, Inc. 9.500% Senior Notes due 2029",NYSE,0,0,2026-10-27
 AOMR,"Angel Oak Mortgage REIT, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -6245,6 +6246,7 @@ JHI,John Hancock Investors Trust Common Stock,NYSE,0,1,2026-10-27
 JHID,John Hancock International High Dividend ETF,NYSE Arca,1,0,2026-10-27
 JHLN,John Hancock Global Senior Loan ETF,NYSE Arca,1,0,2026-10-27
 JHMB,John Hancock Mortgage-Backed Securities ETF,NYSE Arca,1,0,2026-10-27
+JHMC,John Hancock Multi Asset Credit ETF,NYSE Arca,1,0,2026-12-10
 JHMD,John Hancock Multifactor Developed International ETF,NYSE Arca,1,0,2026-10-27
 JHML,John Hancock Multifactor Large Cap ETF,NYSE Arca,1,0,2026-10-27
 JHMM,John Hancock Multifactor Mid Cap ETF,NYSE Arca,1,0,2026-10-27
@@ -7651,7 +7653,6 @@ MXF,"Mexico Fund, Inc. (The) Common Stock",NYSE,0,0,2026-10-27
 MXI,iShares Global Materials ETF,NYSE Arca,1,0,2026-10-27
 MXL,"MaxLinear, Inc - Common Stock",NASDAQ,0,1,2026-10-27
 MXLL,Leverage Shares 2X Long MXL Daily ETF,Cboe BZX,1,0,2026-10-27
-MYCF,State Street My2026 Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 MYCG,State Street My2027 Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 MYCH,State Street My2028 Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 MYCI,State Street My2029 Corporate Bond ETF,NASDAQ,1,0,2026-10-27
@@ -7673,7 +7674,6 @@ MYHE,State Street My2031 High Yield Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 MYHF,State Street My2032 High Yield Corporate Bond ETF,NASDAQ,1,0,2026-10-27
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",NYSE,0,0,2026-10-27
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,Cboe BZX,1,0,2026-10-27
-MYMF,State Street My2026 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYMG,State Street My2027 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYMH,State Street My2028 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
 MYMI,State Street My2029 Municipal Bond ETF,NASDAQ,1,0,2026-10-27
@@ -7701,6 +7701,7 @@ NA,Nano Labs Ltd - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 NABL,"N-able, Inc. Common Stock",NYSE,0,1,2026-10-27
 NAC,Nuveen California Quality Municipal Income Fund,NYSE,0,0,2026-10-27
+NACB,"National Capital Bancorp, Inc. - Common Stock",NASDAQ,0,1,2026-12-10
 NACP,Impact Shares NAACP Minority Empowerment ETF,NYSE Arca,1,0,2026-10-27
 NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -8353,7 +8354,6 @@ OMC,Omnicom Group Inc. Common Stock,NYSE,0,1,2026-10-27
 OMCL,"Omnicell, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 OMDA,"Omada Health, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 OMER,Omeros Corporation - Common Stock,NASDAQ,0,1,2026-10-27
-OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 OMF,"OneMain Holdings, Inc. Common Stock",NYSE,0,1,2026-10-27
 OMFL,Invesco Russell 1000 Dynamic Multifactor ETF,Cboe BZX,1,0,2026-10-27
 OMFS,Invesco Russell 2000 Dynamic Multifactor ETF,Cboe BZX,1,0,2026-10-27
@@ -9260,6 +9260,7 @@ QBTZ,Defiance Daily Target 2x Short QBTS ETF,NASDAQ,1,0,2026-10-27
 QBUF,Innovator Nasdaq-100 10 Buffer ETF Quarterly,NASDAQ,1,0,2026-10-27
 QBUL,TrueShares Quarterly Bull Hedge ETF,Cboe BZX,1,0,2026-10-27
 QBY,GraniteShares YieldBoost QBTS ETF,NASDAQ,1,0,2026-10-27
+QC,Roundhill Quantum Computing ETF,Cboe BZX,1,0,2026-12-10
 QCAP,FT Vest Nasdaq-100 Conservative Buffer ETF - April,Cboe BZX,1,0,2026-10-27
 QCJA,FT Vest Nasdaq-100 Conservative Buffer ETF - January,Cboe BZX,1,0,2026-10-27
 QCJL,FT Vest Nasdaq-100 Conservative Buffer ETF - July,Cboe BZX,1,0,2026-10-27
@@ -9782,7 +9783,6 @@ RPC,"Ridgepost Capital, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 RPD,"Rapid7, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 RPG,Invesco S&P 500 Pure Growth ETF,NYSE Arca,1,0,2026-10-27
 RPGL,Republic Power Group Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
-RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
 RPM,RPM International Inc. Common Stock,NYSE,0,1,2026-10-27
 RPRX,Royalty Pharma plc - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 RPT,Rithm Property Trust Inc. Common stock,NYSE,0,1,2026-10-27
@@ -10820,6 +10820,7 @@ STRRP,"Star Equity Holdings, Inc. - 10% Series A Cumulative Perpetual Preferred 
 STRT,STRATTEC SECURITY CORPORATION - Common Stock,NASDAQ,0,1,2026-10-27
 STRW,"Strawberry Fields REIT, Inc. Common Stock",NYSE American,0,1,2026-10-27
 STRZ,Starz Entertainment Corp. - Common Shares,NASDAQ,0,1,2026-10-27
+STSY,iShares Systematic Treasury Active ETF,Cboe BZX,1,0,2026-12-10
 STT,State Street Corporation Common Stock,NYSE,0,1,2026-10-27
 STTK,"Shattuck Labs, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 STUB,"StubHub Holdings, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
@@ -11125,7 +11126,6 @@ TGB,Trekor Metals Limited Common Shares,NYSE American,0,1,2026-10-27
 TGE,The Generation Essentials Group Class A Ordinary Shares,NYSE,0,1,2026-10-27
 TGE.W,"The Generation Essentials Group Warrants, each whole warrant exercisable for one Class A Ordinary Share",NYSE American,0,0,2026-10-27
 TGEN,Tecogen Inc. Common Stock,NYSE American,0,1,2026-10-27
-TGHL,The GrowHub Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 TGLB,T. Rowe Price Global Equity ETF,NYSE Arca,1,0,2026-10-27
 TGLR,Wedbush LAFFER TENGLER New Era Value ETF,NYSE Arca,1,0,2026-10-27
 TGLS,Tecnoglass Holdings Inc. Common Stock,NYSE,0,1,2026-10-27
@@ -12370,6 +12370,7 @@ WPC,W. P. Carey Inc. REIT,NYSE,0,1,2026-10-27
 WPM,Wheaton Precious Metals Corp Common Shares (Canada),NYSE,0,1,2026-10-27
 WPP,WPP plc American Depositary Shares,NYSE,0,1,2026-10-27
 WQEY,WISeQey Corp - Ordinary Shares,NASDAQ,0,1,2026-10-27
+WQLC,Wermers Quantitative U.S. Large Cap ETF,NYSE Arca,1,0,2026-12-10
 WQTM,WisdomTree Quantum Computing Fund,Cboe BZX,1,0,2026-10-27
 WR,Corgi U.S. War Machine ETF,Cboe BZX,1,0,2026-10-27
 WRAP,"Wrap Technologies, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
