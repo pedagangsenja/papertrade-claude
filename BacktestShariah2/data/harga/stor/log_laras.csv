@@ -48,3 +48,5 @@ masa,ticker,nisbah,bar,serak,keputusan,sumber
 2026-12-05 08:08 UTC,JBSS,0.96675,410,0.0,faktor,dividen_khas 2026-12-04 (yfinance dividen)
 2026-12-08 05:45 UTC,OPRA,1.0,0,0.0,kuarantin,mula 2026-11-23: direktori Nasdaq tukar_nama 2026-12-05 dalam tetingkap bar baharu 20261123..20261207; bar stor tidak ditimpa
 2026-12-08 07:56 UTC,OPRA,1.0,40,0.0,lepas,"kuarantin 2026-11-23: sejarah segar konsisten dengan bar stor dipercayai (< 2026-11-23): nisbah 1, serak 0.0000, 40 bar; bar >= 2026-11-23 diganti"
+2026-12-10 06:21 UTC,INSW,0.95407,413,0.0,faktor,dividen_khas 2026-12-09 (yfinance dividen)
+2026-12-10 06:21 UTC,PBR,0.975046,519,0.0,faktor,dividen_khas 2026-12-09 (yfinance dividen)
