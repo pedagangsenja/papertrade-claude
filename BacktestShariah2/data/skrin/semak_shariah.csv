@@ -43,7 +43,7 @@ ALGM,tiada_maklumat,,0,0,1,1
 ALGN,disahkan_etf,SPUS,1,1,1,1
 ALGT,tiada_maklumat,,0,0,1,1
 ALKS,tiada_maklumat,,0,0,1,1
-ALKT,tiada_maklumat,,0,0,1,0
+ALKT,tiada_maklumat,,0,0,1,1
 ALLE,disahkan_etf,SPUS,1,1,1,1
 ALNY,tiada_maklumat,,0,0,1,1
 ALRM,tiada_maklumat,,0,0,1,1
@@ -229,7 +229,7 @@ CVS,sp500_tiada_spus,,0,1,1,1
 CVSA,tiada_maklumat,,0,0,1,1
 CVX,sp500_tiada_spus,,0,1,1,1
 CWT,tiada_maklumat,,0,0,1,1
-CX,tiada_maklumat,,0,0,1,1
+CX,tiada_maklumat,,0,0,1,0
 CYD,tiada_maklumat,,0,0,1,0
 DAC,tiada_maklumat,,0,0,1,1
 DAKT,tiada_maklumat,,0,0,1,1
@@ -422,7 +422,7 @@ IPAR,tiada_maklumat,,0,0,1,1
 IPI,tiada_maklumat,,0,0,1,0
 IR,disahkan_etf,SPUS,1,1,1,1
 IREN,tiada_maklumat,,0,0,1,1
-IRS,tiada_maklumat,,0,0,1,0
+IRS,tiada_maklumat,,0,0,1,1
 ISRG,disahkan_etf,SPUS,1,1,1,1
 IT,disahkan_etf,SPTE+SPUS,1,1,1,1
 ITRN,tiada_maklumat,,0,0,1,1
@@ -448,7 +448,7 @@ KE,tiada_maklumat,,0,0,1,1
 KELYA,tiada_maklumat,,0,0,1,1
 KELYB,tiada_maklumat,,0,0,1,0
 KEQU,tiada_maklumat,,0,0,1,0
-KEX,tiada_maklumat,,0,0,1,1
+KEX,tiada_maklumat,,0,0,1,0
 KEYS,sp500_tiada_spus,,0,1,1,1
 KFRC,tiada_maklumat,,0,0,1,1
 KFY,tiada_maklumat,,0,0,1,1
@@ -467,14 +467,14 @@ LBRT,tiada_maklumat,,0,0,1,1
 LEA,tiada_maklumat,,0,0,1,0
 LEN,sp500_tiada_spus,,0,1,1,1
 LFST,tiada_maklumat,,0,0,1,1
-LFUS,tiada_maklumat,,0,0,1,1
+LFUS,tiada_maklumat,,0,0,1,0
 LIME,tiada_maklumat,,0,0,1,0
 LIN,disahkan_etf,SPUS,1,1,1,1
 LITE,disahkan_etf,SPTE+SPUS,1,1,0,1
 LIVN,tiada_maklumat,,0,0,1,1
 LMB,tiada_maklumat,,0,0,1,1
 LMNR,tiada_maklumat,,0,0,1,1
-LNN,tiada_maklumat,,0,0,1,0
+LNN,tiada_maklumat,,0,0,1,1
 LNTH,tiada_maklumat,,0,0,1,1
 LOPE,tiada_maklumat,,0,0,1,1
 LOVE,tiada_maklumat,,0,0,1,1
@@ -493,7 +493,7 @@ M,tiada_maklumat,,0,0,1,1
 MAN,tiada_maklumat,,0,0,1,1
 MATX,tiada_maklumat,,0,0,1,1
 MAYS,tiada_maklumat,,0,0,1,0
-MBUU,tiada_maklumat,,0,0,1,1
+MBUU,tiada_maklumat,,0,0,1,0
 MCFT,tiada_maklumat,,0,0,1,1
 MCK,disahkan_etf,SPUS,1,1,1,1
 MD,tiada_maklumat,,0,0,1,1
@@ -849,7 +849,7 @@ VIAV,tiada_maklumat,,0,0,0,1
 VIV,tiada_maklumat,,0,0,1,1
 VLO,sp500_tiada_spus,,0,1,1,1
 VMC,disahkan_etf,SPUS,1,1,1,1
-VMI,tiada_maklumat,,0,0,1,1
+VMI,tiada_maklumat,,0,0,1,0
 VNOM,tiada_maklumat,,0,0,1,1
 VPG,tiada_maklumat,,0,0,1,1
 VRT,disahkan_etf,SPUS,1,1,1,1
