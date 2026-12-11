@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-11 11:56 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-11 21:58 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -33,8 +33,8 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 |---|---|---|---|---|---|---|
 | RS pasaran | 30 | 2026-10-29 | 2026-12-10 | 0.5 |  | tidak |
 | Gred kumpulan | 54 | 2026-09-25 | 2026-12-10 | 0.9 |  | tidak |
-| SEC EPS/hasil | 4122 | 2009-04-15 | 2026-12-10 | 65.4 | 272385 | ya |
-| SEC earnings 8-K | 5476 | 2004-08-23 | 2026-12-10 | 86.9 | 180445 | ya |
+| SEC EPS/hasil | 4123 | 2009-04-15 | 2026-12-11 | 65.4 | 272395 | ya |
+| SEC earnings 8-K | 5477 | 2004-08-23 | 2026-12-11 | 86.9 | 180448 | ya |
 
 
 Leg **RS/gred**: terbaik **54 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
@@ -78,8 +78,8 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Sumber | Terakhir | Umur (hari) | Status |
 |---|---|---|---|
-| Stor harga | 20261210 | 1 | OK |
-| Trend D10H2-r2 | 20261210 | 1 | OK |
+| Stor harga | 20261211 | 0 | OK |
+| Trend D10H2-r2 | 20261211 | 0 | OK |
 | Lejar Penuh | 2026-12-10 | 1 | OK |
 | portfolio_slot | 2026-12-10 | 1 | OK |
 | Papan Penganalisis | 2026-12-11 | 0 | OK |
