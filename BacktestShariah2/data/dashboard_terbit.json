@@ -1,9 +1,9 @@
 {
   "artifact": "https://claude.ai/code/artifact/12bb853e-34ef-4d6c-885d-10f46984437e",
-  "versi_artifact": "1796951052-c2cc",
-  "nombor": 229,
-  "sha256": "f5c40a7b9e0aacb2de7bbb500fe01bf83374976eb069a5409f01f35cce12e363",
-  "bait": 1034816,
-  "dikemas": "2026-12-11 01:04 UTC",
-  "nota": "v194 (11 Dis 2026): Posisi → tab Papertrade F di sebelah C · N (panel papertrade/f3 sama dengan Hari ini; S.posF berasingan daripada S.akaun); atas v193 #228"
+  "versi_artifact": "1796952029-00de",
+  "nombor": 230,
+  "sha256": "3b989342089f764185360a2f28c230374eb58ada16567a8ced3311fa90b58e87",
+  "bait": 1035631,
+  "dikemas": "2026-12-11 01:21 UTC",
+  "nota": "v195 (11 Dis 2026): Papertrade F jadi akaun standard dalam Posisi dan Akaun (db papertrade/ringkas_f daripada standard/posisi_f3.py; jadual, KPI, peta, gred sama dengan M/N); ganti v194 #229"
 }

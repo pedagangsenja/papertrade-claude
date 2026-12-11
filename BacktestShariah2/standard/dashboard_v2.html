@@ -1994,6 +1994,7 @@ table.hi-pt{width:100%;border-collapse:collapse;margin-top:6px}
   <section class="view" id="v-pr-m" hidden></section>
   <section class="view" id="v-pr-cm" hidden></section>
   <section class="view" id="v-pr-cn" hidden></section>
+  <section class="view" id="v-pr-f" hidden></section>
   <section class="view" id="v-pr-gab" hidden></section>
   <section class="view" id="v-kaedah" hidden></section>
   <section class="view" id="v-kaedahn" hidden></section>
@@ -2477,8 +2478,10 @@ const SETSEG=[...SETS,'2000'];
    bermaksud Moomoo lama - bukan kaedah Mxx. */
 /* v155: segmen Gabung dibuang (mencampur akaun rasmi dengan Moomoo lama); kunci 'gab' kekal sah secara dalaman kerana
    helaian posisi dan carian merentas akaun memanggil posRows('gab'). Moomoo lama ialah arkib (tiada belian sejak 13 Okt). */
-const AKAUN=[['cm','Papertrade C · M'],['cn','Papertrade C · N'],['m','Moomoo lama (arkib)']];
-const AKN={c:'Papertrade C',cm:'Papertrade C · Mxx',cn:'Papertrade C · Nxx',m:'Moomoo lama',gab:'Semua (C + Moomoo lama)'};
+/* v195 (11 Dis 2026, permintaan pengguna "sama standard dengan M dan N"): Papertrade F (Top 100 setiap minggu) ialah akaun
+   sendiri dalam Posisi DAN Akaun, daripada papertrade/ringkas_f (baris bentuk C; standard/posisi_f3.py). */
+const AKAUN=[['cm','Papertrade C · M'],['cn','Papertrade C · N'],['f','Papertrade F'],['m','Moomoo lama (arkib)']];
+const AKN={c:'Papertrade C',cm:'Papertrade C · Mxx',cn:'Papertrade C · Nxx',f:'Papertrade F',m:'Moomoo lama',gab:'Semua (C + Moomoo lama)'};
 /* 'c' = SEMUA Papertrade C. Ia tiada dalam kawalan AKAUN tetapi kekal kunci sah kerana KPI tab Utama,
    watchlist, panel esok, nasib dan katGabung memanggil prSrc('c')/posRows('c') untuk maksud itu.
    Tanpa cabangnya ia jatuh ke else = gab, dan posisi Moomoo akan masuk ke angka "Papertrade C"
@@ -2486,18 +2489,15 @@ const AKN={c:'Papertrade C',cm:'Papertrade C · Mxx',cn:'Papertrade C · Nxx',m:
 /* keluarga kaedah daripada awalan ID. GBxx ialah kesatuan masuk Nxx tetapi awalannya sendiri, jadi ia
    dikumpul dengan Mxx supaya tiada posisi hilang daripada kedua-dua paparan. */
 const kelN=k=>/^N\d/.test(String(k||''));
-/* v194 (11 Dis 2026, permintaan pengguna): Posisi mendapat tab Papertrade F di sebelah C · N. Ia BUKAN akaun C/M:
-   S.posF berasingan daripada S.akaun supaya tab Akaun dan prSrc/posRows tidak pernah menerima kunci 'f'. */
-const AKAUN_POS=[AKAUN[0],AKAUN[1],['f','Papertrade F'],AKAUN[2]];
-const SUBS={backtest:[['keputusan','Keputusan'],['butiran','Butiran']],prestasi:AKAUN,posisi:AKAUN_POS};
+const SUBS={backtest:[['keputusan','Keputusan'],['butiran','Butiran']],prestasi:AKAUN,posisi:AKAUN};
 /* skrin telefon (≤ 760px) semasa halaman dibuka: jadual bermula dengan lebih sedikit baris */
 const TELEFON=(()=>{try{return matchMedia('(max-width:760px)').matches;}catch(e){return false;}})();
 const S={akhir:{posisi:'posisi',rujukan:'kaedah'},set:'431',tab:'utama',akaun:'cm',sub:{backtest:'keputusan'},docs:{},meta:null,live:false,
   f:{jenis:'semua',kep:new Set(),q:'',best:true,gaya:false,shown:TELEFON?10:40},cmp:[],cmpTouched:false,
-  ptm:null,ptmPeta:null,ptc:null,ptcN:{},mae:null,prf:null,watch:null,sektor:null,hst:null,sf:null,wf:{k:'',sk:'',ind:'',q:'',shown:TELEFON?10:25},kat:null,kf:{kel:'semua',q:'',shown:TELEFON?10:25},at:{},af:{lbl:'',q:'',eq:'oos',v:'sar',lane:''},kp:{lihat:'pingat',gaya:false,q:'',langkah:null,shown:TELEFON?10:1e9},b4:'papan',
+  ptm:null,ptmPeta:null,ptc:null,ptf:null,ptcN:{},mae:null,prf:null,watch:null,sektor:null,hst:null,sf:null,wf:{k:'',sk:'',ind:'',q:'',shown:TELEFON?10:25},kat:null,kf:{kel:'semua',q:'',shown:TELEFON?10:25},at:{},af:{lbl:'',q:'',eq:'oos',v:'sar',lane:''},kp:{lihat:'pingat',gaya:false,q:'',langkah:null,shown:TELEFON?10:1e9},b4:'papan',
   pos:{st:'pegang'},lajur:{},anl:null,af2:{lihat:'swing',q:'',shown:TELEFON?10:25},sff:{lihat:'solid',asal:'semua',q:'',shown:TELEFON?10:25},kn:null,knf:{paksi:'semua',q:'',shown:TELEFON?10:25},knu:{pra:'semua',q:'',shown:TELEFON?10:25},knp:{keluar:'semua',q:'',shown:TELEFON?10:25}};
 try{const t=localStorage.getItem('pbs3_tab');if(MAIN.includes(t))S.tab=t;
-  const ak=JSON.parse(localStorage.getItem('pbs4_akhir')||'null');if(ak&&typeof ak==='object')Object.keys(KUMP).forEach(g=>{if(KUMP[g].some(x=>x[0]===ak[g]))S.akhir[g]=ak[g];});const a=localStorage.getItem('pbs3_akaun');if(AKAUN.some(x=>x[0]===a))S.akaun=a;else if(a==='c')S.akaun='cm';S.posF=localStorage.getItem('pbs3_posf')==='1';
+  const ak=JSON.parse(localStorage.getItem('pbs4_akhir')||'null');if(ak&&typeof ak==='object')Object.keys(KUMP).forEach(g=>{if(KUMP[g].some(x=>x[0]===ak[g]))S.akhir[g]=ak[g];});const a=localStorage.getItem('pbs3_akaun');if(AKAUN.some(x=>x[0]===a))S.akaun=a;else if(a==='c')S.akaun='cm';
   const s=localStorage.getItem('pbs_set');if(SETSEG.includes(s))S.set=s;const b4=localStorage.getItem('pbs2_b4');if(['papan','ringkasan','banding'].includes(b4))S.b4=b4;
   const sb=JSON.parse(localStorage.getItem('pbs2_sub')||'null');if(sb&&SUBS.backtest.some(x=>x[0]===sb.backtest))S.sub.backtest=sb.backtest;
   const lj=JSON.parse(localStorage.getItem('pbs3_lajur')||'null');if(lj&&typeof lj==='object')S.lajur=lj;}catch(e){}
@@ -2571,15 +2571,15 @@ function renderNav(){
   document.querySelectorAll('#mainTabs button[data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===atas));
   const kg=$('#kumpSeg'),kl=KUMP[atas];kg.hidden=!kl;kg.innerHTML=kl?kl.map(([v,t])=>`<button type="button" role="tab" data-k="${v}" aria-selected="${S.tab===v}">${t}</button>`).join(''):'';
   const subs=SUBS[S.tab];const seg=$('#subSeg');
-  seg.hidden=!subs;seg.innerHTML=subs?subs.map(([v,t])=>`<button type="button" role="tab" data-sub="${v}" aria-selected="${(S.tab==='posisi'&&S.posF?'f':S.tab==='prestasi'||S.tab==='posisi'?S.akaun:S.sub[S.tab])===v}">${t}</button>`).join(''):'';
+  seg.hidden=!subs;seg.innerHTML=subs?subs.map(([v,t])=>`<button type="button" role="tab" data-sub="${v}" aria-selected="${(S.tab==='prestasi'||S.tab==='posisi'?S.akaun:S.sub[S.tab])===v}">${t}</button>`).join(''):'';
   const showSet=S.tab==='backtest'&&S.sub.backtest==='butiran';$('#setSeg').hidden=!showSet;$('#setLbl').hidden=!showSet;
   $('#setSeg').innerHTML=SETSEG.map(s=>`<button type="button" data-set="${s}" aria-pressed="${s===S.set}"${s==='2000'?' style="margin-left:6px;box-shadow:inset 1px 0 0 var(--line-2)"':''}>${s==='2000'?'2000 AS':s}</button>`).join('');
   const vid=viewId();document.querySelectorAll('section.view').forEach(v=>v.hidden=v.id!==vid);
 }
-function save(){try{localStorage.setItem('pbs4_akhir',JSON.stringify(S.akhir));localStorage.setItem('pbs3_tab',S.tab);localStorage.setItem('pbs3_akaun',S.akaun);localStorage.setItem('pbs3_posf',S.posF?'1':'0');localStorage.setItem('pbs2_sub',JSON.stringify(S.sub));localStorage.setItem('pbs_set',S.set);localStorage.setItem('pbs2_b4',S.b4);}catch(e){}}
+function save(){try{localStorage.setItem('pbs4_akhir',JSON.stringify(S.akhir));localStorage.setItem('pbs3_tab',S.tab);localStorage.setItem('pbs3_akaun',S.akaun);localStorage.setItem('pbs2_sub',JSON.stringify(S.sub));localStorage.setItem('pbs_set',S.set);localStorage.setItem('pbs2_b4',S.b4);}catch(e){}}
 $('#mainTabs').onclick=e=>{const b=e.target.closest('button[data-tab]');if(!b)return;const t=b.dataset.tab;S.tab=KUMP[t]?(S.akhir[t]||KUMP[t][0][0]):t;save();renderNav();renderAll();window.scrollTo({top:0});};
 $('#kumpSeg').onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;S.tab=b.dataset.k;save();renderNav();renderAll();window.scrollTo({top:0});};
-$('#subSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(S.tab==='posisi'&&b.dataset.sub==='f')S.posF=true;else if(S.tab==='prestasi'||S.tab==='posisi'){S.akaun=b.dataset.sub;if(S.tab==='posisi')S.posF=false;}else S.sub[S.tab]=b.dataset.sub;save();renderNav();renderAll();};
+$('#subSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(S.tab==='prestasi'||S.tab==='posisi')S.akaun=b.dataset.sub;else S.sub[S.tab]=b.dataset.sub;save();renderNav();renderAll();};
 $('#setSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.set=b.dataset.set;S.f.shown=40;save();renderNav();renderAll();};
 function setLive(on,txt){S.live=on;$('#dot').classList.toggle('on',on);$('#liveTxt').textContent=txt;}
 /* Kemas kini terakhir (harian/status): masa data dashboard terakhir ditolak (dikemaskini; sebelum peralihan:
@@ -3136,13 +3136,15 @@ function ptFilterBar(id,rows,rr){rr=rr||renderAll;const st=S['pf_'+id]||(S['pf_'
 const ptmRowsM=memo(d=>d&&d.rows?{d,rows:d.rows.map(normPT),pratonton:d===S.ptmPeta}:null);
 function ptmRows(){return ptmRowsM(S.ptm&&S.ptm.rows&&S.ptm.rows.length?S.ptm:S.ptmPeta);}
 const ptcRowsM=memo((...ds)=>{ds=ds.filter(d=>d&&d.rows&&d.rows.length);return ds.length?{d:S.ptc||ds[0],rows:ds.flatMap(d=>d.rows).map(normPT)}:null;});
+const ptfRowsM=memo(d=>d&&d.rows?{d,rows:d.rows.map(normPT)}:null);
+function ptfRows(){return ptfRowsM(S.ptf);}
 function ptcRows(){return ptcRowsM(S.ptc,...Object.keys(S.ptcN).map(Number).sort((a,b)=>a-b).map(n=>S.ptcN[n]));}
 
 /* ================= Posisi: Papertrade C dan Moomoo lama (akaun C · M · Gabung) ================= */
 const posRowsM={};
-function posRows(a){return (posRowsM[a]||(posRowsM[a]=memo((M,C)=>{const tag=(p,k)=>p?p.rows.filter(r=>!r.tidak_dibeli).map((r,i)=>Object.assign({},r,{akaun:k,_p:k+'|'+i})):[];
+function posRows(a){return (posRowsM[a]||(posRowsM[a]=memo((M,C,F)=>{const tag=(p,k)=>p?p.rows.filter(r=>!r.tidak_dibeli).map((r,i)=>Object.assign({},r,{akaun:k,_p:k+'|'+i})):[];
   const c=tag(C,'C');
-  return a==='m'?tag(M,'M'):a==='c'?c:a==='cm'?c.filter(r=>!kelN(r.kaedah)):a==='cn'?c.filter(r=>kelN(r.kaedah)):[...tag(M,'M'),...c];})))(ptmRows(),ptcRows());}
+  return a==='semua'?[...tag(M,'M'),...c,...tag(F,'F')]:a==='f'?tag(F,'F'):a==='m'?tag(M,'M'):a==='c'?c:a==='cm'?c.filter(r=>!kelN(r.kaedah)):a==='cn'?c.filter(r=>kelN(r.kaedah)):[...tag(M,'M'),...c];})))(ptmRows(),ptcRows(),ptfRows());}
 /* status lorong kaedah tanpa mengulang untung %: Pegang · henti, Tunggu (jual buka esok), Keluar tarikh @ harga · sebab */
 function lorongRingkas(r){const s=String(r.isyarat_keluar||'');
   if(r.keluar){const sb=s.replace(/^Keluar:? ?/,'').replace(/ \([^)]*\)\s*$/,'');return `<span class="pill p-exit">Keluar</span> <span class="nw">${esc(tkO(r.tarikh_keluar))} @ ${fx(r.harga_keluar,2)}</span>${sb?`<span class="vv">${esc(sb)}</span>`:''}`;}
@@ -3163,7 +3165,6 @@ function posColsR(akaun){return [
   {k:'gred_keseluruhan',t:'Gred',tip:'gred_ringkas',l:1,v:r=>GORD[r.gred_keseluruhan]??null,f:grSatu},
   {k:'isyarat_keluar',t:'Keluar kaedah',tip:'isyarat_keluar',l:1,v:r=>hasilL(r,'kaedah'),f:r=>`${r.tidak_sah?'<span class="pill p-warn">Luar peraturan</span> ':''}${lorongRingkas(r)}`,c:()=>'wrap'}];}
 function renderPos(){
-  if(S.posF){$('#v-pos').innerHTML=panelF3('pf3p');f3Bind('pf3p');return;}
   const el=$('#v-pos'),a=S.akaun,ps=S.pos;const all=posRows(a);
   if(!all.length){el.innerHTML=`<div class="panel empty">${ptSiap(a)?'Belum ada posisi dalam pangkalan data.':'Memuatkan posisi…'+ptTunggu(a)}${dbDiag(a)}</div>`;return;}
   /* v156 (audit v154 #25): "Sudah keluar" dahulu = lorong kaedah keluar, jadi posisi yang lorong 2 masih buka
@@ -3173,16 +3174,17 @@ function renderPos(){
   const fb=ptFilterBar('pos'+a,base);const rows=fb.apply(base);const rk=lajurOf('pos')==='ringkas',pd=pandOf();
   /* "Isyarat tidak dibeli" mesti mengikut pecahan keluarga yang sama seperti jadual posisi di
      atasnya, jika tidak paparan C · N menunjukkan senarai isyarat Mxx di bawah posisi Nxx. */
-  const tdb=a!=='m'&&ptcRows()?ptcRows().rows.filter(r=>r.tidak_dibeli&&(a==='cm'?!kelN(r.kaedah):a==='cn'?kelN(r.kaedah):true)):[],tdbS=S.tdb||(S.tdb={shown:AWAL});
+  const tdb=a!=='m'&&a!=='f'&&ptcRows()?ptcRows().rows.filter(r=>r.tidak_dibeli&&(a==='cm'?!kelN(r.kaedah):a==='cn'?kelN(r.kaedah):true)):[],tdbS=S.tdb||(S.tdb={shown:AWAL});
   const pm=ptmRows(),pc=ptcRows();
   const head=a==='m'?`<p class="headline">Akaun simulasi Moomoo <b>${esc(pm&&pm.d.akaun||'4135388')}</b>: posisi lama, tiada belian baharu sejak 13 Okt 2026 · harga pada <b>${esc(hargaPada(pm&&pm.d))}</b>. 1 unit setiap saham. Saham yang kena isyarat keluar ditanda <b class="neg">merah</b> dan harganya dibekukan; posisi tidak dijual.</p>
     <div class="strip"><b class="t">Sumber</b><span>${all.filter(r=>r.sumber==='harian').length} posisi sistem harian · ${all.filter(r=>r.sumber==='log_v1').length} pegangan warisan v1 · ${all.filter(r=>r.sumber==='luar').length} strategi luar 87 M. Isyarat keluar dinilai ikut peraturan kaedah sehingga tutup terakhir yang lengkap.</span></div>`
    :(a==='cm'||a==='cn')?`<p class="headline">${a==='cn'?'Kaedah <b>Nxx</b> sahaja (94 kombinasi masuk×keluar; kohort bermula 2026-11-02). ':'Kaedah <b>Mxx</b> sahaja. '}Papertrade C (maya, oleh Claude) bermula <b>${esc((()=>{const t=all.reduce((m,r)=>r.tarikh_beli&&(!m||r.tarikh_beli<m)?r.tarikh_beli:m,'');return t?tkO(t)+' '+t.slice(0,4):'–';})())}</b>; sejak 13 Okt 2026 semua isyarat baharu dibeli di sini sahaja (1 unit, harga buka sebenar pada hari dagangan selepas isyarat). Harga terkini pada <b>${esc(hargaPada(pc&&pc.d))}</b>. Baris <b class="neg">merah</b> = kedua-dua lorong sudah keluar.</p>`
+   :a==='f'?`<p class="headline">Papertrade F (maya, oleh Claude): <b>Top 100 setup "Setiap minggu"</b> (kaedah = ID setup Fxxxx), bermula 4 Dis 2026. Satu baris = satu setup membeli satu saham (1 unit, harga buka sesi selepas isyarat). Stop loss 4×ATR14 dari harga beli. <b>Keluar kaedah</b> = cara B (pegang sekurang-kurangnya 20 sesi, jual selepas tutup bawah purata 20 hari); <b>lorong 2</b> = pegang lebih lama. Untung % tanpa kos, sama seperti M dan N (ujian lulus/gagal F menolak kos 0.5%). Harga pada <b>${esc(ptfRows()&&ptfRows().d.harga_pada||'–')}</b>. Belian esok dan ujian lulus/gagal: Hari ini → Papertrade F.</p>`
    :`<p class="headline">Gabungan Papertrade C dan Moomoo lama. Lencana <b>C</b> atau <b>M</b> di sebelah simbol menunjukkan akaun.</p>`;
   /* v155: KPI dan Peta mengikut tapisan kaedah/sektor/carian (dahulu KPI dikira atas semua posisi akaun walaupun
      jadual ditapis kepada satu kaedah). Segmen status (Dipegang/Keluar) hanya menapis jadual. */
   const fAll=fb.apply(all),fPeg=fb.apply(peg);
-  el.innerHTML=j30Pos(fAll,(a==='m'?'Moomoo lama (arkib)':a==='cm'?'Papertrade C · Mxx sahaja':a==='cn'?'Papertrade C · Nxx sahaja':'semua akaun')+(fAll.length<all.length?' · ditapis':''))+head+v5Pos(fAll)+panelPeta(sahSahaja(fPeg),fb.st)+panelKepekatan(sahSahaja(fPeg))+`
+  el.innerHTML=j30Pos(fAll,(a==='f'?'Papertrade F':a==='m'?'Moomoo lama (arkib)':a==='cm'?'Papertrade C · Mxx sahaja':a==='cn'?'Papertrade C · Nxx sahaja':'semua akaun')+(fAll.length<all.length?' · ditapis':''))+head+v5Pos(fAll)+panelPeta(sahSahaja(fPeg),fb.st)+panelKepekatan(sahSahaja(fPeg))+`
   <div class="panel"><div class="panel-h"><h2>Posisi & keputusan</h2><span class="sub">${rows.length} posisi · ketik baris untuk butiran · ketik tajuk lajur untuk susun</span></div>${rejimHtml()}
     ${''/* v152 (5 Nov 2026): blok "Gred sekali pandang" dibuang sementara daripada tab Posisi.
          v165 (8 Nov 2026, keputusan pengguna): DIPULIHKAN, disusun ikut untung (susunan lalai jadual). */}
@@ -3207,10 +3209,10 @@ const maeMapC=new WeakMap();
 const maePeta=()=>{const d=S.mae;if(!d||!d.rows)return null;if(!Array.isArray(d.rows))return d.rows;let m=maeMapC.get(d);if(!m){m=Object.fromEntries(d.rows);maeMapC.set(d,m);}return m;};
 function maeOf(r){const m=maePeta();if(!m)return null;const v=m[`${r.akaun}|${r.saham}|${r.kaedah}|${r.tarikh_beli}`];return v==null?null:v;}
 const prSrcM={};
-function prSrc(which){return (prSrcM[which]||(prSrcM[which]=memo((M,C)=>{const tag=(p,a)=>p?sahSahaja(p.rows).map(r=>Object.assign({},r,{akaun:a})):[];
+function prSrc(which){return (prSrcM[which]||(prSrcM[which]=memo((M,C,MAE,F)=>{const tag=(p,a)=>p?sahSahaja(p.rows).map(r=>Object.assign({},r,{akaun:a})):[];
   const c=tag(C,'C');
-  const rows=which==='m'?tag(M,'M'):which==='c'?c:which==='cm'?c.filter(r=>!kelN(r.kaedah)):which==='cn'?c.filter(r=>kelN(r.kaedah)):[...tag(M,'M'),...c];
-  rows.forEach(r=>{r.hasil=r.keluar?r.untung_akhir_pct:r.untung_pct;r.mae=maeOf(r);if(r.mae==null&&r.hasil!=null)r.mae=Math.min(0,r.hasil);});return rows;})))(ptmRows(),ptcRows(),S.mae);}
+  const rows=which==='f'?tag(F,'F'):which==='m'?tag(M,'M'):which==='c'?c:which==='cm'?c.filter(r=>!kelN(r.kaedah)):which==='cn'?c.filter(r=>kelN(r.kaedah)):[...tag(M,'M'),...c];
+  rows.forEach(r=>{r.hasil=r.keluar?r.untung_akhir_pct:r.untung_pct;r.mae=maeOf(r);if(r.mae==null&&r.hasil!=null)r.mae=Math.min(0,r.hasil);});return rows;})))(ptmRows(),ptcRows(),S.mae,ptfRows());}
 const prStatsC=new WeakMap();
 /* statistik setiap kaedah + skor Untung×Selamat + keputusan */
 function prStats(rows){const by={};rows.forEach(r=>{(by[r.kaedah]=by[r.kaedah]||[]).push(r);});
@@ -3924,7 +3926,7 @@ function kdBV(el,q,b){if(!el||!q)return;const pay=b&&b.r&&b.r.avgwin!=null&&b.r.
   R.forEach(([t,a,c,u],k)=>{const y=k*44+4,lo=Math.min(0,a,c),hi=Math.max(0,a,c)||1,X=v=>lw+(v-lo)/(hi-lo)*bw,z=X(0);s+=`<text x="0" y="${y+15}" fill="#B4BBC6" font-size="11.5">${t}</text>`;
     [[a,'#1EE3B4',0],[c,'#5C83E4',16]].forEach(([v,col,o])=>{s+=`<rect x="${Math.min(z,X(v))}" y="${y+o}" width="${Math.max(2,Math.abs(X(v)-z))}" height="12" rx="3" fill="${col}"/><text x="${Math.max(z,X(v))+6}" y="${y+o+10}" fill="#EEF1F4" font-size="10.5">${u==='%'&&t!=='Menang'?v5sg(v):fx(v,u===' hari'?1:t==='Menang'?1:2)}${u}</text>`;});
     if(lo<0)s+=`<line x1="${z}" x2="${z}" y1="${y-2}" y2="${y+30}" stroke="#8A93A0"/>`;});el.innerHTML=s+'</svg>';}
-function kdPosisi(id,si){const L=posRows('gab').filter(x=>x.kaedah===id&&!x.keluar&&!x.tidak_dibeli).sort((a,b)=>(pvU(b)??-1e9)-(pvU(a)??-1e9)),n=L.filter(x=>(pvU(x)||0)>0).length,mx=Math.max(1,...L.map(x=>Math.abs(pvU(x)||0))),ADA=60;
+function kdPosisi(id,si){const L=posRows('semua').filter(x=>x.kaedah===id&&!x.keluar&&!x.tidak_dibeli).sort((a,b)=>(pvU(b)??-1e9)-(pvU(a)??-1e9)),n=L.filter(x=>(pvU(x)||0)>0).length,mx=Math.max(1,...L.map(x=>Math.abs(pvU(x)||0))),ADA=60;
   return `<div class="pv2gr" style="margin-bottom:12px"><div><small>Papertrade terbuka</small><b class="mo">${v5n(L.length)}</b><small>lorong kaedah</small></div><div><small>Untung · rugi</small><b class="mo"><span class="pos">${v5n(n)}</span> · <span class="neg">${v5n(L.length-n)}</span></b></div><div><small>Lejar Penuh terbuka</small><b class="mo">${si?v5n(si.kat[6]):'–'}</b><small>semua isyarat</small></div></div>`
     +v5Card('c12',`Posisi terbuka ${esc(id)}`,'susun untung · ketik → helaian posisi',L.length?L.slice(0,ADA).map(x=>{const u=pvU(x);return `<div class="kd2ps" data-pos="${esc(x._p)}" tabindex="0"><b>${esc(x.saham)}</b><span class="v5xs">${esc(tkO(x.tarikh_beli))}${x.akaun==='M'?' · M':''}</span><div style="position:relative;height:10px"><span style="position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:#3A414C"></span><i style="position:absolute;top:0;height:10px;border-radius:3px;${(u||0)>=0?'left:50%':'right:50%'};width:${Math.abs(u||0)/mx*50}%;background:${(u||0)>=0?V5G.pos:V5G.neg}"></i></div><span class="mo ${cls(u)}" style="text-align:right;font-weight:700">${v5sg(u)}%</span></div>`;}).join('')+(L.length>ADA?`<div class="v5xs" style="margin-top:8px;text-align:center">+ ${v5n(L.length-ADA)} lagi · Lihat semua dalam Posisi</div>`:''):'<div class="v5xs">Tiada posisi papertrade terbuka bagi kaedah ini.</div>');}
 function openKaedah(id,tab){if(S.muatRujukan)S.muatRujukan();const k=(S.kat&&S.kat.rows||[]).find(x=>x.id===id)||null,q=ksRow(id),si=kdSiri(id);
@@ -3963,7 +3965,7 @@ function openKaedah(id,tab){if(S.muatRujukan)S.muatRujukan();const k=(S.kat&&S.k
    <div class="pv2h"><button type="button" class="pv2x" data-tutup aria-label="Tutup">×</button><div class="pv2r1"><h3 id="shTitle">${esc(k?k.nama:q?q.nama:b?b.nama:id)} <span>· ${esc(id)}</span></h3>${q?ksPill(q.status):ksPillId(id)}${ksBendera(id)}</div>
     <div class="v5xs">${k&&k.varian?esc(k.varian)+' · ':''}${k&&k.pencipta?esc(k.pencipta)+' · ':''}${q?(ksBaru(S.ks)?`${v5n(q.n)} posisi langsung · ${q.hari_beli} hari beli (ON ${q.hari_on??'–'} · OFF ${q.hari_off??'–'})`:`Lejar Penuh ${v5n(q.n)} posisi · ${q.hari_beli} hari beli`):''}</div>
     ${q?`<div class="pv2r2"><div><div class="pv2big mo ${cls(q.jangkaan)}">${v5sg(q.jangkaan)}%</div><div class="v5xs">jangkaan setiap posisi</div></div><div>${g4k?'<span class="cn" style="margin:0">✕ G4 gagal kekal</span><div class="v5xs" style="margin-top:4px">akan jadi GAGAL bila G1 lulus</div>':`<span class="${q.status==='TERBUKTI'?'cp':'cm'}" style="margin:0">${[...q.gate].filter(c=>c==='1').length}/6 syarat lulus</span>`}</div></div>`:''}
-    <div class="pv2tabs" role="tablist">${tabs.map(([kk,t])=>`<button type="button" role="tab" data-kdt="${kk}" aria-selected="${kk===tb}">${t}${kk==='posisi'?` · ${v5n(posRows('gab').filter(x=>x.kaedah===id&&!x.keluar&&!x.tidak_dibeli).length)}`:''}</button>`).join('')}</div></div>
+    <div class="pv2tabs" role="tablist">${tabs.map(([kk,t])=>`<button type="button" role="tab" data-kdt="${kk}" aria-selected="${kk===tb}">${t}${kk==='posisi'?` · ${v5n(posRows('semua').filter(x=>x.kaedah===id&&!x.keluar&&!x.tidak_dibeli).length)}`:''}</button>`).join('')}</div></div>
    <section data-kds="ringkasan" ${tb==='ringkasan'?'':'hidden'}>${ringkasan}</section>
    <section data-kds="peraturan" ${tb==='peraturan'?'':'hidden'}>${peraturan}</section>
    <section data-kds="hadapan" ${tb==='hadapan'?'':'hidden'}>${hadapan}</section>
@@ -4848,10 +4850,10 @@ function posColsP(p,akaun){const sh={k:'saham',t:'Saham',tip:'saham',l:1,frz:1,f
 
 /* rangka semasa memuat: ganti panel "Memuatkan…" supaya tiada kelipan "Belum ada posisi" */
 const ptSiapSatu=k=>!!(S[k+'Siap']&&!S[k+'Tunggu']);
-const ptSiap=a=>!!(S.tanpaDb||(a==='m'?ptSiapSatu('ptm'):(a==='c'||a==='cm'||a==='cn')?ptSiapSatu('ptc'):ptSiapSatu('ptm')&&ptSiapSatu('ptc')));
+const ptSiap=a=>!!(S.tanpaDb||(a==='f'?ptSiapSatu('ptf'):a==='m'?ptSiapSatu('ptm'):(a==='c'||a==='cm'||a==='cn')?ptSiapSatu('ptc'):ptSiapSatu('ptm')&&ptSiapSatu('ptc')));
 /* "Memuatkan" tanpa nombor tidak boleh dibezakan daripada tergantung; dengan "bahagian 9/22"
    ia memberitahu tolakan db sedang berjalan DAN di mana ia berhenti jika ia berhenti. */
-const ptTunggu=a=>{const t=a==='m'?S.ptmTunggu:S.ptcTunggu;return t?` (bahagian ${t.ada}/${t.perlu} tiba · tolakan db sedang berjalan)`:'';};
+const ptTunggu=a=>{const t=a==='f'?S.ptfTunggu:a==='m'?S.ptmTunggu:S.ptcTunggu;return t?` (bahagian ${t.ada}/${t.perlu} tiba · tolakan db sedang berjalan)`:'';};
 /* Panel kosong mesti MENERANGKAN dirinya. "Belum ada posisi" tanpa diagnostik tidak boleh
    dibezakan daripada langganan db yang gagal pada peranti itu sahaja, dan itulah yang menyekat
    pembaikan selama sehari pada 3 Nov 2026. */
@@ -4861,7 +4863,7 @@ const diagDok=k=>{const d=S[k+'Diag'],e=S.dbErr||[];
     +(d?`<br>${esc(String(d))}`:'')
     +(e.length?`<br><b class="neg">Langganan gagal:</b> ${esc(e.join(' | '))}`:'')
     +`</div>`;};
-const dbDiag=a=>diagDok(a==='m'?'ptm':'ptc');
+const dbDiag=a=>diagDok(a==='f'?'ptf':a==='m'?'ptm':'ptc');
 /* `nota` = baris kemajuan yang kekal KELIHATAN di atas rangka. Tanpa ia, rangka berkilau
    selama-lamanya dan tidak membezakan "sedang memuat" daripada "tolakan db terhenti pada
    bahagian 21 daripada 22" - dan rangka itulah sebab teks kemajuan tidak pernah dilihat. */
@@ -5308,7 +5310,7 @@ document.addEventListener('click',e=>{
   const sq=e.target.closest('[data-sbq]');if(sq){const f=S.sbf||(S.sbf={v:'lulus',q:'',shown:AWAL});Object.assign(f,{v:'semua',q:sq.dataset.sbq||'',shown:AWAL});
     renderAll();const qi=$('#sbQ');if(qi&&!pnavKe(qi))qi.closest('.panel').scrollIntoView({block:'start'});return;}
   const l=e.target.closest('[data-lihat]');
-  if(l){const id=l.dataset.lihat;if(l.dataset.akaun)S.akaun=l.dataset.akaun;S.posF=false;const a=S.akaun,st=S['pf_pos'+a]||(S['pf_pos'+a]={k:'',sk:'',ind:'',q:'',shown:AWAL});Object.assign(st,{k:id,sk:'',ind:'',q:'',shown:AWAL});S.pos.st='semua';tutupSheet();S.tab='posisi';save();renderNav();renderAll();pnavKe($('#v-pos table[data-st]'));window.scrollTo({top:0});return;}
+  if(l){const id=l.dataset.lihat;if(l.dataset.akaun)S.akaun=l.dataset.akaun;const a=S.akaun,st=S['pf_pos'+a]||(S['pf_pos'+a]={k:'',sk:'',ind:'',q:'',shown:AWAL});Object.assign(st,{k:id,sk:'',ind:'',q:'',shown:AWAL});S.pos.st='semua';tutupSheet();S.tab='posisi';save();renderNav();renderAll();pnavKe($('#v-pos table[data-st]'));window.scrollTo({top:0});return;}
   if(ketikLp(e))return;
   const t=e.target.closest('[data-kd],[data-hk],[data-pos],[data-wl]');if(!t)return;
   if(skrinKecil()&&t.matches('.tw-grd tr')&&!e.target.closest('.mbtn-b')){const k=t.dataset.pos!=null?'p'+t.dataset.pos:'w'+t.dataset.wl;
@@ -5701,7 +5703,7 @@ function v5Akaun(src){const ex=src.filter(r=>r.keluar&&r.untung_akhir_pct!=null)
 const pvU=r=>r.keluar?r.untung_akhir_pct:r.untung_pct;
 const pvBB=t=>String(t||'').slice(5).replace('-','')|0;  /* YYYY-MM-DD -> MMDD (format siri posisi/lorong2) */
 const pvTk=b=>{const m=Math.floor(b/100),d=b%100;return m&&d?d+' '+BLN[m-1]:'';};
-function pvSenarai(r){const L=posRows('gab').filter(x=>x.akaun===r.akaun&&!x.keluar&&!x.tidak_dibeli).sort((a,b)=>(pvU(b)??-1e9)-(pvU(a)??-1e9));
+function pvSenarai(r){const L=posRows('semua').filter(x=>x.akaun===r.akaun&&!x.keluar&&!x.tidak_dibeli).sort((a,b)=>(pvU(b)??-1e9)-(pvU(a)??-1e9));
   const i=L.findIndex(x=>x._p===r._p);return {L,i};}
 function pvLorong(r){const out=[],u=nomb(r.harga_terkini);
   const ln=(t,sub,j,lab)=>`<div class="pv2ln"><div><b>${t}</b> <span class="v5xs">${sub}</span></div><span class="mo ${j==null?'mut':j<-10?'pos':j<-3?'amb':'neg'}" style="font-weight:700">${lab}</span><div class="v5bar" style="grid-column:1/-1;height:8px"><i style="width:${j==null?0:Math.max(3,Math.min(1,Math.abs(j)/30)*100)}%;background:${j==null?'#3A414C':j<-10?V5G.pos:j<-3?'linear-gradient(90deg,#FFD166,#FFB020)':V5G.neg}"></i></div></div>`;
@@ -5761,7 +5763,7 @@ function pvCarta(el,r){if(!el)return;const A=l2Map()&&l2Map().get(l2Key(r));if(!
     tx[0].textContent=`${pvTk(b[0])}${i>=ib?' · hari ke-'+(i-ib+1):' · sebelum beli'}`;tx[1].textContent=`Tutup ${fx(b[1],2)}${b[2]!=null&&b[4]!=='lepas'?' · paras '+fx(b[2],2):''}`;
     const u=hb?(b[1]/hb-1)*100:null;tx[2].textContent=i>=ib&&u!=null?v5sg(u)+'% sejak beli':'';tx[2].setAttribute('fill',u>=0?'#1EE3B4':'#FF8C9C');};
   svg.addEventListener('pointermove',e=>papar(e.clientX));svg.addEventListener('pointerdown',e=>papar(e.clientX));svg.addEventListener('pointerleave',()=>{gx.style.display='none';});}
-function pvSama(r){const L=posRows('gab').filter(x=>x.saham===r.saham&&x.akaun===r.akaun&&!x.tutup_semua&&!x.tidak_dibeli&&x._p!==r._p).sort((a,b)=>(pvU(b)??0)-(pvU(a)??0));
+function pvSama(r){const L=posRows('semua').filter(x=>x.saham===r.saham&&x.akaun===r.akaun&&!x.tutup_semua&&!x.tidak_dibeli&&x._p!==r._p).sort((a,b)=>(pvU(b)??0)-(pvU(a)??0));
   if(!L.length)return '';const mx=Math.max(1,...L.map(x=>Math.abs(pvU(x)||0)));
   return v5Card('c12',`${esc(r.saham)} dalam kaedah lain`,`${L.length} posisi lain · ketik untuk tukar`,L.slice(0,12).map(x=>{const u=pvU(x);return `<div class="pv2sib" data-pos="${esc(x._p)}" tabindex="0"><span class="v5chip" style="text-align:center">${esc(x.kaedah)}</span><div style="min-width:0"><div class="v5bar" style="height:7px"><i style="width:${Math.abs(u||0)/mx*100}%;background:${(u||0)>=0?V5G.pos:V5G.neg}"></i></div><div class="v5xs" style="margin-top:3px">beli ${esc(tkO(x.tarikh_beli))}${x.keluar?' · lorong 2 sahaja':''}</div></div><span class="mo ${cls(u)}" style="text-align:right;font-weight:700">${v5sg(u)}%</span>${v5j1(x)?'<span class="pill p-exit">Jual buka</span>':'<span class="pill p-mute">Pegang</span>'}</div>`;}).join(''));}
 function pvKaedah(r){const k=ksRow(r.kaedah),u=pvU(r);if(!k)return v5Card('c12','Kaedah '+esc(r.kaedah),'',`<div class="v5xs">${esc(katNama(r.kaedah)||'')} · kad skor belum dimuat.</div>`);
@@ -5785,7 +5787,7 @@ function pvMasa(r){const E=[],A=l2Map()&&l2Map().get(l2Key(r));
   E.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
   return v5Card('c12','Garis masa','isyarat hingga hari ini',E.map(([d,b,t])=>`<div class="v5li" style="cursor:default;grid-template-columns:auto 1fr"><span class="v5bdg ${b}" style="font-size:.72rem">${esc(tkO(d))}</span><span class="v5sm">${t}</span></div>`).join(''))
     +`<div class="v5c c12" style="margin-bottom:12px"><div class="v5h"><h3>Nombor mentah</h3></div>${pdNombor(r,r.keluar?hariAntara(r.tarikh_beli,r.tarikh_keluar):r.hari)}</div>`;}
-function openPos(id){const r=posRows('gab').find(x=>x._p===id);if(!r)return;
+function openPos(id){const r=posRows('semua').find(x=>x._p===id);if(!r)return;
   const u=pvU(r),hr=r.keluar?hariAntara(r.tarikh_beli,r.tarikh_keluar):r.hari,V=pdVerdikt(r),{L,i}=pvSenarai(r),par=r.keluar_henti?null:parasL(r,'henti'),kini=nomb(r.harga_terkini);
   const jp=par&&kini?(kini/par-1)*100:null,stP=r.tutup_semua?'<span class="pill p-mute">Ditutup</span>':(v5j1(r)||v5j2(r))?'<span class="pill p-exit">↓ Jual buka</span>':r.keluar?'<span class="pill p-mute">Lorong 2 sahaja</span>':'<span class="pill p-buy">● Pegang</span>';
   const sp=spyPos(r),lw=u!=null&&sp!=null?u-sp:null,rm=rOf(r),q=riskR(r),mf=mfeOf(r),ma=maeOf(r),k=ksRow(r.kaedah),aa=typeof trAA==='function'&&trAA(r.saham);
@@ -7027,7 +7029,7 @@ function renderRobot(){const el=$('#v-robot'),d=S.rk;
   if(el.dataset.rk===String(d.dibina)&&el.querySelector('.rk-akar'))return;
   if(!window.RobotKerja){el.innerHTML='<div class="panel empty">Enjin robot tidak dimuat.</div>';return;}
   el.dataset.rk=String(d.dibina);window.RobotKerja.pasang(el,d);}
-const R={utama:renderUtama,keputusan:renderKeputusan,ringkasan:butiran431(renderRingkasan),papan:butiran431(renderPapan),banding:butiran431(renderBanding),watch:renderWatch,pos:renderPos,'pr-m':()=>renderPrestasi('m'),'pr-cm':()=>renderPrestasi('cm'),'pr-cn':()=>renderPrestasi('cn'),'pr-gab':()=>renderPrestasi('gab'),kaedah:renderKaedah,autotune:renderAutotune,analisis:renderAnalisis,kaedahn:renderKaedahN,setupf:renderSetupF,sektor:renderSektor,robot:renderRobot};
+const R={utama:renderUtama,keputusan:renderKeputusan,ringkasan:butiran431(renderRingkasan),papan:butiran431(renderPapan),banding:butiran431(renderBanding),watch:renderWatch,pos:renderPos,'pr-m':()=>renderPrestasi('m'),'pr-cm':()=>renderPrestasi('cm'),'pr-cn':()=>renderPrestasi('cn'),'pr-f':()=>renderPrestasi('f'),'pr-gab':()=>renderPrestasi('gab'),kaedah:renderKaedah,autotune:renderAutotune,analisis:renderAnalisis,kaedahn:renderKaedahN,setupf:renderSetupF,sektor:renderSektor,robot:renderRobot};
 function renderAll(){try{sorotLepasLukis();}catch(e){}try{kdSegar();}catch(e){}try{v5RenderRel();}catch(e){}const vid=viewId();const el=document.getElementById(vid);el.classList.toggle('pnav',pnavBoleh(vid));
   const sx={},sy={};el.querySelectorAll('table[data-st]').forEach(t=>{sx[t.dataset.st]=t.parentElement.scrollLeft;sy[t.dataset.st]=t.parentElement.scrollTop;});
   try{R[vid.slice(2)]();}catch(err){el.innerHTML=`<div class="panel empty" style="text-align:left"><b class="neg">Ralat memapar tab ini.</b><br>${esc(err&&err.message||err)}<br><span class="mut">${esc(String(err&&err.stack||'').split('\n').slice(0,3).join(' | '))}</span></div>`;return;}
@@ -7367,7 +7369,7 @@ const PNAV_MIN=2,PNAV_TELEFON=[],PNAV_ADA={};
 /* tajuk kumpulan rel (desktop): [tajuk, kunci panel pertama kumpulan] ('' = panel pertama); kunci tiada = tajuk tidak dipapar */
 /* bahagian lalai jika belum dipilih (selainnya item pertama) */
 /* v158: Posisi dan Akaun dibuka pada Gambaran (jubin KPI + graf v5.1), seperti Hari ini */
-const PNAV_LALAI={'v-pos':'__g','v-analisis':'kedudukan kaedah','v-utama':'__g','v-pr-cm':'__g','v-pr-cn':'__g','v-pr-m':'__g','v-pr-gab':'__g','v-sektor':'peta industri'};
+const PNAV_LALAI={'v-pos':'__g','v-analisis':'kedudukan kaedah','v-utama':'__g','v-pr-cm':'__g','v-pr-cn':'__g','v-pr-f':'__g','v-pr-m':'__g','v-pr-gab':'__g','v-sektor':'peta industri'};
 /* v146 (2 Nov 2026): kunci kumpulan boleh jadi AWALAN, dan boleh jadi senarai calon (calon pertama
    yang wujud dipakai). Perlu kerana tajuk panel tab Kombinasi N dijana daripada data — cth
    "Produksi: 94 kombinasi yang BELUM diimbas" — jadi kunci tepat akan putus bila nombor berubah,
@@ -7635,6 +7637,7 @@ renderNav();renderAll();
     const subPtc=n=>{if(ptcDah.has(n))return;ptcDah.add(n);
       langgan('papertrade/claude_'+n,s=>{S.ptcN[n]=s.exists?s.data():null;S.live=true;if(s.exists){subPtc(n+1);subPtc(n+2);}re('ptc','prestasi');},e=>dbErr('papertrade/claude_'+n,e));};
     subPtc(2);subPtc(3);});
+  subRingkas('ringkas_f','ptf',()=>{S.ptfSiap=true;S.live=true;re();});
   subBhg('papertrade/watchlist','watch',['watch']);
   sub('institusi/kumpulan','inst',['sektor']);
   sub('kumpulan/peta','peta',['sektor']);

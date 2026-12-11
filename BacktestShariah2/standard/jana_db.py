@@ -1505,6 +1505,19 @@ def main(argv=None):
     for kod, R, meta in (('c', [earn_sebenar(baris_db(r), r, KAL) for r in C], {k: dc[k] for k in ('dibina', 'harga_pada', 'nota', 'slot', 'batal') if k in dc}),
                          ('m', [earn_sebenar(baris_db(r), r, KAL) for r in M], {k: v for k, v in docs['papertrade/moomoo'].items() if k not in ('rows', 'medan_digugurkan')})):
         pra.append(('papertrade', list(ringkas_pt(R, f'ringkas_{kod}', meta))))
+    # papertrade/ringkas_f (v195, 11 Dis 2026): Papertrade F (Top 100 "Setiap minggu") dalam bentuk baris yang sama dengan C,
+    # daripada jejak_f3/posisi.csv (standard/posisi_f3.py, jejak_f.yml). Tiada fail -> tiada dokumen (halaman: menunggu).
+    pf = os.path.join(BS2, 'jejak_f3', 'posisi.csv')
+    if os.path.exists(pf):
+        RF = [earn_sebenar(baris_db(r), r, KAL) for r in baca_csv(pf)]
+        hh = baca_csv(os.path.join(BS2, 'jejak_f3', 'hari.csv'))   # sesi terakhir yang diproses = harga tutup terkini lejar
+        hf = max((r.get('tarikh') or '' for r in hh), default='')
+        hf = f'{hf[:4]}-{hf[4:6]}-{hf[6:8]}' if len(hf) == 8 else hf
+        pra.append(('papertrade', list(ringkas_pt(RF, 'ringkas_f', dict(
+            dibina=dibina, harga_pada=f'{hf} tutup' if hf else '',
+            nota='Papertrade F: Top 100 setup "Setiap minggu" (CS23), maya, 1 unit; beli harga buka sesi selepas isyarat; '
+                 'lorong 1 = cara B (stop 4×ATR14, pegang >= 20 sesi, jual selepas tutup bawah purata 20 hari); '
+                 'lorong 2 = pegang lebih lama. Sumber jejak_f3/lejar.csv (cs_hadapan25.py).')))))
     garis, mfe = garis_harga(M, C, a.stor)
     docs['prestasi/garis'] = dict(garis, dibina=dibina, harga_hingga=f'{S} tutup',
                                   definisi='rows: {s: saham, c: tutup sejajar dengan tarikh (null = tiada bar)} bagi saham yang masih ada '
