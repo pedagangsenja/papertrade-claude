@@ -2,7 +2,7 @@
 
 Dibina semula daripada Lejar Penuh oleh `standard/portfolio_slot.py`; kajian `kajian/KAJIAN_PORTFOLIO.md`. Tiada order, tiada wang sebenar. Jangan ubah secara manual.
 
-> **Status keputusan (kad skor, harga 2026-12-09):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 147 · GAGAL 82 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-09):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 129 · GAGAL 100 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
 Tempoh: 2026-10-16 hingga 2026-12-10 (39 sesi). SPY dalam tempoh sama: -9.02% (rujukan sahaja; penanda aras yang sah ialah SPUS: `laporan/BANDING_SPUS.md`).
 
@@ -12,7 +12,7 @@ Tempoh: 2026-10-16 hingga 2026-12-10 (39 sesi). SPY dalam tempoh sama: -9.02% (r
 | RAWAK_10 — Rawak (kawalan) | -8.00 | -12.30 | 10 | 9 | 0 | -20.05 |
 | GABUNGAN_10 — Gabungan kaedah beku | -5.42 | -9.08 | 7 | 42 | 12 | -2.03 |
 | TOP1_10 — Kaedah #1 sahaja | +0.22 | -7.29 | 10 | 58 | 0 | -1.89 |
-| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -8.22 | -16.96 | 10 | 11 | 9 | -13.56 |
+| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -8.19 | -16.96 | 10 | 11 | 9 | -13.56 |
 | RISIKO_10 — RS pasaran tertinggi, saiz berskala risiko | -1.60 | -6.35 | 10 | 9 | 11 | -14.30 |
 
 ## RS_10 — posisi dipegang
@@ -37,7 +37,7 @@ Tempoh: 2026-10-16 hingga 2026-12-10 (39 sesi). SPY dalam tempoh sama: -9.02% (r
 | BRZE | M82 |  | 2026-10-16 | 30.65 | 46.53 | +51.81 |
 | RXO | M153 |  | 2026-10-16 | 29.09 | 28.99 | -0.34 |
 | TTC | M27 |  | 2026-10-16 | 101.46 | 101.71 | +0.25 |
-| EXTR | M105 | 56 | 2026-10-29 | 24.58 | 28.67 | +16.64 |
+| EXTR | M105 |  | 2026-10-29 | 24.58 | 28.67 | +16.64 |
 | GMED | M158 | 71 | 2026-11-06 | 74.10 | 73.57 | -0.72 |
 | TGLS | M148 | 21 | 2026-11-06 | 44.33 | 55.66 | +25.56 |
 | TXO | M01 | 27 | 2026-11-06 | 12.45 | 12.60 | +1.23 |
@@ -62,7 +62,7 @@ Tempoh: 2026-10-16 hingga 2026-12-10 (39 sesi). SPY dalam tempoh sama: -9.02% (r
 | Saham | Kaedah | RS | Beli | Harga beli | Terkini | Untung % |
 |---|---|---|---|---|---|---|
 | KIDS | M70 |  | 2026-10-28 | 24.94 | 31.64 | +26.86 |
-| CLMB | M70 | 70 | 2026-10-29 | 36.13 | 43.14 | +19.40 |
+| CLMB | M70 |  | 2026-10-29 | 36.13 | 43.14 | +19.40 |
 | CP | M70 | 58 | 2026-11-02 | 89.59 | 92.57 | +3.33 |
 | LIVN | M70 | 78 | 2026-11-03 | 80.40 | 97.47 | +21.23 |
 | AXGN | M70 | 92 | 2026-11-09 | 50.92 | 61.00 | +19.80 |
@@ -85,7 +85,7 @@ Tempoh: 2026-10-16 hingga 2026-12-10 (39 sesi). SPY dalam tempoh sama: -9.02% (r
 | DHT | M11 | 88 | 2026-11-23 | 20.45 | 22.57 | +10.37 |
 | TGLS | M11 | 67 | 2026-11-23 | 48.10 | 55.66 | +15.72 |
 | APG | M111 | 73 | 2026-11-24 | 45.06 | 43.15 | -4.24 |
-| USNA | M111 | 23 | 2026-12-08 | 19.02 | 17.36 | -8.73 |
+| USNA | M111 | 23 | 2026-12-08 | 19.02 | 17.42 | -8.41 |
 
 ## RISIKO_10 — posisi dipegang
 
@@ -108,7 +108,7 @@ Tempoh: 2026-10-16 hingga 2026-12-10 (39 sesi). SPY dalam tempoh sama: -9.02% (r
 |---|---|---|---|---|
 | GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 35 | -5.42 | -8.20 |
 | TOP1_10 | M70 (10, kaedah) | 35 | +0.22 | -8.20 |
-| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 35 | -8.22 | -8.20 |
+| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 35 | -8.19 | -8.20 |
 
 Penilaian adil memerlukan sekurang-kurangnya 6–12 bulan (KAJIAN_PORTFOLIO.md). Kelebihan yang dicari: RS_10 mengatasi RAWAK_10 dan SPY dengan MDD yang setanding; GABUNGAN_10 mengatasi TOP1_10, RAWAK_KAEDAH_10 dan SPY.
 
@@ -118,13 +118,13 @@ RISIKO_10 dipasangkan dengan RS_10: susunan calon SAMA, hanya saiz berbeza (risi
 
 ### Jalur kawalan rawak (20 cabutan, sesi 2026-12-10)
 
-Jalur: min 0.8982 | p10 0.9090 | median 0.9583 | p90 1.0178 | maks 1.1531
+Jalur: min 0.8973 | p10 0.9084 | median 0.9583 | p90 1.0178 | maks 1.1496
 
 | Lorong | Ekuiti | Persentil dalam jalur | Di luar jalur? |
 |---|---|---|---|
-| GABUNGAN_10 | 0.9458 | 35 | tidak |
+| GABUNGAN_10 | 0.9458 | 40 | tidak |
 | RAWAK_10 | 0.9200 | 20 | tidak |
-| RAWAK_KAEDAH_10 | 0.9178 | 15 | tidak |
+| RAWAK_KAEDAH_10 | 0.9181 | 15 | tidak |
 | RISIKO_10 | 0.9840 | 75 | tidak |
 | RS_10 | 0.9097 | 15 | tidak |
 | TOP1_10 | 1.0022 | 85 | tidak |
