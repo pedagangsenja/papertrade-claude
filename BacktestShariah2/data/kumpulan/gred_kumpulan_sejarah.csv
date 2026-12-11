@@ -7889,3 +7889,34 @@ tarikh,jenis,nama,sektor,n,skor,gred,w_rs_positif,w_rs_naik,w_trend,m1m_med,pct_
 2026-12-09,Sektor,Energy,Energy,188,27.3,D,0,1,0,1.16,39.9,2026-12-10 17:17 MYT
 2026-12-09,Sektor,Real Estate,Real Estate,83,18.2,E,0,1,0,-4.52,33.7,2026-12-10 17:17 MYT
 2026-12-09,Sektor,Basic Materials,Basic Materials,180,9.1,E,0,0,0,-7.69,25.6,2026-12-10 17:17 MYT
+2026-12-10,Industri,Shell Companies,Financial Services,306,100.0,A,1,1,1,0.49,10.1,2026-12-11 09:55 MYT
+2026-12-10,Industri,Department Stores,Consumer Cyclical,5,95.0,A,1,1,1,0.47,20.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Insurance - Property & Casualty,Financial Services,44,90.0,A,1,0,1,-1.55,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Staffing & Employment Services,Industrials,15,85.0,A,1,0,0,5.57,6.7,2026-12-11 09:55 MYT
+2026-12-10,Industri,Conglomerates,Industrials,18,80.0,B,0,0,0,10.52,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,REIT - Retail,Real Estate,6,75.0,B,0,1,0,-2.14,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,REIT - Diversified,Real Estate,4,70.0,B,0,0,0,2.19,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Aerospace & Defense,Industrials,65,65.0,B,0,0,0,1.55,1.5,2026-12-11 09:55 MYT
+2026-12-10,Industri,Insurance - Diversified,Financial Services,11,60.0,C,1,0,0,-3.15,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Real Estate Services,Real Estate,28,55.0,C,0,1,0,-4.35,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Asset Management,Financial Services,99,50.0,C,0,0,0,-0.65,3.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Farm Products,Consumer Defensive,17,45.0,C,0,1,0,-4.87,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,REIT - Specialty,Real Estate,3,40.0,D,0,0,0,-2.4,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Health Information Services,Healthcare,25,35.0,D,0,1,0,-18.94,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Credit Services,Financial Services,42,30.0,D,0,0,0,-3.64,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Banks - Regional,Financial Services,339,25.0,D,0,0,0,-4.48,3.5,2026-12-11 09:55 MYT
+2026-12-10,Industri,Insurance - Life,Financial Services,20,20.0,E,0,0,0,-5.23,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,REIT - Mortgage,Real Estate,13,15.0,E,0,0,0,-10.97,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,REIT - Office,Real Estate,6,10.0,E,0,0,0,-25.03,0.0,2026-12-11 09:55 MYT
+2026-12-10,Industri,Trucking,Industrials,14,5.0,E,0,0,0,-45.56,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Financial Services,Financial Services,992,100.0,A,0,0,0,0.3,4.6,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Industrials,Industrials,480,90.9,A,0,0,0,3.56,0.4,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Consumer Cyclical,Consumer Cyclical,349,81.8,A,0,0,0,0.47,0.3,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Basic Materials,Basic Materials,181,40.9,C,0,0,0,,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Communication Services,Communication Services,156,40.9,C,0,1,0,,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Consumer Defensive,Consumer Defensive,158,40.9,C,0,1,0,-4.87,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Energy,Energy,188,40.9,C,0,1,0,,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Healthcare,Healthcare,541,40.9,C,0,1,0,-18.94,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Real Estate,Real Estate,82,40.9,C,0,0,0,-3.47,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Technology,Technology,489,40.9,C,0,1,0,,0.0,2026-12-11 09:55 MYT
+2026-12-10,Sektor,Utilities,Utilities,85,40.9,C,0,1,0,,0.0,2026-12-11 09:55 MYT
