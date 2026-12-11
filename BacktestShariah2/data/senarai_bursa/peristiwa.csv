@@ -13412,3 +13412,27 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-10,DRTU,tambah,WisdomTree Unconstrained Defined Outcome Fund,NASDAQ,1,0
 2026-12-10,DRTW,tambah,WisdomTree U.S. Core Defined Outcome Fund,NASDAQ,1,0
 2026-12-10,HWHY,tambah,Hotchkis & Wiley High Yield Fund,NASDAQ,1,0
+2026-12-11,BITH,tambah,3x Bitcoin ETF,Cboe BZX,1,0
+2026-12-11,CAV,tambah,VanEck California 0-5 Year Muni Ladder ETF,Cboe BZX,1,0
+2026-12-11,CWEM,tambah,Causeway Emerging Markets Equity ETF,NYSE Arca,1,0
+2026-12-11,CWIE,tambah,Causeway International Equity ETF,NYSE Arca,1,0
+2026-12-11,DWTS,tambah,"Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",NYSE Arca,1,0
+2026-12-11,ETHK,tambah,3x Ether ETF,Cboe BZX,1,0
+2026-12-11,GLDU,tambah,3x Gold ETF,Cboe BZX,1,0
+2026-12-11,GVAI,tambah,Goodvision AI Holding Limited - Class A Ordinary shares,NASDAQ,0,1
+2026-12-11,NATX,tambah,3x Natural Gas ETF,Cboe BZX,1,0
+2026-12-11,NYV,tambah,VanEck New York 0-5 Year Muni Ladder ETF,Cboe BZX,1,0
+2026-12-11,OILY,tambah,3x Crude Oil ETF,Cboe BZX,1,0
+2026-12-11,PREI,tambah,PGIM US Real Estate ETF,Cboe BZX,1,0
+2026-12-11,SLVK,tambah,3x Silver ETF,Cboe BZX,1,0
+2026-12-11,UWTU,tambah,"Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",NYSE Arca,1,0
+2026-12-11,VUSM,tambah,Vanguard U.S. Small-Mid Cap Active ETF,NYSE Arca,1,0
+2026-12-11,ALIS,buang,Calisa Acquisition Corp - Ordinary shares,NASDAQ,0,0
+2026-12-11,ALISR,buang,Calisa Acquisition Corp - Right,NASDAQ,0,0
+2026-12-11,ALISU,buang,Calisa Acquisition Corp - Units,NASDAQ,0,0
+2026-12-11,BURU,buang,"Nuburu, Inc. Common Stock",NYSE American,0,1
+2026-12-11,DSX.W,buang,Diana Shipping inc. Warrants,NYSE,0,0
+2026-12-11,GBHI,buang,Gabelli High Income ETF,NYSE Arca,1,0
+2026-12-11,INV,buang,"Innventure, Inc. - Common Stock",NASDAQ,0,1
+2026-12-11,REFR,buang,Research Frontiers Incorporated - Common Stock,NASDAQ,0,1
+2026-12-11,RYET,tukar_nama,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,NASDAQ,0,1
