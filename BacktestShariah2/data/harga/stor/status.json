@@ -1,9 +1,9 @@
 {
- "dikemaskini": "2026-12-11 02:33 UTC",
+ "dikemaskini": "2026-12-11 04:22 UTC",
  "bar_terakhir": 20261210,
  "laras": {
   "INSW": 1.04814,
-  "JBSS": 1.034393,
+  "JBSS": 1.017196,
   "PBR": 1.025591,
   "SUPN": 0.866171
  },
@@ -35,7 +35,7 @@
  "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 11,
+  "ditampal": 10,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
