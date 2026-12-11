@@ -2486,7 +2486,10 @@ const AKN={c:'Papertrade C',cm:'Papertrade C · Mxx',cn:'Papertrade C · Nxx',m:
 /* keluarga kaedah daripada awalan ID. GBxx ialah kesatuan masuk Nxx tetapi awalannya sendiri, jadi ia
    dikumpul dengan Mxx supaya tiada posisi hilang daripada kedua-dua paparan. */
 const kelN=k=>/^N\d/.test(String(k||''));
-const SUBS={backtest:[['keputusan','Keputusan'],['butiran','Butiran']],prestasi:AKAUN,posisi:AKAUN};
+/* v194 (11 Dis 2026, permintaan pengguna): Posisi mendapat tab Papertrade F di sebelah C · N. Ia BUKAN akaun C/M:
+   S.posF berasingan daripada S.akaun supaya tab Akaun dan prSrc/posRows tidak pernah menerima kunci 'f'. */
+const AKAUN_POS=[AKAUN[0],AKAUN[1],['f','Papertrade F'],AKAUN[2]];
+const SUBS={backtest:[['keputusan','Keputusan'],['butiran','Butiran']],prestasi:AKAUN,posisi:AKAUN_POS};
 /* skrin telefon (≤ 760px) semasa halaman dibuka: jadual bermula dengan lebih sedikit baris */
 const TELEFON=(()=>{try{return matchMedia('(max-width:760px)').matches;}catch(e){return false;}})();
 const S={akhir:{posisi:'posisi',rujukan:'kaedah'},set:'431',tab:'utama',akaun:'cm',sub:{backtest:'keputusan'},docs:{},meta:null,live:false,
@@ -2494,7 +2497,7 @@ const S={akhir:{posisi:'posisi',rujukan:'kaedah'},set:'431',tab:'utama',akaun:'c
   ptm:null,ptmPeta:null,ptc:null,ptcN:{},mae:null,prf:null,watch:null,sektor:null,hst:null,sf:null,wf:{k:'',sk:'',ind:'',q:'',shown:TELEFON?10:25},kat:null,kf:{kel:'semua',q:'',shown:TELEFON?10:25},at:{},af:{lbl:'',q:'',eq:'oos',v:'sar',lane:''},kp:{lihat:'pingat',gaya:false,q:'',langkah:null,shown:TELEFON?10:1e9},b4:'papan',
   pos:{st:'pegang'},lajur:{},anl:null,af2:{lihat:'swing',q:'',shown:TELEFON?10:25},sff:{lihat:'solid',asal:'semua',q:'',shown:TELEFON?10:25},kn:null,knf:{paksi:'semua',q:'',shown:TELEFON?10:25},knu:{pra:'semua',q:'',shown:TELEFON?10:25},knp:{keluar:'semua',q:'',shown:TELEFON?10:25}};
 try{const t=localStorage.getItem('pbs3_tab');if(MAIN.includes(t))S.tab=t;
-  const ak=JSON.parse(localStorage.getItem('pbs4_akhir')||'null');if(ak&&typeof ak==='object')Object.keys(KUMP).forEach(g=>{if(KUMP[g].some(x=>x[0]===ak[g]))S.akhir[g]=ak[g];});const a=localStorage.getItem('pbs3_akaun');if(AKAUN.some(x=>x[0]===a))S.akaun=a;else if(a==='c')S.akaun='cm';
+  const ak=JSON.parse(localStorage.getItem('pbs4_akhir')||'null');if(ak&&typeof ak==='object')Object.keys(KUMP).forEach(g=>{if(KUMP[g].some(x=>x[0]===ak[g]))S.akhir[g]=ak[g];});const a=localStorage.getItem('pbs3_akaun');if(AKAUN.some(x=>x[0]===a))S.akaun=a;else if(a==='c')S.akaun='cm';S.posF=localStorage.getItem('pbs3_posf')==='1';
   const s=localStorage.getItem('pbs_set');if(SETSEG.includes(s))S.set=s;const b4=localStorage.getItem('pbs2_b4');if(['papan','ringkasan','banding'].includes(b4))S.b4=b4;
   const sb=JSON.parse(localStorage.getItem('pbs2_sub')||'null');if(sb&&SUBS.backtest.some(x=>x[0]===sb.backtest))S.sub.backtest=sb.backtest;
   const lj=JSON.parse(localStorage.getItem('pbs3_lajur')||'null');if(lj&&typeof lj==='object')S.lajur=lj;}catch(e){}
@@ -2568,15 +2571,15 @@ function renderNav(){
   document.querySelectorAll('#mainTabs button[data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===atas));
   const kg=$('#kumpSeg'),kl=KUMP[atas];kg.hidden=!kl;kg.innerHTML=kl?kl.map(([v,t])=>`<button type="button" role="tab" data-k="${v}" aria-selected="${S.tab===v}">${t}</button>`).join(''):'';
   const subs=SUBS[S.tab];const seg=$('#subSeg');
-  seg.hidden=!subs;seg.innerHTML=subs?subs.map(([v,t])=>`<button type="button" role="tab" data-sub="${v}" aria-selected="${(S.tab==='prestasi'||S.tab==='posisi'?S.akaun:S.sub[S.tab])===v}">${t}</button>`).join(''):'';
+  seg.hidden=!subs;seg.innerHTML=subs?subs.map(([v,t])=>`<button type="button" role="tab" data-sub="${v}" aria-selected="${(S.tab==='posisi'&&S.posF?'f':S.tab==='prestasi'||S.tab==='posisi'?S.akaun:S.sub[S.tab])===v}">${t}</button>`).join(''):'';
   const showSet=S.tab==='backtest'&&S.sub.backtest==='butiran';$('#setSeg').hidden=!showSet;$('#setLbl').hidden=!showSet;
   $('#setSeg').innerHTML=SETSEG.map(s=>`<button type="button" data-set="${s}" aria-pressed="${s===S.set}"${s==='2000'?' style="margin-left:6px;box-shadow:inset 1px 0 0 var(--line-2)"':''}>${s==='2000'?'2000 AS':s}</button>`).join('');
   const vid=viewId();document.querySelectorAll('section.view').forEach(v=>v.hidden=v.id!==vid);
 }
-function save(){try{localStorage.setItem('pbs4_akhir',JSON.stringify(S.akhir));localStorage.setItem('pbs3_tab',S.tab);localStorage.setItem('pbs3_akaun',S.akaun);localStorage.setItem('pbs2_sub',JSON.stringify(S.sub));localStorage.setItem('pbs_set',S.set);localStorage.setItem('pbs2_b4',S.b4);}catch(e){}}
+function save(){try{localStorage.setItem('pbs4_akhir',JSON.stringify(S.akhir));localStorage.setItem('pbs3_tab',S.tab);localStorage.setItem('pbs3_akaun',S.akaun);localStorage.setItem('pbs3_posf',S.posF?'1':'0');localStorage.setItem('pbs2_sub',JSON.stringify(S.sub));localStorage.setItem('pbs_set',S.set);localStorage.setItem('pbs2_b4',S.b4);}catch(e){}}
 $('#mainTabs').onclick=e=>{const b=e.target.closest('button[data-tab]');if(!b)return;const t=b.dataset.tab;S.tab=KUMP[t]?(S.akhir[t]||KUMP[t][0][0]):t;save();renderNav();renderAll();window.scrollTo({top:0});};
 $('#kumpSeg').onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;S.tab=b.dataset.k;save();renderNav();renderAll();window.scrollTo({top:0});};
-$('#subSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(S.tab==='prestasi'||S.tab==='posisi')S.akaun=b.dataset.sub;else S.sub[S.tab]=b.dataset.sub;save();renderNav();renderAll();};
+$('#subSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(S.tab==='posisi'&&b.dataset.sub==='f')S.posF=true;else if(S.tab==='prestasi'||S.tab==='posisi'){S.akaun=b.dataset.sub;if(S.tab==='posisi')S.posF=false;}else S.sub[S.tab]=b.dataset.sub;save();renderNav();renderAll();};
 $('#setSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.set=b.dataset.set;S.f.shown=40;save();renderNav();renderAll();};
 function setLive(on,txt){S.live=on;$('#dot').classList.toggle('on',on);$('#liveTxt').textContent=txt;}
 /* Kemas kini terakhir (harian/status): masa data dashboard terakhir ditolak (dikemaskini; sebelum peralihan:
@@ -3160,6 +3163,7 @@ function posColsR(akaun){return [
   {k:'gred_keseluruhan',t:'Gred',tip:'gred_ringkas',l:1,v:r=>GORD[r.gred_keseluruhan]??null,f:grSatu},
   {k:'isyarat_keluar',t:'Keluar kaedah',tip:'isyarat_keluar',l:1,v:r=>hasilL(r,'kaedah'),f:r=>`${r.tidak_sah?'<span class="pill p-warn">Luar peraturan</span> ':''}${lorongRingkas(r)}`,c:()=>'wrap'}];}
 function renderPos(){
+  if(S.posF){$('#v-pos').innerHTML=panelF3('pf3p');f3Bind('pf3p');return;}
   const el=$('#v-pos'),a=S.akaun,ps=S.pos;const all=posRows(a);
   if(!all.length){el.innerHTML=`<div class="panel empty">${ptSiap(a)?'Belum ada posisi dalam pangkalan data.':'Memuatkan posisi…'+ptTunggu(a)}${dbDiag(a)}</div>`;return;}
   /* v156 (audit v154 #25): "Sudah keluar" dahulu = lorong kaedah keluar, jadi posisi yang lorong 2 masih buka
@@ -5304,7 +5308,7 @@ document.addEventListener('click',e=>{
   const sq=e.target.closest('[data-sbq]');if(sq){const f=S.sbf||(S.sbf={v:'lulus',q:'',shown:AWAL});Object.assign(f,{v:'semua',q:sq.dataset.sbq||'',shown:AWAL});
     renderAll();const qi=$('#sbQ');if(qi&&!pnavKe(qi))qi.closest('.panel').scrollIntoView({block:'start'});return;}
   const l=e.target.closest('[data-lihat]');
-  if(l){const id=l.dataset.lihat;if(l.dataset.akaun)S.akaun=l.dataset.akaun;const a=S.akaun,st=S['pf_pos'+a]||(S['pf_pos'+a]={k:'',sk:'',ind:'',q:'',shown:AWAL});Object.assign(st,{k:id,sk:'',ind:'',q:'',shown:AWAL});S.pos.st='semua';tutupSheet();S.tab='posisi';save();renderNav();renderAll();pnavKe($('#v-pos table[data-st]'));window.scrollTo({top:0});return;}
+  if(l){const id=l.dataset.lihat;if(l.dataset.akaun)S.akaun=l.dataset.akaun;S.posF=false;const a=S.akaun,st=S['pf_pos'+a]||(S['pf_pos'+a]={k:'',sk:'',ind:'',q:'',shown:AWAL});Object.assign(st,{k:id,sk:'',ind:'',q:'',shown:AWAL});S.pos.st='semua';tutupSheet();S.tab='posisi';save();renderNav();renderAll();pnavKe($('#v-pos table[data-st]'));window.scrollTo({top:0});return;}
   if(ketikLp(e))return;
   const t=e.target.closest('[data-kd],[data-hk],[data-pos],[data-wl]');if(!t)return;
   if(skrinKecil()&&t.matches('.tw-grd tr')&&!e.target.closest('.mbtn-b')){const k=t.dataset.pos!=null?'p'+t.dataset.pos:'w'+t.dataset.wl;
@@ -5862,7 +5866,7 @@ function kadPos(r,akaun){const u=pvU(r),j1=v5j1(r),par=r.keluar_henti?null:paras
 /* v193 (5 Dis 2026, keputusan pengguna "laporan & semakan sama seperti M dan N"): papertrade F Top 100 "Setiap minggu"
    (db papertrade/f3 = jejak_f3/ringkas.json daripada kajian/carian_setup/cs_hadapan25.py; jana_db.papertrade_f3). Maya; diukur
    dengan ujian lulus/gagal pindaan (al) (kadar tangkap lawan saham rawak hari sama), BUKAN kad skor. Medan tiada -> teks menunggu. */
-function panelF3(){const d=S.pf3;
+function panelF3(p){p=p||'f3';const d=S.pf3;
   const kepala=`<div class="panel-h"><h2>Papertrade F · Top 100 setiap minggu${d&&d.sesi?` · isyarat ${esc(tkO(d.sesi))}`:''}</h2><span class="sub">papertrade/f3 · 100 setup · maya</span></div>`;
   if(!d)return `<div class="panel">${kepala}<div class="empty">${S.pf3Siap||S.live?'Belum ditolak ke pangkalan data (papertrade/f3). Data pertama selepas larian Jejak hadapan F untuk sesi 4 Dis 2026.':'Memuatkan…'}</div></div>`;
   const o=d.semua||{},f=S.f3f||(S.f3f={v:'beli',shown:AWAL,q:''}),pc=v=>v==null?'–':fx(v*100,0)+'%',n$=(v,dp)=>v==null?'<span class="mut">–</span>':fx(v,dp??2);
@@ -5896,15 +5900,15 @@ function panelF3(){const d=S.pf3;
     lp={key:r=>r.id,line:r=>`<b>${esc(r.id)}</b><span class="mlx">#${r.kd} · ${nf(r.belian)} belian</span><span class="mlr">${pc(r.terus)}</span>`};}
   if(f.q){const q=f.q.toLowerCase();rows=rows.filter(r=>[r.s||'',...(Array.isArray(r.id)?r.id:[r.id||''])].join(' ').toLowerCase().includes(q));}
   const uj=d.ujian?d.ujian.map(x=>`<li>${esc(x.t)}: <b class="${x.lulus?'pos':'neg'}">${x.lulus?'YA':'TIDAK'}</b></li>`).join(''):'';
-  return `<div class="panel" id="pf3">${kepala}
+  return `<div class="panel" id="${p==='f3'?'pf3':p}">${kepala}
     <p class="headline"><b>${nf(B.length)}</b> saham akan dibeli maya pada harga buka sesi berikutnya · <b>${nf(d.dipegang)}</b> dagangan dipegang (${nf(d.n_pegang)} saham) · <b>${nf(d.ditutup)}</b> ditutup. Ujian lulus/gagal: <b>${nf(lk)}</b> daripada ${nf(mb)} belian lengkap 20 hari${lk>=mb?'':' — belum boleh dibaca'}.</p>
     ${lk?`<p class="sub">Semua setup (belian unik): tangkap ${banding(o.terus,o.a_terus)} · naik ≥ 5% ${banding(o.m5,o.a_m5)} · jatuh ≥ 5% ${banding(o.j5,o.a_j5)} · menang cara B ${banding(o.menang_B,o.a_menang_B)} · purata cara B ${banding(o.untung_B,o.a_untung_B,1)}</p>`:''}
     ${uj?`<ol class="utama3">${uj}</ol>`:''}
-    <div class="filters" style="margin-bottom:10px">${segH('f3V',f.v,[['beli',`Belian esok (${B.length})`],['pegang',`Dipegang (${P.length})`],['setup',`Setiap setup (${U.length})`]],'Papar')}<input type="search" id="f3Q" placeholder="Cari saham atau setup" value="${esc(f.q)}"></div>
-    ${sortTable({id:'f3t_'+f.v,rows,cols,lp,def,limit:f.shown,empty,foot:kakiLagi('f3More')})}
+    <div class="filters" style="margin-bottom:10px">${segH(p+'V',f.v,[['beli',`Belian esok (${B.length})`],['pegang',`Dipegang (${P.length})`],['setup',`Setiap setup (${U.length})`]],'Papar')}<input type="search" id="${p}Q" placeholder="Cari saham atau setup" value="${esc(f.q)}"></div>
+    ${sortTable({id:'f3t_'+f.v,rows,cols,lp,def,limit:f.shown,empty,foot:kakiLagi(p+'More')})}
     <p class="sub" style="margin-top:8px">Beli pada harga buka sesi berikutnya; stop loss 4×ATR14 dari harga beli (stop anggaran = tutup − 4×ATR14); pegang sekurang-kurangnya 20 sesi, kemudian jual selepas tutup di bawah purata 20 hari (paling lama 126 sesi). Tangkap = naik ≥ 5% minggu pertama dan naik lagi hingga minggu ke-4 tanpa jatuh 8%. Kurungan = saham rawak hari sama dipegang cara sama. Dijana jejak_f.yml selepas Lejar penuh${d.dibina?` · ditolak ${esc(d.dibina)}`:''}${d.pegang_dipotong?' · senarai dipegang dipotong (had db)':''}. Tiada order · tiada wang sebenar.</p></div>`;}
-function f3Bind(){const f=S.f3f;if(!f)return;bindSegH('f3V',v=>{f.v=v;f.shown=AWAL;});bindLagi('f3More',f);
-  const q=$('#f3Q');let t;if(q)q.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{f.q=q.value.trim();f.shown=AWAL;renderAll();const n=$('#f3Q');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length);}},220);};}
+function f3Bind(p){p=p||'f3';const f=S.f3f;if(!f)return;bindSegH(p+'V',v=>{f.v=v;f.shown=AWAL;});bindLagi(p+'More',f);
+  const q=$('#'+p+'Q');let t;if(q)q.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{f.q=q.value.trim();f.shown=AWAL;renderAll();const n=$('#'+p+'Q');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length);}},220);};}
 
 function renderUtama(){
   /* v155 (audit v154 Pilihan B): Hari ini = jawapan kaedah (kad skor, satu baris) + apa berlaku esok + apa berubah

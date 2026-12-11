@@ -1,9 +1,9 @@
 {
   "artifact": "https://claude.ai/code/artifact/12bb853e-34ef-4d6c-885d-10f46984437e",
-  "versi_artifact": "1796433591-08b5",
-  "nombor": 228,
-  "sha256": "05a55ddd126fd48f12f24a777a6deeebaedec86c607afdd1c0356a127c748d72",
-  "bait": 1034168,
-  "dikemas": "2026-12-05 01:20 UTC",
-  "nota": "v193 (5 Dis 2026): Hari ini → panel Papertrade F · Top 100 setiap minggu (db papertrade/f3: belian esok, dipegang, setiap setup, ujian lulus/gagal); atas v192 #227"
+  "versi_artifact": "1796951052-c2cc",
+  "nombor": 229,
+  "sha256": "f5c40a7b9e0aacb2de7bbb500fe01bf83374976eb069a5409f01f35cce12e363",
+  "bait": 1034816,
+  "dikemas": "2026-12-11 01:04 UTC",
+  "nota": "v194 (11 Dis 2026): Posisi → tab Papertrade F di sebelah C · N (panel papertrade/f3 sama dengan Hari ini; S.posF berasingan daripada S.akaun); atas v193 #228"
 }
