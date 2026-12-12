@@ -7,7 +7,7 @@ Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261211. Peraturan: 
 ## Hari ini
 
 - Hari diproses: 6 (mula 20261204); terlepas dan diisi lewat, atau direkod selepas pasaran sesi berikutnya dibuka (dikecualikan daripada bacaan): 0.
-- Isyarat hari ini: 342 saham daripada 95 setup. Dagangan masih dipegang (cara B): 3856.
+- Isyarat hari ini: 342 saham daripada 95 setup. Dagangan masih dipegang (cara B): 3881.
 
 ## Belian esok (isyarat hari ini; beli pada harga buka sesi berikutnya; stop loss 4×ATR14 dari harga beli)
 
@@ -337,7 +337,7 @@ Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261211. Peraturan: 
 
 | Kumpulan | Belian | Belum ditutup | Tetingkap 20 sesi lengkap | Tangkap % | Naik ≥ 5 % | Jatuh ≥ 5 % | Menang % cara B | Purata % cara B | Menang % cara 50 | Purata % cara 50 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Semua 100 setup (belian unik)** | 1527 | 1519 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
+| **Semua 100 setup (belian unik)** | 1527 | 1518 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #1 `F2212` | 44 | 44 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #2 `F2087` | 39 | 39 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #3 `F2125` | 45 | 45 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
@@ -397,7 +397,7 @@ Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261211. Peraturan: 
 | #57 `F2539` | 47 | 47 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #58 `F2324` | 50 | 50 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #59 `F2133` | 25 | 25 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
-| #60 `F2746` | 26 | 26 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
+| #60 `F2746` | 26 | 25 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #61 `F2198` | 110 | 110 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #62 `F2480` | 44 | 44 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
 | #63 `F2533` | 27 | 26 | 0 | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) | – (–) |
@@ -448,4 +448,4 @@ Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261211. Peraturan: 
 - Tangkap = naik ≥ 5 % minggu pertama DAN naik lagi hingga minggu ke-4 tanpa jatuh 8 %. Naik / Jatuh ≥ 5 % = pada tutup sesi ke-5.
 - Cara B (cara markah Top 100) = pegang sekurang-kurangnya 20 sesi, kemudian jual selepas tutup di bawah purata 20 hari (paling lama 126 sesi). Cara 50 = yang sama dengan purata 50 hari, tiada had masa. Stop loss 4×ATR14 dari harga beli pada kedua-duanya; tiada jualan pada hari beli; kos 0.5 %. Satu belian setiap (setup, saham) sehingga dijual.
 - Dagangan yang belum ditutup dinilai pada harga tutup terkini; cara yang sama bagi saham rawak.
-- Isyarat ditulis sekali pada hari itu (`isyarat.csv`, tidak pernah dikira semula). Alam: semua saham alam backtest (3,260 saham; 2,000 paling cair setiap bulan), BUKAN senarai Shariah sahaja; saham layak hari ini: 1878; harga diperoleh bagi 3036 daripada 3260 saham.
+- Isyarat ditulis sekali pada hari itu (`isyarat.csv`, tidak pernah dikira semula). Alam: semua saham alam backtest (3,260 saham; 2,000 paling cair setiap bulan), BUKAN senarai Shariah sahaja; saham layak hari ini: 1997; harga diperoleh bagi 3220 daripada 3260 saham.
