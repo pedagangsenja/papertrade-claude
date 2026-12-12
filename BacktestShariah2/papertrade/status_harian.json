@@ -38,52 +38,36 @@
   ]
  },
  "malam": {
-  "sesi": "2026-12-10",
-  "masa": "2026-12-11 12:22 MYT",
+  "sesi": "2026-12-11",
+  "masa": "2026-12-12 10:25 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 349,
+  "masa_kaedah_s": 293,
   "keluar_baru": {
    "M": {},
    "C": {
-    "isyarat": 419,
-    "henti": 413,
-    "sasaran": 3,
-    "masa": 40
+    "henti": 314,
+    "isyarat": 1005,
+    "sasaran": 6,
+    "masa": 21
    }
   },
   "keluar_baru_jumlah": {
    "M": 0,
-   "C": 875
+   "C": 1346
   },
-  "menunggu": 1004,
+  "menunggu": 1140,
   "keluar_keluarga": {
-   "M": 568,
-   "N": 307
-  },
-  "menunggu_keluarga": {
-   "M": 466,
+   "M": 808,
    "N": 538
   },
-  "harga_beli_dibetulkan": 837,
-  "harga_beli_beza_besar": 605,
-  "tidak_dibeli": [
-   "COHR M08",
-   "JNJ M13",
-   "ATRC M14",
-   "ABT M14",
-   "ARLO M14",
-   "SONY M14",
-   "SONY M29",
-   "QGEN M35",
-   "ITT M35",
-   "BMI M70",
-   "BEPC M102",
-   "WLY M139",
-   "WLY M143",
-   "MGA M147",
-   "CTAS M153"
-  ],
+  "menunggu_keluarga": {
+   "M": 179,
+   "N": 960
+  },
+  "harga_beli_dibetulkan": 140,
+  "harga_beli_beza_besar": 26,
+  "tidak_dibeli": [],
   "nota": [
    "M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
@@ -97,25 +81,25 @@
    "C SNDK M73: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M99: buka stor 172.69 lawan harga_beli 1381.49 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SUPN M106: buka stor 26.99 lawan harga_beli 42.07 (> 15%; split/data tidak sepadan) — tidak dinilai",
-   "C VAL N22X14: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N28X14: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N28X17: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N55X13: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N75X13: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N75X14: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N75X15: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N75X17: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N119X13: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N119X15: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N16X13: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N16X15: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N42X14: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N42X15: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N42X17: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N50X14: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N50X17: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N42X16: tiada bar 2026-12-10 (harga terkini 2026-11-30)",
-   "C VAL N42X36: tiada bar 2026-12-10 (harga terkini 2026-11-30)"
+   "C VAL N22X14: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N28X14: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N28X17: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N55X13: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N75X13: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N75X14: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N75X15: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N75X17: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N119X13: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N119X15: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N16X13: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N16X15: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N42X14: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N42X15: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N42X17: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N50X14: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N50X17: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N42X16: tiada bar 2026-12-11 (harga terkini 2026-11-30)",
+   "C VAL N42X36: tiada bar 2026-12-11 (harga terkini 2026-11-30)"
   ],
   "tidak_layak_posisi": {
    "ambil_alih": {
@@ -127,7 +111,7 @@
     "ditutup": 0,
     "saham": [],
     "ditahan_tersenarai": [
-     "SUPN (23 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
+     "SUPN (24 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
     ]
    },
    "tidak_cair": {
@@ -139,7 +123,7 @@
     "saham": []
    },
    "faktor": {
-    "dilaras": 0,
+    "dilaras": 2,
     "semak": [],
     "dibuka_semula": []
    },
@@ -149,27 +133,27 @@
    }
   },
   "dagangan_betul": 0,
-  "senarai_beli": 789,
-  "saham_unik": 262,
+  "senarai_beli": 1097,
+  "saham_unik": 343,
   "senarai_keluarga": {
-   "M": 209,
-   "N": 580
+   "M": 448,
+   "N": 649
   },
   "kaedah_keluarga": {
-   "N": 89,
-   "M": 60
+   "N": 81,
+   "M": 89
   },
-  "kaedah": 149,
-  "belian_semula": 185,
-  "dari_watchlist": 23,
-  "isyarat": 8321,
+  "kaedah": 170,
+  "belian_semula": 318,
+  "dari_watchlist": 89,
+  "isyarat": 10070,
   "ditolak": {
-   "dipegang": 3406,
-   "had": 3628,
-   "ambil_alih": 249,
-   "tidak_cair": 220,
-   "kelas_berganda": 23,
-   "henti_beli": 6
+   "dipegang": 4132,
+   "had": 4259,
+   "tidak_cair": 246,
+   "ambil_alih": 246,
+   "kelas_berganda": 34,
+   "henti_beli": 56
   },
   "tidak_layak": {
    "AA": "ambil alih",
@@ -212,22 +196,22 @@
    "WLYB": "tidak cair",
    "ZS": "ambil alih"
   },
-  "watchlist": 495,
-  "watchlist_baharu": 268,
-  "watchlist_dibuang": 332,
-  "watchlist_ke_senarai": 23,
-  "minggu_akhir": false,
-  "fail_isyarat": "data/isyarat/2026-12-10_malam.csv.gz"
+  "watchlist": 535,
+  "watchlist_baharu": 260,
+  "watchlist_dibuang": 131,
+  "watchlist_ke_senarai": 89,
+  "minggu_akhir": true,
+  "fail_isyarat": "data/isyarat/2026-12-11_malam.csv.gz"
  },
  "gred": {
-  "tarikh": "2026-12-11",
-  "masa": "2026-12-11 20:21 MYT",
+  "tarikh": "2026-12-12",
+  "masa": "2026-12-12 10:31 MYT",
   "pemangkin": {
-   "D": 693,
-   "A": 81,
-   "C": 2,
-   "–": 11,
-   "B": 2
+   "D": 1044,
+   "C": 20,
+   "–": 10,
+   "A": 16,
+   "B": 7
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-12 00:25 UTC",
+ "dikemaskini": "2026-12-12 02:25 UTC",
  "bar_terakhir": 20261211,
  "laras": {
   "INSW": 1.048139,
@@ -14,7 +14,7 @@
   "bar_terakhir": 20261211
  },
  "harga_B.csv": {
-  "ticker_dikemaskini": 497,
+  "ticker_dikemaskini": 496,
   "bar_terakhir": 20261211
  },
  "harga_idx.csv": {
@@ -30,11 +30,13 @@
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 0,
- "faktor_dividen": [],
+ "log_laras": 1,
+ "faktor_dividen": [
+  "DDS 2026-12-11 D=35 P=506.16 (6.9%)"
+ ],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 7,
+  "ditampal": 14,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
