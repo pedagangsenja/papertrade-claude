@@ -10,9 +10,9 @@ Tempoh: 2026-10-16 hingga 2026-12-11 (40 sesi). SPY dalam tempoh sama: -8.79% (r
 |---|---|---|---|---|---|---|
 | RS_10 — RS pasaran tertinggi | -6.81 | -13.97 | 10 | 9 | 11 | -14.30 |
 | RAWAK_10 — Rawak (kawalan) | -8.08 | -12.38 | 10 | 9 | 0 | -20.05 |
-| GABUNGAN_10 — Gabungan kaedah beku | -5.73 | -9.08 | 7 | 45 | 11 | -1.96 |
-| TOP1_10 — Kaedah #1 sahaja | +2.46 | -7.29 | 9 | 59 | 0 | -1.90 |
-| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -7.65 | -16.96 | 10 | 11 | 9 | -13.56 |
+| GABUNGAN_10 — Gabungan kaedah beku | -5.95 | -9.08 | 6 | 46 | 13 | -1.58 |
+| TOP1_10 — Kaedah #1 sahaja | +2.38 | -7.29 | 8 | 60 | 0 | -1.87 |
+| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -7.55 | -16.96 | 10 | 11 | 9 | -13.56 |
 | RISIKO_10 — RS pasaran tertinggi, saiz berskala risiko | -0.81 | -6.35 | 10 | 9 | 11 | -14.30 |
 
 ## RS_10 — posisi dipegang
@@ -51,7 +51,6 @@ Tempoh: 2026-10-16 hingga 2026-12-11 (40 sesi). SPY dalam tempoh sama: -8.79% (r
 |---|---|---|---|---|---|---|
 | BDC | M03 |  | 2026-10-22 | 105.50 | 101.38 | -3.91 |
 | JBTM | M03 |  | 2026-10-22 | 106.16 | 123.18 | +16.03 |
-| ATMU | M18 |  | 2026-10-30 | 45.64 | 53.75 | +17.77 |
 | ESCA | M70 | 81 | 2026-11-02 | 19.60 | 20.27 | +3.42 |
 | BKE | M03 | 24 | 2026-11-23 | 44.93 | 39.78 | -11.46 |
 | SENEA | M70 | 75 | 2026-11-23 | 34.98 | 35.69 | +2.03 |
@@ -63,7 +62,6 @@ Tempoh: 2026-10-16 hingga 2026-12-11 (40 sesi). SPY dalam tempoh sama: -8.79% (r
 |---|---|---|---|---|---|---|
 | KIDS | M70 |  | 2026-10-28 | 24.94 | 32.67 | +30.99 |
 | CLMB | M70 |  | 2026-10-29 | 36.13 | 42.61 | +17.94 |
-| CP | M70 | 58 | 2026-11-02 | 89.59 | 90.12 | +0.59 |
 | LIVN | M70 | 78 | 2026-11-03 | 80.40 | 98.61 | +22.65 |
 | AXGN | M70 | 92 | 2026-11-09 | 50.92 | 61.94 | +21.64 |
 | MGRT | M70 | 99 | 2026-11-19 | 144.50 | 170.61 | +18.07 |
@@ -84,7 +82,7 @@ Tempoh: 2026-10-16 hingga 2026-12-11 (40 sesi). SPY dalam tempoh sama: -8.79% (r
 | DHT | M11 | 88 | 2026-11-23 | 20.45 | 21.54 | +5.33 |
 | TGLS | M11 | 67 | 2026-11-23 | 48.10 | 57.07 | +18.65 |
 | APG | M111 | 73 | 2026-11-24 | 45.06 | 43.94 | -2.49 |
-| USNA | M111 | 23 | 2026-12-08 | 19.02 | 17.42 | -8.41 |
+| USNA | M111 | 23 | 2026-12-08 | 19.02 | 17.62 | -7.36 |
 
 ## RISIKO_10 — posisi dipegang
 
@@ -105,9 +103,9 @@ Tempoh: 2026-10-16 hingga 2026-12-11 (40 sesi). SPY dalam tempoh sama: -8.79% (r
 
 | Portfolio | Kaedah (slot, lorong) | Sesi | Pulangan % | SPY tempoh sama % |
 |---|---|---|---|---|
-| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 36 | -5.73 | -7.97 |
-| TOP1_10 | M70 (10, kaedah) | 36 | +2.46 | -7.97 |
-| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 36 | -7.65 | -7.97 |
+| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 36 | -5.95 | -7.97 |
+| TOP1_10 | M70 (10, kaedah) | 36 | +2.38 | -7.97 |
+| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 36 | -7.55 | -7.97 |
 
 Penilaian adil memerlukan sekurang-kurangnya 6–12 bulan (KAJIAN_PORTFOLIO.md). Kelebihan yang dicari: RS_10 mengatasi RAWAK_10 dan SPY dengan MDD yang setanding; GABUNGAN_10 mengatasi TOP1_10, RAWAK_KAEDAH_10 dan SPY.
 
@@ -117,16 +115,16 @@ RISIKO_10 dipasangkan dengan RS_10: susunan calon SAMA, hanya saiz berbeza (risi
 
 ### Jalur kawalan rawak (20 cabutan, sesi 2026-12-11)
 
-Jalur: min 0.8976 | p10 0.9083 | median 0.9585 | p90 1.0170 | maks 1.1551
+Jalur: min 0.8976 | p10 0.9105 | median 0.9597 | p90 1.0168 | maks 1.1556
 
 | Lorong | Ekuiti | Persentil dalam jalur | Di luar jalur? |
 |---|---|---|---|
-| GABUNGAN_10 | 0.9427 | 30 | tidak |
+| GABUNGAN_10 | 0.9405 | 30 | tidak |
 | RAWAK_10 | 0.9192 | 20 | tidak |
-| RAWAK_KAEDAH_10 | 0.9235 | 25 | tidak |
-| RISIKO_10 | 0.9919 | 85 | tidak |
+| RAWAK_KAEDAH_10 | 0.9245 | 25 | tidak |
+| RISIKO_10 | 0.9919 | 80 | tidak |
 | RS_10 | 0.9319 | 25 | tidak |
-| TOP1_10 | 1.0246 | 95 | tidak |
+| TOP1_10 | 1.0238 | 95 | tidak |
 
 **Cara membaca:** lorong yang berada DALAM jalur tidak dapat dibezakan daripada pemilihan rawak — jurangnya hingar, bukan dapatan. Hanya lorong di luar jalur (dan kekal di luar apabila jalur memanjang) bermakna apa-apa. Pada 10 slot hingar pemilihan besar: `REVERSE/KEPEKATAN_BENIH.md` mengukur SD 4.15 mata setahun pada 8 slot, jadi ambang 95% ialah ~9.7 mata antara dua lorong dan ~7.0 mata lawan median jalur. (Angka 17.3 yang pernah disebut ialah JULAT 20 cabutan, bukan ambang: julat berkembang dengan bilangan cabutan.)
 

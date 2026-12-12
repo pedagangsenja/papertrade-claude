@@ -1,7 +1,7 @@
 {
  "mula": "2026-10-15",
  "lorong2": "chandelier_tutup_4xATR14",
- "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor f304d9ae",
+ "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 9ce2d11d",
  "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026)",
  "keluar": "laluan penuh + dagangan sendiri v1 (22 Okt 2026)",
  "bina_semula": [
@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-10",
- "kemaskini": "2026-12-11 14:57 MYT",
+ "sesi_terakhir": "2026-12-11",
+ "kemaskini": "2026-12-12 11:29 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -688,6 +688,59 @@
    "ralat": [],
    "nota": [],
    "masa_s": 586
+  },
+  {
+   "sesi": "2026-12-11",
+   "beli": 988,
+   "tutup": 2633,
+   "langkau": 10,
+   "isyarat": 10070,
+   "terbuka": 75123,
+   "tunggu": 1537,
+   "kaedah_isyarat": 181,
+   "ralat": [],
+   "nota": [
+    "M03 DDS: laras x0.9309",
+    "M03 DDS: laras x0.9309",
+    "M13 DDS: laras x0.9309",
+    "M73 DDS: laras x0.9309",
+    "M76 DDS: laras x0.9309",
+    "M122 DDS: laras x0.9309",
+    "M125 DDS: laras x0.9309",
+    "M155 DDS: laras x0.9309",
+    "M159 DDS: laras x0.9309",
+    "M159 DDS: laras x0.9309",
+    "N16X13 DDS: laras x0.9309",
+    "N16X15 DDS: laras x0.9309",
+    "N28X14 DDS: laras x0.9309",
+    "N28X16 DDS: laras x0.9309",
+    "N28X16 DDS: laras x0.9309",
+    "N28X16 DDS: laras x0.9309",
+    "N28X16 DDS: laras x0.9309",
+    "N28X16 DDS: laras x0.9309",
+    "N28X17 DDS: laras x0.9309",
+    "N28X36 DDS: laras x0.9309",
+    "N28X36 DDS: laras x0.9309",
+    "N28X36 DDS: laras x0.9309",
+    "N28X36 DDS: laras x0.9309",
+    "N28X36 DDS: laras x0.9309",
+    "N42X14 DDS: laras x0.9309",
+    "N42X15 DDS: laras x0.9309",
+    "N42X16 DDS: laras x0.9309",
+    "N42X17 DDS: laras x0.9309",
+    "N42X36 DDS: laras x0.9309",
+    "N55X13 DDS: laras x0.9309",
+    "N73X13 DDS: laras x0.9309",
+    "N74X16 DDS: laras x0.9309",
+    "N74X16 DDS: laras x0.9309",
+    "N75X13 DDS: laras x0.9309",
+    "N75X14 DDS: laras x0.9309",
+    "N75X15 DDS: laras x0.9309",
+    "N75X17 DDS: laras x0.9309",
+    "N113X16 DDS: laras x0.9309",
+    "N113X36 DDS: laras x0.9309"
+   ],
+   "masa_s": 340
   }
  ]
 }
