@@ -113,7 +113,13 @@ def snapshot(S, peta, dibina, pada=None):
     """Gred setiap kumpulan pada sesi terakhir (atau sesi `pada`, Timestamp, untuk isi sejarah)."""
     rows = []
     # satu tarikh bagi semua jenis: sesi pendek (cth. separuh hari) boleh mengosongkan Industri sahaja
-    t_sama = min(d['skor'].dropna(how='all').index.max() for d in S.values())
+    # dan sesi terkini yang barnya belum lengkap (tarikan awal selepas tutup) memberi kurang separuh Industri (12 Des 2026:
+    # 25 daripada 138, semak workflow gagal): ambil sesi terkini yang bilangan kumpulannya >= 80% bilangan maksimum 5 sesi akhir
+    def _sesi_penuh(d):
+        n = d['skor'].notna().sum(axis=1)
+        n = n[n > 0]
+        return n[n >= 0.8 * n.tail(5).max()].index.max()
+    t_sama = min(_sesi_penuh(d) for d in S.values())
     for jenis, d in S.items():
         t = t_sama if pada is None else pada
         if t not in d['skor'].index:
