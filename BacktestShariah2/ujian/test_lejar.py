@@ -94,6 +94,27 @@ class UjiLejar(unittest.TestCase):
             self.assertEqual((p['tarikh_keluar'], p['tarikh_keluar_henti'], p['tutup_semua']), (lejar.tkh(akhir), lejar.tkh(akhir), True))
             self.assertAlmostEqual(float(p['harga_keluar']), float(fr['AAA'].close.iloc[-1]), places=3)
 
+    def test_posisi_saham_kuarantin_beku_ditutup(self):
+        # 21 Dis 2026 (kes SUPN): saham masih tersenarai, kuarantin aktif, stor beku -> 'kuarantin' pada harga sah terakhir
+        modul('M9007'); fr, idx = data()
+        akhir = fr['AAA'].index[-30]; mula = fr['AAA'].index[-35]; fr['AAA'] = fr['AAA'][fr['AAA'].index <= akhir]
+        sah = fr['AAA'].index[fr['AAA'].index < mula][-1]
+        lejar.DUA_LORONG = True
+        lama = lejar.BURSA, lejar.KUAR
+        lejar.BURSA, lejar.KUAR = dict(semasa={'AAA'}, tamat={}, peristiwa={}), {'AAA': lejar.tkh(mula)}
+        try:
+            T, W, tutup, langkau = jalan_lejar('M9007', fr, idx)
+        finally:
+            lejar.BURSA, lejar.KUAR = lama
+        self.assertFalse(any(p['saham'] == 'AAA' for p in T))
+        self.assertFalse(any(p.get('sebab_keluar') == 'delist' for p in tutup))
+        kq = [p for p in tutup if p.get('sebab_keluar') == 'kuarantin']
+        self.assertTrue(kq)
+        for p in kq:
+            t = sah if pd.Timestamp(p['tarikh_beli']) < mula else akhir
+            self.assertEqual((p['tarikh_keluar'], p['tutup_semua']), (lejar.tkh(t), True))
+            self.assertAlmostEqual(float(p['harga_keluar']), float(fr['AAA'].close.loc[t]), places=3)
+
     def test_sama_dengan_enjin(self):
         m = modul('M9001'); fr, idx = data()
         E = enjin_trades(m, fr, idx)

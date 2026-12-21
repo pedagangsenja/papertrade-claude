@@ -44,6 +44,16 @@ JULAT0_MAKS = 3        # bar tanpa julat dalam 20 bar -> tidak cair
 VOL0_MAKS = 2          # bar tanpa volum dalam 20 bar -> tidak cair
 NILAI_MIN = 100_000.0  # median tutup x volum (USD)
 NOTA_DELIST = 'Keluar: delist / tiada data'   # awalan isyarat_keluar tutup delist (muktamad; dagangan.betul_c tidak membukanya semula)
+# Kuarantin beku (21 Dis 2026, kes SUPN; keputusan pengguna): saham yang kuarantin data harganya (standard/kuarantin.py) masih
+# AKTIF, masih tersenarai, dan tiada bar >= DELIST_SESI sesi (stor dibekukan) tidak akan dinilai lagi — vendor terus
+# menyajikan siri harga syarikat lain (SUPN = sejarah INDV selepas penggabungan 3 Nov 2026), jadi kuarantin tidak lepas
+# sendiri dan posisinya beku selama-lamanya. Lorong yang masih terbuka ditutup pada HARGA SAH TERAKHIR:
+#   belian sebelum tarikh_mula kuarantin -> tutup bar dipercayai terakhir (< tarikh_mula);
+#   belian pada/selepas tarikh_mula      -> tutup bar terakhir stor (siri yang sama dengan harga beli);
+#   Papertrade C yang harga belinya tidak sepadan dengan stor (> SEPADAN_MAKS) -> harga keluar lorong yang sudah keluar.
+# Seperti VERSI_DELIST, SENGAJA tidak dimasukkan ke VERSI / versi_peraturan() (tiada bina semula penuh Lejar).
+VERSI_KUARANTIN = 'kuarantin beku v1 (21 Dis 2026)'
+SEPADAN_MAKS = 0.15    # sama dengan keluar_lorong.BEZA_HARGA_MAKS: buka stor hari beli lawan harga_beli
 DELIST_SESI = 10       # 22 Okt 2026: 5 -> 10 (penggantungan SEC H10 sehingga 10 hari dagangan; tarikan gagal sementara)
 
 
@@ -157,6 +167,47 @@ def sah_delist(t, S, bursa):
     return False, 'masih tersenarai (direktori semasa)'
 
 
+def kuarantin_aktif(path=None):
+    """{ticker: tarikh_mula} kuarantin data harga yang masih aktif (standard/kuarantin.py); {} jika tidak dapat dibaca."""
+    try:
+        import kuarantin as KR
+        return dict(KR.aktif(path))
+    except Exception:
+        return {}
+
+
+def bar_sah(g, tarikh_beli, mula):
+    """Bar yang boleh menilai posisi saham kuarantin beku: bar dipercayai (< mula) bagi belian sebelum `mula`; selainnya
+    semua bar stor (belian pada/selepas `mula` dibuat pada siri yang sama dengan bar terakhir)."""
+    m = pd.Timestamp(mula)
+    return g[g.index < m] if pd.Timestamp(tarikh_beli) < m else g
+
+
+def _tutup_kuarantin(r, g, mula, l1, l2, n):
+    """Tutup lorong terbuka posisi Papertrade C saham kuarantin beku pada harga sah terakhir (lihat VERSI_KUARANTIN).
+    Pulang (tarikh, harga, untung %) atau None jika tiada harga sah (posisi kekal terbuka)."""
+    import sahkan as SH
+    hb = float(r['harga_beli']); tb = pd.Timestamp(r['tarikh_beli'])
+    if tb in g.index and abs(float(g.open.loc[tb]) / hb - 1) <= SEPADAN_MAKS:
+        gs = bar_sah(g, tb, mula)
+        tk, hk = str(gs.index[-1].date()), float(gs.close.iloc[-1])
+    elif l1 != l2:   # harga beli tidak sepadan dengan stor: guna harga keluar lorong yang sudah keluar (direkod sebelum beku)
+        a = ('tarikh_keluar_henti', 'harga_keluar_henti') if l1 else ('tarikh_keluar', 'harga_keluar')
+        tk, hk = r.get(a[0]) or '', SH.nombor(r.get(a[1]))
+        if not tk or not hk or abs(hk / hb - 1) >= 0.5:
+            return None
+    else:
+        return None
+    u = f'{(hk / hb - 1) * 100:.2f}'; ht = AA.nombor_teks(hk)
+    nota = f'{NOTA_DELIST} (data dikuarantin sejak {mula}; {n} sesi tanpa bar) — tutup pada harga sah terakhir {tk} @ {hk:.2f}'
+    if l1:
+        r.update(keluar='True', tarikh_keluar=tk, harga_keluar=ht, untung_akhir_pct=u, harga_terkini=ht, untung_pct=u,
+                 isyarat_keluar=nota)
+    if l2:
+        r.update(keluar_henti='True', tarikh_keluar_henti=tk, harga_keluar_henti=ht, untung_henti_pct=u, status_henti=nota)
+    return tk, hk, u
+
+
 def sesi_tanpa_bar(g, sesi, S):
     """Bilangan sesi pasaran (senarai `sesi`) selepas bar terakhir g hingga S."""
     akhir = g.index[-1] if g is not None and len(g) else None
@@ -183,11 +234,13 @@ def tapis(frames, S=None, senarai=None):
     return out
 
 
-def tutup_delist(folder, frames, sesi, tulis=True, bursa=None, ditahan=None):
+def tutup_delist(folder, frames, sesi, tulis=True, bursa=None, ditahan=None, kuarantin=None):
     """Posisi Papertrade C yang masih terbuka (lorong 1 atau 2) bagi saham tanpa bar >= DELIST_SESI sesi DAN delist
     (sah_delist dengan `bursa`; None = peraturan lama): tutup lorong yang terbuka pada tutup bar terakhir. Posisi saham yang
     masih tersenarai kekal terbuka; (fail, saham, kaedah, sesi tanpa bar, sebab) ditambah ke senarai `ditahan` jika diberi.
     Belian bertarikh selepas bar terakhir saham yang delist ditanda tidak_dibeli (harga None, untung 'tidak dibeli').
+    `kuarantin` ({ticker: tarikh_mula} aktif; 21 Dis 2026): posisi saham masih tersenarai yang datanya dikuarantin ditutup
+    pada harga sah terakhir (_tutup_kuarantin) dan bukan ditahan.
     Pulang senarai perubahan."""
     import sahkan as SH
     S = pd.DatetimeIndex(sesi)[-1]
@@ -213,7 +266,14 @@ def tutup_delist(folder, frames, sesi, tulis=True, bursa=None, ditahan=None):
                 continue
             boleh, sebab = sah_delist(r['saham'], S, bursa)
             if not boleh:
-                if ditahan is not None:
+                mula = (kuarantin or {}).get(r['saham'])
+                kq = _tutup_kuarantin(r, g, mula, l1, l2, n) if mula and not selepas else None
+                if kq:
+                    if 'tutup_semua' in lajur:
+                        r['tutup_semua'] = 'True'
+                    ubah = True
+                    out.append((os.path.basename(p), r['saham'], r.get('kaedah'), r['tarikh_beli'], kq[0], kq[1], kq[2]))
+                elif ditahan is not None:
                     ditahan.append((os.path.basename(p), r['saham'], r.get('kaedah'), n, sebab))
                 continue
             tk = str(g.index[-1].date()); hk = float(g.close.iloc[-1]); hb = float(r['harga_beli'])
@@ -322,7 +382,7 @@ def posisi(folder, frames, sesi, tulis=True, bursa=LALAI):
         bursa = muat_bursa()
     aa = AA.tanda_posisi(folder, frames, tulis)
     tahan = []
-    dl = tutup_delist(folder, frames, sesi, tulis, bursa, tahan)
+    dl = tutup_delist(folder, frames, sesi, tulis, bursa, tahan, kuarantin=kuarantin_aktif())
     tc = tanda_tidak_cair(folder, frames, tulis)
     kb = tanda_kelas_berganda(folder, frames, tulis)
     import peristiwa   # posisi merentasi tarikh_ex peristiwa besar yang sudah berlaku: harga beli/henti/sasaran x faktor

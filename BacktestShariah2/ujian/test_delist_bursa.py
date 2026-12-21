@@ -81,6 +81,34 @@ class TestPapertradeC(unittest.TestCase):
             out = baca_c(p)
             self.assertEqual((out[0]['keluar'], out[0]['keluar_henti']), ('False', 'False'))
 
+    def test_kuarantin_beku_ditutup_harga_sah_terakhir(self):
+        # 21 Dis 2026 (kes SUPN): masih tersenarai + kuarantin aktif + stor beku -> tutup pada bar dipercayai terakhir (< mula)
+        g = saham(umum=None, n=180); sesi = list(IX[:195])
+        with tempfile.TemporaryDirectory() as d:
+            r = dict(self.rows()[0], harga_beli=str(float(g.open.loc[IX[170]])))
+            p = tulis_c(d, [r]); tahan = []
+            x = TL.tutup_delist(d, {'QQZZ': g}, sesi, bursa=bursa(semasa={'QQZZ'}), ditahan=tahan,
+                                kuarantin={'QQZZ': str(IX[175].date())})
+            self.assertEqual((len(x), tahan), (1, []))
+            out = baca_c(p)[0]
+            self.assertEqual((out['keluar'], out['tarikh_keluar'], out['keluar_henti'], out['tarikh_keluar_henti']),
+                             ('True', str(IX[174].date()), 'True', str(IX[174].date())))
+            self.assertAlmostEqual(float(out['harga_keluar']), float(g.close.loc[IX[174]]), places=2)
+            self.assertTrue(out['isyarat_keluar'].startswith(TL.NOTA_DELIST))      # muktamad: dagangan.betul_c tidak membuka semula
+
+    def test_kuarantin_beku_harga_tidak_sepadan_guna_lorong_keluar(self):
+        # harga beli tidak sepadan dengan stor (data tercemar): lorong terbuka ditutup pada harga keluar lorong yang sudah keluar
+        g = saham(umum=None, n=180); sesi = list(IX[:195]); hb = float(g.open.loc[IX[170]]) * 3
+        with tempfile.TemporaryDirectory() as d:
+            r = dict(self.rows()[0], harga_beli=str(hb), keluar='True', tarikh_keluar=str(IX[172].date()),
+                     harga_keluar=str(round(hb * 0.99, 2)))
+            p = tulis_c(d, [r])
+            x = TL.tutup_delist(d, {'QQZZ': g}, sesi, bursa=bursa(semasa={'QQZZ'}), kuarantin={'QQZZ': str(IX[165].date())})
+            self.assertEqual(len(x), 1)
+            out = baca_c(p)[0]
+            self.assertEqual((out['keluar_henti'], out['tarikh_keluar_henti']), ('True', str(IX[172].date())))
+            self.assertAlmostEqual(float(out['harga_keluar_henti']), round(hb * 0.99, 2), places=2)
+
     def test_buang_ditutup(self):
         g = saham(umum=None, n=180); sesi = list(IX[:195])
         with tempfile.TemporaryDirectory() as d:
