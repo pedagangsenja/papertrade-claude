@@ -509,8 +509,11 @@ def kemas(folder, stor_dir, S, hasil, masa, ringkas):
             res = hasil_pos.get(f'{nm}#{n}')
             tb = pd.Timestamp(r['tarikh_beli'])
             if g is not None and tb in g.index and not sementara(r) and abs(float(g.open.loc[tb]) / hb_ - 1) > BEZA_HARGA_MAKS:
-                nota.append(f"{ak} {r['saham']} {r['kaedah']}: buka stor {g.open.loc[tb]:.2f} lawan harga_beli {hb_} "
-                            f"(> {BEZA_HARGA_MAKS:.0%}; split/data tidak sepadan) — tidak dinilai")
+                # 21 Dis 2026: posisi yang semua lorongnya sudah keluar ialah sejarah tetap (cth. SNDK, SENEA ditutup SEBELUM
+                # pecahan); nota "tidak dinilai" baginya mengelirukan (dibaca sebagai posisi tersangkut), jadi tidak ditulis
+                if not (benar(r.get('keluar')) and ('keluar_henti' not in r or benar(r.get('keluar_henti')))):
+                    nota.append(f"{ak} {r['saham']} {r['kaedah']}: buka stor {g.open.loc[tb]:.2f} lawan harga_beli {hb_} "
+                                f"(> {BEZA_HARGA_MAKS:.0%}; split/data tidak sepadan) — tidak dinilai")
                 continue
             # (a) harga beli sementara -> buka rasmi bar harian hari beli (tugasan_v3 §5.2)
             if sementara(r) and not benar(r.get('keluar')) and g is not None and tb in g.index:

@@ -30,7 +30,9 @@ Peraturan setiap sesi S (data dipotong <= S; modul kaedah = kod/kaedah/Mxx.py, l
    menunggu dilangkau ('saham <sebab>'). Posisi saham tanpa bar >= tidak_layak.DELIST_SESI sesi (delist) ditutup pada tutup
    bar terakhir (sebab_keluar / lorong 2 'delist') — sejak 7 Nov 2026 HANYA jika saham itu benar-benar delist
    (tidak_layak.sah_delist: peristiwa direktori Nasdaq 'buang' <= S, tiada dalam semasa.csv, atau ambil alih selesai);
-   saham yang masih tersenarai kekal terbuka dan terus ditanda ke pasaran (9 posisi NEGG ditutup palsu 2026-11). Peraturan
+   saham yang masih tersenarai kekal terbuka dan terus ditanda ke pasaran (9 posisi NEGG ditutup palsu 2026-11).
+   Pengecualian (21 Dis 2026, tidak_layak.VERSI_KUARANTIN, kes SUPN): saham masih tersenarai yang kuarantin data harganya
+   AKTIF (stor beku) ditutup pada harga sah terakhir (tidak_layak.bar_sah; sebab_keluar / lorong 2 'kuarantin'). Peraturan
    atau senarai berubah (status.json `tidak_layak`) -> bina semula seperti peraturan 4.
 Harga: stor repo `data/harga/stor/` (format kod/stor.py; yfinance, semakan silang Moomoo oleh rutin 6:02).
 Jika harga lama dilaras (split), posisi terbuka dilaras dengan nisbah sama (lajur `laras`).
@@ -361,12 +363,12 @@ def tutup_posisi(g, p, k):
     return r
 
 
-def tutup_delist(g, p):
+def tutup_delist(g, p, sebab='delist'):
     """Saham tanpa bar >= tidak_layak.DELIST_SESI sesi DAN delist (pemanggil menyemak tidak_layak.sah_delist sejak 7 Nov
     2026): lorong yang masih terbuka ditutup pada tutup bar terakhir (anggaran nilai tunai)."""
     ix = g.index; c = float(g.close.iloc[-1]); e = float(p['harga_beli'])
     if not p.get('tarikh_keluar'):
-        p = tutup_posisi(g, p, dict(tarikh_keluar=tkh(ix[-1]), harga_keluar=c, sebab_keluar='delist', j=len(g) - 1))
+        p = tutup_posisi(g, p, dict(tarikh_keluar=tkh(ix[-1]), harga_keluar=c, sebab_keluar=sebab, j=len(g) - 1))
     if DUA_LORONG and not benar(p.get('keluar_henti')):
         p = dict(p); p.update(keluar_henti=True, tarikh_keluar_henti=tkh(ix[-1]), harga_keluar_henti=r4(c),
                               untung_henti_pct=round((c / e - 1) * 100, 2))
@@ -406,6 +408,7 @@ def nilai_posisi(g, p, tmax):
 
 # ---------------------------------------------------------------- satu kaedah, satu sesi (proses anak)
 FR = {}; IDX = {}
+KUAR = {}      # kuarantin data harga yang masih aktif {ticker: tarikh_mula} (KR.aktif), dimuat cmd_jalan; {} = tiada (ujian)
 BURSA = None   # status direktori Nasdaq (tidak_layak.muat_bursa), dimuat cmd_jalan; None = peraturan delist lama (ujian)
 
 
@@ -460,9 +463,13 @@ def kerja(arg):
         p, habis = nilai_posisi(g, p, tmax)
         # delist (7 Nov 2026): tiada bar >= DELIST_SESI sesi DAN saham benar-benar delist (direktori / ambil alih selesai);
         # saham yang masih tersenarai kekal terbuka dan ditanda ke bar terakhir
-        if not habis and tidak_layak.sesi_tanpa_bar(g, IDX['SPY'].index if 'SPY' in IDX else [], St) >= tidak_layak.DELIST_SESI \
-                and tidak_layak.sah_delist(p['saham'], St, BURSA)[0]:
-            p = tutup_delist(g, p); habis = True
+        if not habis and tidak_layak.sesi_tanpa_bar(g, IDX['SPY'].index if 'SPY' in IDX else [], St) >= tidak_layak.DELIST_SESI:
+            if tidak_layak.sah_delist(p['saham'], St, BURSA)[0]:
+                p = tutup_delist(g, p); habis = True
+            elif p['saham'] in KUAR:   # kuarantin beku (21 Dis 2026): masih tersenarai tetapi stor dibekukan -> harga sah terakhir
+                p = tutup_delist(tidak_layak.bar_sah(g, p['tarikh_beli'], KUAR[p['saham']]), p, 'kuarantin'); habis = True
+                nota.append(f"{mid} {p['saham']}: data dikuarantin sejak {KUAR[p['saham']]}; ditutup pada harga sah terakhir "
+                            f"{p.get('tarikh_keluar_henti') or p.get('tarikh_keluar')}")
         (tutup if habis else kekal).append(p)
     # isyarat kaedah+saham sama disekat selagi lorong 1 terbuka, termasuk hari ia keluar (seperti enjin); lorong 2 tidak menyekat
     pegang = {p['saham'] for p in kekal + tutup if not p.get('tarikh_keluar') or p['tarikh_keluar'] >= str(St.date())}
@@ -567,13 +574,14 @@ def bina_semula(st):
 def cmd_jalan(a):
     """Status direktori Nasdaq (peraturan delist, tidak_layak.sah_delist) dipasang pada BURSA hanya sepanjang larian ini:
     proses anak (fork) mewarisinya, dan ia dipulihkan selepas itu supaya pemanggil lain (ujian kerja()) tidak terjejas."""
-    global BURSA
-    lama = BURSA
+    global BURSA, KUAR
+    lama = BURSA, KUAR
     BURSA = tidak_layak.muat_bursa()
+    KUAR = dict(KR.aktif(KUARANTIN)) if os.path.exists(KUARANTIN) else {}
     try:
         return _jalan(a)
     finally:
-        BURSA = lama
+        BURSA, KUAR = lama
 
 
 def _jalan(a):
@@ -701,7 +709,7 @@ def cmd_semak(a):
         if (T.tarikh_keluar < T.tarikh_beli).any(): salah.append('tutup: tarikh_keluar < tarikh_beli')
         hk = pd.to_numeric(T.harga_keluar, errors='coerce')
         if (~(hk > 0)).any(): salah.append('tutup: harga_keluar tidak sah')
-        if ~T.sebab_keluar.isin(['henti', 'sasaran', 'isyarat keluar', 'masa', 'delist']).all(): salah.append('tutup: sebab_keluar tidak dikenali')
+        if ~T.sebab_keluar.isin(['henti', 'sasaran', 'isyarat keluar', 'masa', 'delist', 'kuarantin']).all(): salah.append('tutup: sebab_keluar tidak dikenali')
         baru = T[T.tutup_semua != '']   # baris sejak dua lorong: mesti tutup sepenuhnya
         if len(baru) and not (baru.tutup_semua.str.lower() == 'true').all(): salah.append('tutup: ada lorong keluar belum keluar (tutup_semua bukan True)')
     for nm, d in [('tutup', T), ('terbuka', O)]:
