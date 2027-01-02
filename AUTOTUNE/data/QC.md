@@ -1,12 +1,12 @@
 # QC data AUTOTUNE
 
-- Tarikan: 2027-01-01T11:28Z; julat bar 2009-01-02 hingga 2026-12-31
+- Tarikan: 2027-01-02T05:25Z; julat bar 2009-01-02 hingga 2026-12-31
 - Calon: 5334; dimuat turun (ada data, termasuk SPY/QQQ): 5334; gagal: 2
 - Bar dibuang (harga <=0/NaN/high<low): 6622
-- Ticker ditanda (>5 hari |pulangan|>50%, dikeluarkan): 614 (cth AACG, AASE, ABAT, ABTS, ABVC, ACB, ACCS, ACON)
-- Ticker pernah dalam universe (disimpan dalam harga_*.parquet): 3209
-- Ticker unik dalam universe: 3209; baris universe: 333708
-- Kumpulan (ticker pernah dalam universe): A=1644, B=1565; purata sebulan A=825, B=787
+- Ticker ditanda (>5 hari |pulangan|>50%, dikeluarkan): 613 (cth AACG, AASE, ABAT, ABTS, ABVC, ACB, ACCS, ACON)
+- Ticker pernah dalam universe (disimpan dalam harga_*.parquet): 3210
+- Ticker unik dalam universe: 3210; baris universe: 333711
+- Kumpulan (ticker pernah dalam universe): A=1645, B=1565; purata sebulan A=825, B=787
 - Saiz aset Release: 217 MB
 
 Saiz universe sebulan mengikut tahun berkuat kuasa (min / median / maks):
