@@ -1,6 +1,6 @@
 # Kad skor keputusan (satu jawapan)
 
-Dijana 2027-01-01 oleh `standard/kad_skor.py` (Actions `analisis.yml`). Gate: `standard/SPEC_KAD_SKOR.md` (pradaftar 2026-11-06; pindaan 2026-11-07). Rekod analisis sahaja: tiada order, tiada wang sebenar.
+Dijana 2027-01-02 oleh `standard/kad_skor.py` (Actions `analisis.yml`). Gate: `standard/SPEC_KAD_SKOR.md` (pradaftar 2026-11-06; pindaan 2026-11-07). Rekod analisis sahaja: tiada order, tiada wang sebenar.
 
 ## Tiada kaedah lulus. Kematangan paling awal ~2027-04-26 dan ≥ 10 hari beli dalam setiap rejim (kini ON 4, OFF 49; bergantung pasaran); portfolio lawan SPUS pada MDD -10% ~2027-04-13
 
